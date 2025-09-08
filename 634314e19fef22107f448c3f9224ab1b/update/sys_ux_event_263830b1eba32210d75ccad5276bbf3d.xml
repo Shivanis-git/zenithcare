@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_event">
+    <sys_ux_event action="INSERT_OR_UPDATE">
+        <description/>
+        <event_name>GLIDE_FORM_1_SAVE_RELAY_e63830b142a3221037f2f6e43d938e52</event_name>
+        <explicit_api_name/>
+        <interfaces/>
+        <label>Glide Form 1 SAVE Relay (Tasks Default)</label>
+        <props>[]</props>
+        <required_translations/>
+        <schema_version>1.0.0</schema_version>
+        <sys_class_name>sys_ux_event</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-24 11:04:54</sys_created_on>
+        <sys_id>263830b1eba32210d75ccad5276bbf3d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Glide Form 1 SAVE Relay (Tasks Default)</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_event_263830b1eba32210d75ccad5276bbf3d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-24 11:04:54</sys_updated_on>
+    </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=263830b1eba32210d75ccad5276bbf3d"/>
+</record_update>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item">
+    <sys_sg_master_item action="DELETE">
+        <condition_order/>
+        <datasource_table>x_snc_zenithcare_x_zenithcare_student_profile</datasource_table>
+        <datasource_table_condition/>
+        <embedded_screen display_value="Student Profile Form Screen">014675d89ff722107f448c3f9224ab54</embedded_screen>
+        <item_view/>
+        <name>Student list - List item config</name>
+        <sys_class_name>sys_sg_master_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 05:05:14</sys_created_on>
+        <sys_id>91d583b89f3322107f448c3f9224abdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Student list - List item config</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_master_item_91d583b89f3322107f448c3f9224abdb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 05:05:14</sys_updated_on>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="Profile">79f210789f3362107f448c3f9224ab89</view_config>
+    </sys_sg_master_item>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_master_item_91d583b89f3322107f448c3f9224abdb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item"><sys_sg_master_item action="INSERT_OR_UPDATE"><condition_order/><datasource_table>x_snc_zenithcare_x_zenithcare_student_profile</datasource_table><datasource_table_condition/><embedded_screen display_value="Student Profile Form Screen">014675d89ff722107f448c3f9224ab54</embedded_screen><item_view/><name>Student list - List item config</name><sys_class_name>sys_sg_master_item</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-03 05:05:14</sys_created_on><sys_id>91d583b89f3322107f448c3f9224abdb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Student list - List item config</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_master_item_91d583b89f3322107f448c3f9224abdb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-03 05:05:14</sys_updated_on><use_view_config>true</use_view_config><view_config display_value="Profile">79f210789f3362107f448c3f9224ab89</view_config></sys_sg_master_item></record_update>]]></payload>
+        <payload_hash>48223066</payload_hash>
+        <record_name>Student list - List item config</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 05:05:14</sys_created_on>
+        <sys_id>d9d583b89f3322107f448c3f9224abde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1990df6fccb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 05:05:14</sys_updated_on>
+        <type>List item config</type>
+        <update_guid>ddd583b856332210eb64bd6f22199add</update_guid>
+        <update_guid_history>ddd583b856332210eb64bd6f22199add:48223066</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 05:30:28</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_master_item">sys_sg_master_item</sys_db_object>
+        <sys_id>984fa1828ed24da38ce014d2303c26e1</sys_id>
+        <sys_metadata>91d583b89f3322107f448c3f9224abdb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Student list - List item config</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_master_item_91d583b89f3322107f448c3f9224abdb</sys_update_name>
+        <sys_update_version display_value="sys_sg_master_item_91d583b89f3322107f448c3f9224abdb">d9d583b89f3322107f448c3f9224abde</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 05:30:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

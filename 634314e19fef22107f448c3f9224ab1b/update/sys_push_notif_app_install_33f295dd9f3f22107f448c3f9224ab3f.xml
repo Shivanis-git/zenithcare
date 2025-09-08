@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_push_notif_app_install">
+    <sys_push_notif_app_install action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <last_registered_on>2025-09-08 07:16:18</last_registered_on>
+        <send_badge_count>false</send_badge_count>
+        <sys_class_name>sys_push_notif_app_install</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 10:00:28</sys_created_on>
+        <sys_id>33f295dd9f3f22107f448c3f9224ab3f</sys_id>
+        <sys_mod_count>43</sys_mod_count>
+        <sys_name>fLnkdsl0QFetPh2BPvM9p9:APA91bGBcF-m1zLiLvWbEzqy2TnEWwdL45rDXLPwqCcszUVwQ25KqReiiiiLoOP3s0FNWjeD_v9vp8Ii29H-vgpa5d1FD879EfreY-CBCJ3XopCqnYsZPow</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_push_application_id display_value="ServiceNow Request Application">ac7f61d273122300d63a566a4cf6a78b</sys_push_application_id>
+        <sys_push_platform_id display_value="Google">53e75f30ff0002009738ffffffffff12</sys_push_platform_id>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_push_notif_app_install_33f295dd9f3f22107f448c3f9224ab3f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 07:16:18</sys_updated_on>
+        <sys_user_id display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</sys_user_id>
+        <token>fLnkdsl0QFetPh2BPvM9p9:APA91bGBcF-m1zLiLvWbEzqy2TnEWwdL45rDXLPwqCcszUVwQ25KqReiiiiLoOP3s0FNWjeD_v9vp8Ii29H-vgpa5d1FD879EfreY-CBCJ3XopCqnYsZPow</token>
+    </sys_push_notif_app_install>
+</record_update>

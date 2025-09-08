@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="cancel_appointment">be613d059ffb62107f448c3f9224ab01</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"2acfe4e03eb645e0aba20a45939decdf","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"2acfe4e03eb645e0aba20a45939decdf"}],"goals":[{"name":"primary","trigger_id":"2acfe4e03eb645e0aba20a45939decdf","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"f539e3b05cc04c6d87765a70259e5626","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"533914c0f65248c6a52422391f14bcb2","name":"End","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"I can help you cancel your appointment.\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"4442649bb3544b4c9352bfa219b618cf","name":"Greeting","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"InputPrompt","variable_id":"d82d1888b43f42ff998bc209d3428002","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Please provide your Appointment ID or Date of the appointment you want to cancel.\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":true,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"aa760a93962d4b4daf273ef2e4dd184d","name":"askAppointment","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"formatType":"Text","validationScript":"","description":""},{"type":"CRUDAction","mode":"read","read_mode":"variable","query":"number=${​askAppointment}","variable_id":"61b5070991d0475f932bda0b230429da","id":"5363e10dfaf24ac1aef41b6922d1b04e","name":"lookupAppointment","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"condition":{"type":"Condition","mode":"glide_query","value":"number=${​askAppointment}"}},{"type":"CRUDAction","mode":"update","query":"number=${​askAppointment}^status=cancelled","variable_id":"61b5070991d0475f932bda0b230429da","id":"cd6b6b03bc22494f946f00c0feb2741f","name":"cancelAppointmentRecord","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"attachments":[{"type":"String","mode":"string","value":""}]},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Your appointment has been cancelled successfully.\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"dd8b3ffdde2f403f910ee3effb015855","name":"cancelConfirmation","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"Decision","name":"Check Appointment Found","branches":[{"type":"Branch","label":"Appointment Found","expression":{"type":"Applicability","mode":"query","value":"lookupappointmentISNOTEMPTY"},"id":"662fd26e84424776bbfc18d84f2be652","name":"Appointment Found","expert_mode":false},{"type":"Branch","label":"Appointment Not Found","expression":{"type":"Applicability","mode":"query","value":"lookupappointmentISEMPTY"},"id":"0c9a918b443a4fa6b6b6c7ea8a0d6a84","name":"Appointment Not Found","expert_mode":false}],"id":"723f4cdadd864134960cc1e5bb4fb4d3","goal_id":"primary","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"Sorry, I couldn’t find an appointment with that number. Please double-check and try again.\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"92c3848541fe4baabd448aa6273214e9","name":"NoAppointmentFound","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false}],"edges":[{"type":"Edge","source_node_id":"cd6b6b03bc22494f946f00c0feb2741f","target_node_id":"dd8b3ffdde2f403f910ee3effb015855","id":"08d7cc6cabb94daba1a8a21bae448072"},{"type":"Edge","source_node_id":"f539e3b05cc04c6d87765a70259e5626","target_node_id":"4442649bb3544b4c9352bfa219b618cf","id":"4b2a8c39ffea4613a779bf0fb3004d18"},{"type":"Edge","source_node_id":"4442649bb3544b4c9352bfa219b618cf","target_node_id":"aa760a93962d4b4daf273ef2e4dd184d","id":"412dc16053db4ed89562a22bcbd166cb"},{"type":"Edge","source_node_id":"aa760a93962d4b4daf273ef2e4dd184d","target_node_id":"5363e10dfaf24ac1aef41b6922d1b04e","id":"7049b5365b2e47ac9a61b838017b1f0b"},{"type":"Edge","source_node_id":"dd8b3ffdde2f403f910ee3effb015855","target_node_id":"533914c0f65248c6a52422391f14bcb2","id":"ca9bae72c7504249be48291185ba2be5"},{"type":"Edge","source_node_id":"5363e10dfaf24ac1aef41b6922d1b04e","target_node_id":"723f4cdadd864134960cc1e5bb4fb4d3","id":"4f783b568752409c915e580e086e70b6"},{"type":"Edge","source_node_id":"723f4cdadd864134960cc1e5bb4fb4d3","target_node_id":"cd6b6b03bc22494f946f00c0feb2741f","branch_id":"662fd26e84424776bbfc18d84f2be652","id":"2e48f44a65ab459a8e2eb7d30e974b2d","name":"662fd26e84424776bbfc18d84f2be652"},{"type":"Edge","source_node_id":"723f4cdadd864134960cc1e5bb4fb4d3","target_node_id":"92c3848541fe4baabd448aa6273214e9","branch_id":"0c9a918b443a4fa6b6b6c7ea8a0d6a84","id":"b61f768af4794611bb3df9ea03c770c1","name":"0c9a918b443a4fa6b6b6c7ea8a0d6a84"},{"type":"Edge","source_node_id":"92c3848541fe4baabd448aa6273214e9","target_node_id":"533914c0f65248c6a52422391f14bcb2","id":"92f6565dd2e84f8084ec36dcf2ad9f90"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"String","name":"askappointment","list":false,"id":"d82d1888b43f42ff998bc209d3428002","formatType":"Text","validationScript":"","secure":false,"sensitive":false,"aiInput":false},{"type":"Reference","table":"x_snc_zenithcare_appointment","auto_select":false,"id":"61b5070991d0475f932bda0b230429da","name":"lookupappointment","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Reference","table":"x_snc_zenithcare_appointment","auto_select":false,"id":"fe6e0f29728b499594210eea8f7e6e7a","name":"cancelappointmentrecord_2","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"634314e19fef22107f448c3f9224ab1b","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":true,"id":"30f025019fbb62107f448c3f9224ab6c","name":"cancel_appointment","key_phrases":["cancel_appointment"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Helps the user cancel an existing appointment by collecting appointment details and confirming cancellation.","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":true,"context_profiles":[],"title":"cancel_appointment","library":false,"csTopicId":"be613d059ffb62107f448c3f9224ab01","readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>30f025019fbb62107f448c3f9224ab6c</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "f539e3b05cc04c6d87765a70259e5626": {
+          "id": "f539e3b05cc04c6d87765a70259e5626",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "533914c0f65248c6a52422391f14bcb2": {
+          "id": "533914c0f65248c6a52422391f14bcb2",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "4442649bb3544b4c9352bfa219b618cf": {
+          "id": "4442649bb3544b4c9352bfa219b618cf",
+          "stepType": "TextOutput",
+          "name": "Greeting",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "I can help you cancel your appointment."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "6be98abb2c084dec8424c939833d5361"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "aa760a93962d4b4daf273ef2e4dd184d": {
+          "id": "aa760a93962d4b4daf273ef2e4dd184d",
+          "stepType": "TextPrompt",
+          "name": "askAppointment",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please provide your Appointment ID or Date of the appointment you want to cancel."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "d82d1888b43f42ff998bc209d3428002",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "5363e10dfaf24ac1aef41b6922d1b04e": {
+          "id": "5363e10dfaf24ac1aef41b6922d1b04e",
+          "stepType": "LookupRecord",
+          "name": "lookupAppointment",
+          "condition": {
+            "mode": "glide_query",
+            "value": "number=${​askAppointment}"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "61b5070991d0475f932bda0b230429da"
+        },
+        "cd6b6b03bc22494f946f00c0feb2741f": {
+          "id": "cd6b6b03bc22494f946f00c0feb2741f",
+          "stepType": "CrudAction",
+          "name": "cancelAppointmentRecord",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "number",
+                  "expression": "${​askAppointment}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": "${askAppointment}"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "675b2dbfff2444aca4a641658a7bdf78"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "status",
+                  "expression": "cancelled",
+                  "id": "8dda26a010e6486fb5a1c9e25b5a049e"
+                }
+              ]
+            },
+            "queryString": "number=${​askAppointment}^status=cancelled"
+          },
+          "mode": "update",
+          "record": "61b5070991d0475f932bda0b230429da",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "fe6e0f29728b499594210eea8f7e6e7a"
+        },
+        "dd8b3ffdde2f403f910ee3effb015855": {
+          "id": "dd8b3ffdde2f403f910ee3effb015855",
+          "stepType": "TextOutput",
+          "name": "cancelConfirmation",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Your appointment has been cancelled successfully."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "536ab0a1062f459fba9933253f31f527"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "723f4cdadd864134960cc1e5bb4fb4d3": {
+          "id": "723f4cdadd864134960cc1e5bb4fb4d3",
+          "stepType": "Decision",
+          "name": "Check Appointment Found"
+        },
+        "92c3848541fe4baabd448aa6273214e9": {
+          "id": "92c3848541fe4baabd448aa6273214e9",
+          "stepType": "TextOutput",
+          "name": "NoAppointmentFound",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Sorry, I couldn’t find an appointment with that number. Please double-check and try again."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "98556abbf19243098eec11ea784d39f5"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "08d7cc6cabb94daba1a8a21bae448072",
+          "edgeType": "Edge",
+          "source": "cd6b6b03bc22494f946f00c0feb2741f",
+          "target": "dd8b3ffdde2f403f910ee3effb015855",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "4b2a8c39ffea4613a779bf0fb3004d18",
+          "edgeType": "Edge",
+          "source": "f539e3b05cc04c6d87765a70259e5626",
+          "target": "4442649bb3544b4c9352bfa219b618cf",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "412dc16053db4ed89562a22bcbd166cb",
+          "edgeType": "Edge",
+          "source": "4442649bb3544b4c9352bfa219b618cf",
+          "target": "aa760a93962d4b4daf273ef2e4dd184d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "7049b5365b2e47ac9a61b838017b1f0b",
+          "edgeType": "Edge",
+          "source": "aa760a93962d4b4daf273ef2e4dd184d",
+          "target": "5363e10dfaf24ac1aef41b6922d1b04e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ca9bae72c7504249be48291185ba2be5",
+          "edgeType": "Edge",
+          "source": "dd8b3ffdde2f403f910ee3effb015855",
+          "target": "533914c0f65248c6a52422391f14bcb2",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "4f783b568752409c915e580e086e70b6",
+          "edgeType": "Edge",
+          "source": "5363e10dfaf24ac1aef41b6922d1b04e",
+          "target": "723f4cdadd864134960cc1e5bb4fb4d3",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "2e48f44a65ab459a8e2eb7d30e974b2d",
+          "edgeType": "Branch",
+          "source": "723f4cdadd864134960cc1e5bb4fb4d3",
+          "target": "cd6b6b03bc22494f946f00c0feb2741f",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.lookupappointmentISNOTEMPTY",
+            "mode": "query"
+          },
+          "label": "Appointment Found"
+        },
+        {
+          "id": "b61f768af4794611bb3df9ea03c770c1",
+          "edgeType": "Branch",
+          "source": "723f4cdadd864134960cc1e5bb4fb4d3",
+          "target": "92c3848541fe4baabd448aa6273214e9",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.lookupappointmentISEMPTY",
+            "mode": "query"
+          },
+          "label": "Appointment Not Found"
+        },
+        {
+          "id": "92f6565dd2e84f8084ec36dcf2ad9f90",
+          "edgeType": "Edge",
+          "source": "92c3848541fe4baabd448aa6273214e9",
+          "target": "533914c0f65248c6a52422391f14bcb2",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "d82d1888b43f42ff998bc209d3428002": {
+      "id": "d82d1888b43f42ff998bc209d3428002",
+      "name": "askappointment",
+      "label": "AskAppointment",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NjkxOTgyOTQxNyBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "aa760a93962d4b4daf273ef2e4dd184d",
+      "isHidden": false
+    },
+    "61b5070991d0475f932bda0b230429da": {
+      "id": "61b5070991d0475f932bda0b230429da",
+      "name": "lookupappointment",
+      "label": "LookupAppointment",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_appointment",
+      "category": "vaInputs",
+      "nodeId": "5363e10dfaf24ac1aef41b6922d1b04e",
+      "isHidden": false
+    },
+    "fe6e0f29728b499594210eea8f7e6e7a": {
+      "id": "fe6e0f29728b499594210eea8f7e6e7a",
+      "name": "cancelappointmentrecord_2",
+      "label": "CancelAppointmentRecord (2)",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_appointment",
+      "inactive": true,
+      "category": "vaInputs",
+      "nodeId": "cd6b6b03bc22494f946f00c0feb2741f",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>cancel_appointment</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 17:34:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>be613d059ffb62107f448c3f9224ab05</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_cb_design_topic_be613d059ffb62107f448c3f9224ab05</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 18:35:57</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

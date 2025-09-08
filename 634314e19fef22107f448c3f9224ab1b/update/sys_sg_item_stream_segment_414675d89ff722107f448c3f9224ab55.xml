@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream_segment">
+    <sys_sg_item_stream_segment action="INSERT_OR_UPDATE">
+        <empty_state/>
+        <interleave_order_direction>asc</interleave_order_direction>
+        <max_offline_rows>500</max_offline_rows>
+        <name>Student Profile Item Stream Segment</name>
+        <order>1</order>
+        <screen display_value="Student Profile">c54675d89ff722107f448c3f9224ab53</screen>
+        <sys_class_name>sys_sg_item_stream_segment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:38</sys_created_on>
+        <sys_id>414675d89ff722107f448c3f9224ab55</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Student Profile Item Stream Segment</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_item_stream_segment_414675d89ff722107f448c3f9224ab55</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 15:13:16</sys_updated_on>
+    </sys_sg_item_stream_segment>
+</record_update>

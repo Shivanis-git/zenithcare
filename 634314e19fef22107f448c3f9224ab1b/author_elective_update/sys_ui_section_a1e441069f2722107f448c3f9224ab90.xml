@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Contact Section" section_id="a1e441069f2722107f448c3f9224ab90" sys_domain="global" table="x_snc_zenithcare_x_zenithcare_location" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contact_number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:38:38</sys_created_on>
+            <sys_id>f1e441069f2722107f448c3f9224abf2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Contact Section" display_value="Contact Section" name="x_snc_zenithcare_x_zenithcare_location" sys_domain="global" view="Default view">a1e441069f2722107f448c3f9224ab90</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:38:38</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:38:38</sys_created_on>
+            <sys_id>f9e441069f2722107f448c3f9224abf2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Contact Section" display_value="Contact Section" name="x_snc_zenithcare_x_zenithcare_location" sys_domain="global" view="Default view">a1e441069f2722107f448c3f9224ab90</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:38:38</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>address</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:38:38</sys_created_on>
+            <sys_id>f1e441069f2722107f448c3f9224abf3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Contact Section" display_value="Contact Section" name="x_snc_zenithcare_x_zenithcare_location" sys_domain="global" view="Default view">a1e441069f2722107f448c3f9224ab90</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:38:38</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Contact Section</caption>
+            <header>false</header>
+            <name>x_snc_zenithcare_x_zenithcare_location</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:38:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a1e441069f2722107f448c3f9224ab90</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_zenithcare_x_zenithcare_location</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+            <sys_update_name>sys_ui_section_a1e441069f2722107f448c3f9224ab90</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:38:36</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_ui_section_a1e441069f2722107f448c3f9224ab90</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Contact Section" section_id="a1e441069f2722107f448c3f9224ab90" sys_domain="global" table="x_snc_zenithcare_x_zenithcare_location" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>contact_number</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 06:38:38</sys_created_on><sys_id>f1e441069f2722107f448c3f9224abf2</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Contact Section" display_value="Contact Section" name="x_snc_zenithcare_x_zenithcare_location" sys_domain="global" view="Default view">a1e441069f2722107f448c3f9224ab90</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 06:38:38</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 06:38:38</sys_created_on><sys_id>f9e441069f2722107f448c3f9224abf2</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Contact Section" display_value="Contact Section" name="x_snc_zenithcare_x_zenithcare_location" sys_domain="global" view="Default view">a1e441069f2722107f448c3f9224ab90</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 06:38:38</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>address</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 06:38:38</sys_created_on><sys_id>f1e441069f2722107f448c3f9224abf3</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Contact Section" display_value="Contact Section" name="x_snc_zenithcare_x_zenithcare_location" sys_domain="global" view="Default view">a1e441069f2722107f448c3f9224ab90</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 06:38:38</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Contact Section</caption><header>false</header><name>x_snc_zenithcare_x_zenithcare_location</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 06:38:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a1e441069f2722107f448c3f9224ab90</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_zenithcare_x_zenithcare_location</sys_name><sys_overrides/><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_ui_section_a1e441069f2722107f448c3f9224ab90</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 06:38:36</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1837236919</payload_hash>
+        <record_name>x_zenithcare_location</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 06:38:38</sys_created_on>
+        <sys_id>75e441069f2722107f448c3f9224abf5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198dff3437f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 06:38:38</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>f9e4410683272210d06a0ef2d80ca3f4</update_guid>
+        <update_guid_history>f9e4410683272210d06a0ef2d80ca3f4:-1837236919</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 06:48:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>07da5aa931bf4461aea58c4859073651</sys_id>
+        <sys_metadata>a1e441069f2722107f448c3f9224ab90</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Contact Section</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent display_value="x_zenithcare_location">32fd3cc69fe322107f448c3f9224abed</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_ui_section_a1e441069f2722107f448c3f9224ab90</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_a1e441069f2722107f448c3f9224ab90">75e441069f2722107f448c3f9224abf5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 06:48:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

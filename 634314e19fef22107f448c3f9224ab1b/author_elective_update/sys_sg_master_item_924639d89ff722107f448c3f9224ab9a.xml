@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item">
+    <sys_sg_master_item action="DELETE">
+        <condition_order/>
+        <datasource_table>x_snc_zenithcare_x_zenithcare_geoalerts</datasource_table>
+        <datasource_table_condition/>
+        <embedded_screen display_value="Geoalerts Form Screen">9a4639d89ff722107f448c3f9224ab97</embedded_screen>
+        <item_view/>
+        <name>Geoalerts Form Screen Master Item</name>
+        <sys_class_name>sys_sg_master_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:44</sys_created_on>
+        <sys_id>924639d89ff722107f448c3f9224ab9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Geoalerts Form Screen Master Item</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_master_item_924639d89ff722107f448c3f9224ab9a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:00:44</sys_updated_on>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="Geoalerts List Screen View Config">b946f5d89ff722107f448c3f9224ab38</view_config>
+    </sys_sg_master_item>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_master_item_924639d89ff722107f448c3f9224ab9a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item"><sys_sg_master_item action="INSERT_OR_UPDATE"><condition_order/><datasource_table>x_snc_zenithcare_x_zenithcare_geoalerts</datasource_table><datasource_table_condition/><embedded_screen display_value="Geoalerts Form Screen">9a4639d89ff722107f448c3f9224ab97</embedded_screen><item_view/><name>Geoalerts Form Screen Master Item</name><sys_class_name>sys_sg_master_item</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-01 10:00:44</sys_created_on><sys_id>924639d89ff722107f448c3f9224ab9a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Geoalerts Form Screen Master Item</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_master_item_924639d89ff722107f448c3f9224ab9a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-01 10:00:44</sys_updated_on><use_view_config>true</use_view_config><view_config display_value="Geoalerts List Screen View Config">b946f5d89ff722107f448c3f9224ab38</view_config></sys_sg_master_item></record_update>]]></payload>
+        <payload_hash>648299962</payload_hash>
+        <record_name>Geoalerts Form Screen Master Item</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:01:41</sys_created_on>
+        <sys_id>a886f91c9ff722107f448c3f9224ab1f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19904b9adf80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:01:41</sys_updated_on>
+        <type>List item config</type>
+        <update_guid>dc86f91ca4f722103455cbebdb8f071e</update_guid>
+        <update_guid_history>dc86f91ca4f722103455cbebdb8f071e:648299962</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 07:25:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_master_item">sys_sg_master_item</sys_db_object>
+        <sys_id>7d77a300c54745fabe6cfc3bba87cda4</sys_id>
+        <sys_metadata>924639d89ff722107f448c3f9224ab9a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Geoalerts Form Screen Master Item</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_master_item_924639d89ff722107f448c3f9224ab9a</sys_update_name>
+        <sys_update_version display_value="sys_sg_master_item_924639d89ff722107f448c3f9224ab9a">a886f91c9ff722107f448c3f9224ab1f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 07:25:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,1250 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_macroponent">
+    <sys_ux_macroponent action="INSERT_OR_UPDATE">
+        <associated_types/>
+        <bundles>[]</bundles>
+        <category>page</category>
+        <component_dependencies/>
+        <composition>[
+    {
+        "definition": {
+            "id": "d356d14b6e293a3020a244b63d278d8f",
+            "type": "MACROPONENT"
+        },
+        "elementId": "6e4cb126c3121010f46b42583c40dd1c_Row_1",
+        "elementLabel": "Row 1",
+        "eventMappings": [],
+        "isHero": false,
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "isNonDestructive": false,
+        "overrides": {
+            "composition": [
+                {
+                    "definition": {
+                        "id": "2d56f06d55f46bbd4e79b5e624beb940",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "rich_text_1",
+                    "elementLabel": "Rich text 1",
+                    "eventMappings": [],
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "propertyValues": {
+                        "html": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "&lt;p&gt;&lt;span style=\"font-size: 36pt; color: rgb(6, 46, 61);\"&gt;&lt;strong&gt;&lt;span style=\"font-size: 36pt;\"&gt;&lt;span style=\"font-size: 36pt;\"&gt;&lt;span style=\"font-size: 36pt;\"&gt;ZenithCare&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;"
+                            }
+                        }
+                    },
+                    "slot": null,
+                    "styles": {}
+                },
+                {
+                    "definition": {
+                        "id": "2d56f06d55f46bbd4e79b5e624beb940",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "rich_text_2",
+                    "elementLabel": "Rich text 2",
+                    "eventMappings": [],
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "propertyValues": {
+                        "html": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "&lt;p&gt;&lt;span style=\"font-size: 18pt; color: rgb(6, 46, 61);\"&gt;Innovating Health &amp;amp; Safety&lt;/span&gt;&lt;/p&gt;"
+                            }
+                        }
+                    },
+                    "slot": null,
+                    "styles": {}
+                },
+                {
+                    "definition": {
+                        "id": "2d56f06d55f46bbd4e79b5e624beb940",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "rich_text_3",
+                    "elementLabel": "Rich text 3",
+                    "eventMappings": [],
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "propertyValues": {
+                        "html": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "&lt;p style=\"text-align: left;\"&gt;&lt;span style=\"font-size: 14pt;\"&gt;Your comprehensive digital health and safety platform. Access services, book appointments, stay informed about campaigns, and get support when you need it most.&lt;/span&gt;&lt;/p&gt;"
+                            }
+                        }
+                    },
+                    "slot": null,
+                    "styles": {}
+                },
+                {
+                    "definition": {
+                        "id": "d37ce8abca89d02905fed903c8e34d8e",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "button_9",
+                    "elementLabel": "Button 9",
+                    "eventMappings": [
+                        {
+                            "eventMappingId": "riigUevuiiCkbhhjjzaaKQByQddddXjj",
+                            "isConfiguration": false,
+                            "offRowStorageId": null,
+                            "sourceEventApiName": "sn_button.NOW_BUTTON#CLICKED",
+                            "sourceEventCorrelationId": null,
+                            "sourceEventDefinition": {
+                                "apiName": "sn_button.NOW_BUTTON#CLICKED",
+                                "id": null,
+                                "type": "UXEVENT"
+                            },
+                            "sourceEventSysId": null,
+                            "targets": [
+                                {
+                                    "broker": null,
+                                    "clientScript": null,
+                                    "clientTransformScript": "",
+                                    "conditional": null,
+                                    "declarativeAction": null,
+                                    "event": {
+                                        "apiName": "x_snc_zenithcare.NAV_ITEM_SELECTED_RELAY_c223f11419f7221042e46f3e8618067e",
+                                        "payload": {
+                                            "container": {
+                                                "external": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": null
+                                                },
+                                                "fields": {
+                                                    "container": {
+                                                        "sysId": {
+                                                            "type": "JSON_LITERAL",
+                                                            "value": "-1"
+                                                        },
+                                                        "table": {
+                                                            "type": "JSON_LITERAL",
+                                                            "value": "x_snc_zenithcare_appointment"
+                                                        }
+                                                    },
+                                                    "type": "MAP_CONTAINER"
+                                                },
+                                                "multiInstField": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": null
+                                                },
+                                                "navigationOptions": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": {
+                                                        "navigateExternal": true
+                                                    }
+                                                },
+                                                "params": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": {
+                                                        "listId": null
+                                                    }
+                                                },
+                                                "passiveNavigation": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": null
+                                                },
+                                                "redirect": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": null
+                                                },
+                                                "route": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": "appointment"
+                                                },
+                                                "targetRoute": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": null
+                                                },
+                                                "title": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": null
+                                                }
+                                            },
+                                            "type": "MAP_CONTAINER"
+                                        },
+                                        "sysId": "4e23f11410f72210c017a3aab1d3fa4f"
+                                    },
+                                    "operation": null,
+                                    "targetId": "PAMCnfHfCaauSjjddwKdKGDPYYu",
+                                    "type": "EVENT"
+                                }
+                            ]
+                        }
+                    ],
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "propertyValues": {
+                        "animatedIcon": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "configAria": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "disabled": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "icon": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "label": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "Book an Appointment"
+                            }
+                        },
+                        "landmark": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "size": {
+                            "type": "JSON_LITERAL",
+                            "value": "md"
+                        },
+                        "tooltipContent": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "Click to open appointments page"
+                            }
+                        },
+                        "variant": {
+                            "type": "JSON_LITERAL",
+                            "value": "secondary"
+                        }
+                    },
+                    "slot": null,
+                    "styles": {}
+                },
+                {
+                    "definition": {
+                        "id": "d37ce8abca89d02905fed903c8e34d8e",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "button_10",
+                    "elementLabel": "Button 10",
+                    "eventMappings": [
+                        {
+                            "eventMappingId": "IggrCuPJZBaaskjjkMHhbjjggqueeddE",
+                            "isConfiguration": false,
+                            "offRowStorageId": null,
+                            "sourceEventApiName": "sn_button.NOW_BUTTON#CLICKED",
+                            "sourceEventCorrelationId": null,
+                            "sourceEventDefinition": {
+                                "apiName": "sn_button.NOW_BUTTON#CLICKED",
+                                "id": null,
+                                "type": "UXEVENT"
+                            },
+                            "sourceEventSysId": null,
+                            "targets": [
+                                {
+                                    "broker": null,
+                                    "clientScript": null,
+                                    "clientTransformScript": "",
+                                    "conditional": null,
+                                    "declarativeAction": null,
+                                    "event": {
+                                        "apiName": "x_snc_zenithcare.NAV_ITEM_SELECTED_RELAY_c223f11419f7221042e46f3e8618067e",
+                                        "payload": {
+                                            "type": "JSON_LITERAL",
+                                            "value": {
+                                                "external": null,
+                                                "fields": {
+                                                    "sysId": "-1",
+                                                    "table": "x_snc_zenithcare_campaign_participation"
+                                                },
+                                                "multiInstField": null,
+                                                "navigationOptions": null,
+                                                "params": null,
+                                                "passiveNavigation": null,
+                                                "redirect": null,
+                                                "route": "campaign-booking",
+                                                "targetRoute": null,
+                                                "title": null
+                                            }
+                                        },
+                                        "sysId": "4e23f11410f72210c017a3aab1d3fa4f"
+                                    },
+                                    "operation": null,
+                                    "targetId": "ddZbzXPYaDaasTeeddOoDtffHsjjuFW",
+                                    "type": "EVENT"
+                                }
+                            ]
+                        }
+                    ],
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "propertyValues": {
+                        "animatedIcon": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "configAria": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "disabled": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "icon": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "label": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "Register for A campaign"
+                            }
+                        },
+                        "landmark": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "size": {
+                            "type": "JSON_LITERAL",
+                            "value": "md"
+                        },
+                        "tooltipContent": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "Click to open appointments page"
+                            }
+                        },
+                        "variant": {
+                            "type": "JSON_LITERAL",
+                            "value": "secondary"
+                        }
+                    },
+                    "slot": null,
+                    "styles": {}
+                }
+            ],
+            "layout": {
+                "default": {
+                    "children": null,
+                    "isInline": null,
+                    "items": [
+                        {
+                            "element_id": "rich_text_1",
+                            "styles": {
+                                "align-self": "flex-start",
+                                "padding-bottom": "0",
+                                "padding-left": "var(--now-scalable-space--xl)",
+                                "padding-right": "var(--now-scalable-space--md)",
+                                "padding-top": "var(--now-scalable-space--md)"
+                            }
+                        },
+                        {
+                            "element_id": "rich_text_2",
+                            "styles": {
+                                "align-self": "flex-start",
+                                "padding-bottom": "var(--now-scalable-space--sm)",
+                                "padding-left": "var(--now-scalable-space--xl)",
+                                "padding-right": "var(--now-scalable-space--md)",
+                                "padding-top": "0"
+                            }
+                        },
+                        {
+                            "element_id": "rich_text_3",
+                            "styles": {
+                                "align-self": "flex-start",
+                                "padding-bottom": "var(--now-scalable-space--sm)",
+                                "padding-left": "var(--now-scalable-space--xl)",
+                                "padding-right": "var(--now-scalable-space--md)",
+                                "padding-top": "0",
+                                "width": "600px"
+                            }
+                        },
+                        {
+                            "element_id": "button_9",
+                            "styles": {
+                                "padding-bottom": "var(--now-scalable-space--md)",
+                                "padding-left": "var(--now-scalable-space--xl)",
+                                "padding-top": "var(--now-scalable-space--md)"
+                            }
+                        },
+                        {
+                            "element_id": "button_10",
+                            "styles": {
+                                "padding-bottom": "var(--now-scalable-space--md)",
+                                "padding-left": "var(--now-scalable-space--xl)",
+                                "padding-top": "var(--now-scalable-space--md)"
+                            }
+                        }
+                    ],
+                    "root": null,
+                    "rules": {},
+                    "styles": {
+                        "display": "flex",
+                        "flex-direction": "column",
+                        "height": "100%"
+                    },
+                    "templateId": null,
+                    "type": "flex"
+                },
+                "version": "3.0.0"
+            }
+        },
+        "preset": null,
+        "propertyValues": {
+            "ariaRegionHeadingLevel": {
+                "type": "JSON_LITERAL",
+                "value": "1"
+            },
+            "ariaRegionName": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "comment": "",
+                    "message": ""
+                }
+            },
+            "ariaRole": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "hideEmptyStateUi": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "includeAriaHeading": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "slotWrapperBehavior": {
+                "type": "JSON_LITERAL",
+                "value": "fullheight"
+            },
+            "type": {
+                "type": "JSON_LITERAL",
+                "value": "section"
+            }
+        },
+        "slot": null,
+        "styles": null
+    },
+    {
+        "definition": {
+            "id": "05d8b1515b230010b913cbd59b81c71a",
+            "type": "MACROPONENT"
+        },
+        "elementId": "alert_1",
+        "elementLabel": "Alert 1",
+        "eventMappings": [],
+        "isHero": false,
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": ""
+        },
+        "isNonDestructive": false,
+        "overrides": null,
+        "propertyValues": {
+            "buttonLabel": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "comment": "",
+                    "message": "Got it"
+                }
+            },
+            "content": {
+                "type": "JSON_LITERAL",
+                "value": "Modal body copy goes here"
+            },
+            "defer": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "headerLabel": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "comment": "",
+                    "message": "You have approved the following task"
+                }
+            },
+            "preventDefaultAction": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "size": {
+                "type": "JSON_LITERAL",
+                "value": "md"
+            }
+        },
+        "slot": null,
+        "styles": null
+    },
+    {
+        "definition": {
+            "id": "05d8b1515b230010b913cbd59b81c71a",
+            "type": "MACROPONENT"
+        },
+        "elementId": "alert_2",
+        "elementLabel": "Alert 2",
+        "eventMappings": [],
+        "isHero": false,
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": ""
+        },
+        "isNonDestructive": false,
+        "overrides": null,
+        "propertyValues": {
+            "buttonLabel": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "comment": "",
+                    "message": "Got it"
+                }
+            },
+            "content": {
+                "type": "JSON_LITERAL",
+                "value": "Modal body copy goes here"
+            },
+            "defer": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "headerLabel": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "comment": "",
+                    "message": "You have rejected the following task"
+                }
+            },
+            "preventDefaultAction": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "size": {
+                "type": "JSON_LITERAL",
+                "value": "md"
+            }
+        },
+        "slot": null,
+        "styles": null
+    },
+    {
+        "definition": {
+            "id": "9c2e3b0978b3250ef3081204f151026a",
+            "type": "MACROPONENT"
+        },
+        "elementId": "custom_4",
+        "elementLabel": "Custom 4",
+        "eventMappings": [
+            {
+                "eventMappingId": "cloccrshmggaabbbbfddbhhsleekqeegmjj",
+                "isConfiguration": false,
+                "offRowStorageId": null,
+                "sourceEventApiName": "sn_uxf_page.CANVAS_MODAL#CLOSED",
+                "sourceEventCorrelationId": null,
+                "sourceEventDefinition": {
+                    "apiName": "sn_uxf_page.CANVAS_MODAL#CLOSED",
+                    "id": null,
+                    "type": "UXEVENT"
+                },
+                "sourceEventSysId": null,
+                "targets": [
+                    {
+                        "broker": null,
+                        "clientScript": {
+                            "payload": {
+                                "type": "JSON_LITERAL",
+                                "value": {}
+                            },
+                            "sysId": "ce23f1140af722106d17fd59bb18a75c"
+                        },
+                        "conditional": null,
+                        "declarativeAction": null,
+                        "event": null,
+                        "operation": null,
+                        "targetId": "cloccrshmggaabbbbgddbhhshhhgnjtpaa",
+                        "type": "CLIENT_SCRIPT"
+                    }
+                ]
+            }
+        ],
+        "isHero": false,
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": ""
+        },
+        "isNonDestructive": false,
+        "overrides": {
+            "composition": [
+                {
+                    "definition": {
+                        "id": "1f6e0643eca7a637e36bd7833549ec9e",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "heading_7",
+                    "elementLabel": "Heading 7",
+                    "eventMappings": [],
+                    "isHero": false,
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    },
+                    "isNonDestructive": false,
+                    "overrides": null,
+                    "preset": null,
+                    "propertyValues": {
+                        "hasNoMargin": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "label": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "comment": "",
+                                "message": "Reject request"
+                            }
+                        },
+                        "level": {
+                            "type": "JSON_LITERAL",
+                            "value": "1"
+                        },
+                        "variant": {
+                            "type": "JSON_LITERAL",
+                            "value": "header-secondary"
+                        },
+                        "wontWrap": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        }
+                    },
+                    "slot": null,
+                    "styles": null
+                },
+                {
+                    "definition": {
+                        "id": "cdf8d604a3fda59e69ccd6dd407263d6",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "form_4",
+                    "elementLabel": "Form 4",
+                    "eventMappings": [],
+                    "isHero": false,
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": ""
+                    },
+                    "isNonDestructive": false,
+                    "overrides": null,
+                    "preset": null,
+                    "propertyValues": {
+                        "config": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "disableCollapse": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "encodedRecord": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "fields": {
+                            "type": "JSON_LITERAL",
+                            "value": "{\"number\":{\"name\":\"number\",\"dictionary\":{\"type\":\"string\",\"dependentFieldLabel\":null,\"dependentField\":null,\"dependentTable\":null,\"name\":\"number\",\"label\":\"Number\",\"fieldHint\":\"\",\"canWrite\":true,\"canRead\":true,\"canCreate\":true,\"internalType\":\"string\",\"isMandatory\":false,\"isEncrypted\":false,\"encryptionContext\":\"\",\"sys_readonly\":false,\"attributes\":[{\"name\":\"edge_encryption_enabled\",\"value\":\"true\"},{\"name\":\"ignore_filter_on_new\",\"value\":\"true\"},{\"name\":\"ts_weight\",\"value\":\"50\"}]},\"maxLength\":40,\"defaultRows\":null,\"type\":\"string\",\"label\":\"Number\",\"visible\":true,\"readonly\":false,\"mandatory\":false,\"dependentField\":null,\"dependentTable\":null,\"referringTable\":\"incident\",\"referringRecordId\":\"2bf7f3b4c7132010840c625788c260c9\",\"internalType\":\"string\",\"value\":\"EXAMPLE007\",\"displayValue\":\"EXAMPLE007\",\"valuesList\":[],\"display_value_list\":[],\"isEncrypted\":false,\"encryptionContext\":\"\",\"sys_readonly\":false,\"originalValue\":\"INC0010059\"},\"caller_id\":{\"name\":\"caller_id\",\"dictionary\":{\"type\":\"reference\",\"dependentFieldLabel\":\"Company\",\"dependentField\":\"company\",\"dependentTable\":\"core_company\",\"name\":\"caller_id\",\"label\":\"Caller\",\"fieldHint\":\"Personwhoreportedorisaffectedbythisincident\",\"canWrite\":true,\"canRead\":true,\"canCreate\":true,\"internalType\":\"reference\",\"isMandatory\":false,\"isEncrypted\":false,\"encryptionContext\":\"\",\"sys_readonly\":false,\"attributes\":[{\"name\":\"encode_utf8\",\"value\":\"false\"},{\"name\":\"ref_contributions\",\"value\":\"user_show_incidents\"}]},\"reference\":\"sys_user\",\"referenceQualifier\":null,\"referenceKey\":null,\"useReferenceQualifier\":\"simple\",\"dependent\":\"company\",\"dependentOnField\":\"company\",\"refAutoCompleter\":null,\"refAcOrderBy\":null,\"refAcColumns\":null,\"refAcColumnsSearch\":false,\"refAcDisplayValue\":false,\"refQualElements\":null,\"refContributions\":\"user_show_incidents\",\"isDynamicCreate\":false,\"isReferenceScriptableTable\":false,\"referenceError\":null,\"type\":\"reference\",\"label\":\"Caller\",\"visible\":true,\"readonly\":false,\"mandatory\":true,\"dependentField\":\"company\",\"dependentTable\":\"core_company\",\"referringTable\":\"incident\",\"referringRecordId\":\"2bf7f3b4c7132010840c625788c260c9\",\"internalType\":\"reference\",\"value\":\"\",\"displayValue\":null,\"valuesList\":[],\"display_value_list\":[],\"messages\":[],\"sys_readonly\":false,\"declarativeUiActions\":[{\"name\":\"open_record\",\"icon\":\"circle-info-outline\",\"label\":\"Open Record\",\"dependency\":\"\",\"requiresValue\":true,\"order\":0,\"conditions\":\"\",\"actionType\":\"uxf_client_action\",\"actionComponent\":\"\",\"actionDispatch\":\"REFERENCE_INFO_CLICK\",\"actionPayload\":\"\",\"actionAttributes\":\"\",\"groupBy\":false,\"group\":\"\",\"assignmentId\":\"172e2043534310108135ddeeff7b12dd\",\"confirmationRequired\":false,\"confirmationMessage\":\"\",\"tooltip\":\"Open Record\",\"modelConditions\":[{\"field\":\"value\",\"operator\":\"ISNOTEMPTY\",\"value\":\"\",\"newQuery\":false,\"or\":false},{\"field\":null,\"operator\":\"=\",\"value\":null,\"newQuery\":false,\"or\":false}],\"payloadMap\":[{\"name\":\"referenceInfoClick@referencetable\",\"value\":\"{{referenceTable}}\"},{\"name\":\"referenceInfoClick@sys_id\",\"value\":\"{{value}}\"},{\"name\":\"referenceInfoClick@field\",\"value\":\"{{fieldName}}\"},{\"name\":\"referenceInfoClick@table\",\"value\":\"{{tableName}}\"},{\"name\":\"referenceInfoClick@name\",\"value\":\"{{name}}\"}]},{\"name\":\"ref_search\",\"icon\":\"magnifying-glass-outline\",\"label\":\"Search For Record\",\"dependency\":\"\",\"requiresValue\":false,\"order\":0,\"conditions\":\"\",\"actionType\":\"uxf_client_action\",\"actionComponent\":\"\",\"actionDispatch\":\"REF_SEARCH_REQUESTED\",\"actionPayload\":\"\",\"actionAttributes\":\"\",\"groupBy\":false,\"group\":\"\",\"assignmentId\":\"c6542741ff13101035be517f793bf1bb\",\"confirmationRequired\":false,\"confirmationMessage\":\"\",\"tooltip\":\"Search for record\",\"modelConditions\":[{\"field\":\"readonly\",\"operator\":\"=\",\"value\":\"false\",\"newQuery\":false,\"or\":false},{\"field\":null,\"operator\":\"=\",\"value\":null,\"newQuery\":false,\"or\":false}],\"payloadMap\":[{\"name\":\"parentSysId\",\"value\":\"{{recordSysId}}\"},{\"name\":\"encodedRecord\",\"value\":\"{{encodedRecord}}\"},{\"name\":\"referenceField\",\"value\":\"{{fieldName}}\"},{\"name\":\"fieldLabel\",\"value\":\"{{label}}\"},{\"name\":\"serializedChanges\",\"value\":\"{{serializedChanges}}\"},{\"name\":\"parentTable\",\"value\":\"{{tableName}}\"}]}],\"originalValue\":\"\"},\"short_description\":{\"name\":\"short_description\",\"dictionary\":{\"type\":\"string\",\"dependentFieldLabel\":null,\"dependentField\":null,\"dependentTable\":null,\"name\":\"short_description\",\"label\":\"Short Description\",\"fieldHint\":\"\",\"canWrite\":true,\"canRead\":true,\"canCreate\":true,\"internalType\":\"string\",\"isMandatory\":false,\"isEncrypted\":false,\"encryptionContext\":\"\",\"sys_readonly\":false,\"attributes\":[{\"name\":\"edge_encryption_enabled\",\"value\":\"true\"},{\"name\":\"knowledge_search\",\"value\":\"true\"},{\"name\":\"no_truncate\",\"value\":\"true\"},{\"name\":\"ts_weight\",\"value\":\"10\"}]},\"maxLength\":160,\"defaultRows\":null,\"type\":\"string\",\"label\":\"Short Description\",\"visible\":true,\"readonly\":false,\"mandatory\":true,\"dependentField\":null,\"dependentTable\":null,\"referringTable\":\"incident\",\"referringRecordId\":\"2bf7f3b4c7132010840c625788c260c9\",\"internalType\":\"string\",\"value\":\"\",\"displayValue\":null,\"valuesList\":[],\"display_value_list\":[],\"isEncrypted\":false,\"encryptionContext\":\"\",\"sys_readonly\":false,\"originalValue\":\"\"}}"
+                        },
+                        "forcedViewName": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "formMessages": {
+                            "type": "JSON_LITERAL",
+                            "value": []
+                        },
+                        "inRecordPageTab": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "inUiBuilder": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "isContextMenuHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isFirstSectionTitleHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isFormOptionsHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isNewRecord": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isRemovePaddingLeft": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isSectionMenuHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isSectionTitleHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "isViewSectionHidden": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "landmark": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "nowDsDomainId": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "nowDsDomainScope": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "nowDsRecordId": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "nowDsRecordTable": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "recordMembers": {
+                            "type": "JSON_LITERAL",
+                            "value": []
+                        },
+                        "relatedLists": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "scrollableHost": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "sectionHeadingLevel": {
+                            "type": "JSON_LITERAL",
+                            "value": "2"
+                        },
+                        "sections": {
+                            "type": "JSON_LITERAL",
+                            "value": "[{\"sysId\":\"bf1d96e3c0a801640190725e63f8ac80\",\"caption\":\"example\",\"captionDisplay\":\"Example Section\",\"rows\":[[{\"fields\":[\"number\",\"caller_id\",\"category\",\"subcategory\",\"business_service\",\"service_offering\",\"cmdb_ci\",\"universal_request\",\"route_reason\"]},{\"fields\":[\"contact_type\",\"state\",\"hold_reason\",\"impact\",\"urgency\",\"priority\",\"assignment_group\",\"assigned_to\"]}],[{\"fields\":[\"short_description\",\"description\"]}]],\"id\":0,\"label\":\"Example Section\",\"defaultSection\":false,\"expanded\":true}]"
+                        },
+                        "serializedChanges": {
+                            "type": "JSON_LITERAL",
+                            "value": []
+                        },
+                        "sysId": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "table": {
+                            "type": "JSON_LITERAL",
+                            "value": "sysapproval_approver"
+                        },
+                        "userSession": {
+                            "binding": {
+                                "address": [
+                                    "user"
+                                ],
+                                "category": "session"
+                            },
+                            "type": "CONTEXT_BINDING"
+                        },
+                        "view": {
+                            "type": "JSON_LITERAL",
+                            "value": "default view"
+                        }
+                    },
+                    "slot": null,
+                    "styles": null
+                }
+            ],
+            "layout": {
+                "default": {
+                    "children": null,
+                    "isInline": null,
+                    "items": [
+                        {
+                            "element_id": "heading_7",
+                            "rules": {},
+                            "styles": {
+                                "grid-area": "1 / 1 / 2 / 2",
+                                "min-height": "50px"
+                            }
+                        },
+                        {
+                            "element_id": "form_4",
+                            "rules": {},
+                            "styles": {
+                                "grid-area": "2 / 1 / 3 / 2",
+                                "min-height": "100px"
+                            }
+                        }
+                    ],
+                    "root": null,
+                    "rules": null,
+                    "styles": {
+                        "grid-column-gap": "0px",
+                        "grid-row-gap": "1rem",
+                        "grid-template-columns": "1fr",
+                        "grid-template-rows": "repeat(3, auto)"
+                    },
+                    "templateId": null,
+                    "type": "grid"
+                },
+                "version": "3.0.0"
+            }
+        },
+        "propertyValues": {
+            "bare": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "defer": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "disableDismiss": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "size": {
+                "type": "JSON_LITERAL",
+                "value": "md"
+            }
+        },
+        "slot": null,
+        "styles": null
+    }
+]</composition>
+        <da_relay_models/>
+        <data>[
+    {
+        "definition": {
+            "id": "327c31f0ccdc6110f877401c3a727a7b",
+            "type": "GRAPHQL"
+        },
+        "elementId": "record_list_data_fetch_1",
+        "elementLabel": "Record List Data Fetch 1",
+        "eventMappings": [],
+        "inputValues": {
+            "actionConfigId": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "allowSharing": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "appId": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "columnLimit": {
+                "type": "JSON_LITERAL",
+                "value": 0
+            },
+            "columns": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "configurationId": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "enableInfiniteScroll": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableLiveList": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "fixedQuery": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "highlightedValueConfigId": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "ignoreColumnPreferences": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "ignoreTotalRecordCount": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "isDeclarativeActionsRequired": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "limit": {
+                "type": "JSON_LITERAL",
+                "value": 10
+            },
+            "listColumnsTarget": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "listId": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "listInstanceId": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "menuLoaded": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "nestBy": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "offset": {
+                "type": "JSON_LITERAL",
+                "value": 0
+            },
+            "pageId": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "parentRecordSysId": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "parentTable": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "query": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "recordCountLimit": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "relatedListName": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "runHighlightedValuesQuery": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "source": {
+                "type": "JSON_LITERAL",
+                "value": "list"
+            },
+            "table": {
+                "type": "JSON_LITERAL",
+                "value": "x_snc_zenithcare_x_zenithcare_campaign"
+            },
+            "tiny": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "view": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            }
+        },
+        "readEvaluationMode": "EAGER"
+    }
+]</data>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <dispatched_events>4e23f11410f72210c017a3aab1d3fa4f,8a23f114f0f72210dc81cb1a01fc654c</dispatched_events>
+        <ext_controller_dep/>
+        <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
+        <extension_point/>
+        <form_factors>{}</form_factors>
+        <handled_events>0e23f11470f7221076ea5d9b4a2c2e7b,4623f114c3f72210848bf2c1c054227c,8e23f11403f72210e99f1a3be92b5b7c,8223f11401f722103e0c683a77f54a7c,c623f114d8f72210d191a4cde172697d</handled_events>
+        <interactions/>
+        <interfaces/>
+        <internal_event_mappings>{
+    "MACROPONENT_PROPERTY_CHANGED": [
+        {
+            "broker": null,
+            "clientScript": {
+                "sysId": "4623f11490f72210aea0ad706030c363"
+            },
+            "conditional": null,
+            "declarativeAction": null,
+            "event": null,
+            "operation": null,
+            "targetId": "ckhdbbldggmaaaaggggddhiibbmfyadbit",
+            "type": "CLIENT_SCRIPT"
+        }
+    ],
+    "x_snc_zenithcare.MY_TASKS_REJECT": [
+        {
+            "broker": null,
+            "clientScript": null,
+            "conditional": null,
+            "declarativeAction": null,
+            "event": {
+                "apiName": "x_snc_zenithcare.MODAL_SELECTED_RELAY_c223f11419f7221042e46f3e8618067e",
+                "payload": {
+                    "type": "JSON_LITERAL",
+                    "value": {
+                        "bare": true,
+                        "displayOptions": null,
+                        "modalId": "[component-id$='custom_4']",
+                        "showModal": true,
+                        "viewportElementId": null,
+                        "viewportFields": null,
+                        "viewportRoute": null
+                    }
+                },
+                "sysId": "8a23f114f0f72210dc81cb1a01fc654c"
+            },
+            "operation": null,
+            "targetId": "ckhupuapjjaaaaeeeeddhhhrlxiayffrdd",
+            "type": "EVENT"
+        }
+    ],
+    "x_snc_zenithcare.POPULAR_ARTICLES": [
+        {
+            "broker": null,
+            "clientScript": null,
+            "conditional": null,
+            "declarativeAction": null,
+            "event": {
+                "apiName": "x_snc_zenithcare.NAV_ITEM_SELECTED_RELAY_c223f11419f7221042e46f3e8618067e",
+                "payload": {
+                    "container": {
+                        "external": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "fields": {
+                            "container": {
+                                "sysId": {
+                                    "binding": {
+                                        "address": [
+                                            "sysId"
+                                        ]
+                                    },
+                                    "type": "EVENT_PAYLOAD_BINDING"
+                                }
+                            },
+                            "type": "MAP_CONTAINER"
+                        },
+                        "multiInstField": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "params": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "passiveNavigation": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "redirect": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "route": {
+                            "type": "JSON_LITERAL",
+                            "value": "article"
+                        },
+                        "targetRoute": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "title": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        }
+                    },
+                    "type": "MAP_CONTAINER"
+                },
+                "sysId": "!!!sys_id_259!!!"
+            },
+            "operation": null,
+            "targetId": "ckgsbamiivaaaaaaeddhhhffxiialddffit",
+            "type": "EVENT"
+        }
+    ]
+}</internal_event_mappings>
+        <layout>{
+    "default": {
+        "children": null,
+        "isInline": null,
+        "items": [
+            {
+                "element_id": "6e4cb126c3121010f46b42583c40dd1c_Row_1",
+                "rules": {},
+                "styles": {
+                    "background-image": "url(x_snc_zenithcare.snhomepage1.svg)",
+                    "background-position": "100% 100%",
+                    "background-repeat": "no-repeat",
+                    "background-size": "820px 382px",
+                    "grid-area": "row1",
+                    "height": "22rem",
+                    "width": "100%"
+                }
+            }
+        ],
+        "root": null,
+        "rules": null,
+        "styles": {
+            "grid-gap": "0px",
+            "grid-template-areas": "\"row1\" \"row2\"",
+            "grid-template-columns": "1fr",
+            "grid-template-rows": "auto 1fr",
+            "height": "100%",
+            "min-height": "400px"
+        },
+        "templateId": "1afa9dc153c31010e6bcddeeff7b1280",
+        "type": "grid"
+    },
+    "version": "3.0.0"
+}</layout>
+        <macroponent_dependencies/>
+        <name>Landing Page</name>
+        <output_prop_mapping/>
+        <props>[
+    {
+        "defaultValue": null,
+        "description": "",
+        "disabled": false,
+        "fieldType": "number",
+        "label": "Refresh",
+        "mandatory": false,
+        "name": "refresh",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    }
+]</props>
+        <required_translations>[ {
+  "message" : "&lt;p style=\"text-align: left;\"&gt;&lt;span style=\"font-size: 14pt;\"&gt;Your comprehensive digital health and safety platform. Access services, book appointments, stay informed about campaigns, and get support when you need it most.&lt;/span&gt;&lt;/p&gt;",
+  "comment" : ""
+}, {
+  "message" : "&lt;p&gt;&lt;span style=\"font-size: 18pt; color: rgb(6, 46, 61);\"&gt;Innovating Health &amp;amp; Safety&lt;/span&gt;&lt;/p&gt;",
+  "comment" : ""
+}, {
+  "message" : "&lt;p&gt;&lt;span style=\"font-size: 36pt; color: rgb(6, 46, 61);\"&gt;&lt;strong&gt;&lt;span style=\"font-size: 36pt;\"&gt;&lt;span style=\"font-size: 36pt;\"&gt;&lt;span style=\"font-size: 36pt;\"&gt;ZenithCare&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;",
+  "comment" : ""
+}, {
+  "message" : "Book an Appointment",
+  "comment" : ""
+}, {
+  "message" : "Click to open appointments page",
+  "comment" : ""
+}, {
+  "message" : "Got it",
+  "comment" : ""
+}, {
+  "message" : "Register for A campaign",
+  "comment" : ""
+}, {
+  "message" : "Reject request",
+  "comment" : ""
+}, {
+  "message" : "You have approved the following task",
+  "comment" : ""
+}, {
+  "message" : "You have rejected the following task",
+  "comment" : ""
+} ]</required_translations>
+        <root_component/>
+        <root_component_config>{}</root_component_config>
+        <root_component_definition/>
+        <schema_version>1.0.0</schema_version>
+        <state_persistence_config/>
+        <state_properties>[
+    {
+        "description": null,
+        "fieldType": "string",
+        "initialValue": {
+            "type": "JSON_LITERAL",
+            "value": "[]"
+        },
+        "label": "newClientStateParam1",
+        "name": "Campaigns",
+        "shape": "",
+        "valueType": "string"
+    }
+]</state_properties>
+        <style_config>{
+    "classes": [],
+    "rules": []
+}</style_config>
+        <sys_class_name>sys_ux_macroponent</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 09:47:11</sys_created_on>
+        <sys_id>c223f11419f7221042e46f3e8618067e</sys_id>
+        <sys_mod_count>65</sys_mod_count>
+        <sys_name>Landing Page</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_macroponent_c223f11419f7221042e46f3e8618067e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 07:52:32</sys_updated_on>
+    </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=c223f11419f7221042e46f3e8618067e"/>
+</record_update>

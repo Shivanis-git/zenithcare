@@ -1,0 +1,2245 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="DELETE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>ssist users in accessing campaign information — details, registration, and active campaign list.</description>
+        <dialog_acts_enabled>true</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "039aecc8ef10405dad4785890b84784f": {
+          "id": "039aecc8ef10405dad4785890b84784f",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "0a53dbc10a034153a1a8a7fe382491b9": {
+          "id": "0a53dbc10a034153a1a8a7fe382491b9",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "feb50a0f81f44274baa4aa5cc3e77c61": {
+          "id": "feb50a0f81f44274baa4aa5cc3e77c61",
+          "stepType": "TextOutput",
+          "name": "Greeting",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Hello! I can help you with campaigns. Would you like to:"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "1️⃣ View campaign details"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "2️⃣ Register for a campaign"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "3️⃣ See active campaigns?”"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "be2bc02ed80343b9bf28465eac9f1f3a"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "fe57df9355724229b5f2a5ccf5f35a11": {
+          "name": "askCampaignAction",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please choose one of the following:"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "1. View campaign details"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "2. Register for a campaign"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "3. See active campaigns"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "172e1bd8b9b14304ae38ae301c7dd9fc",
+          "detailDescription": "",
+          "id": "fe57df9355724229b5f2a5ccf5f35a11",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "26e7d8ac6f5647c6bbf668311f745ef7": {
+          "id": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "f7a7b5025fa7483e8348e8582a312393": {
+          "id": "f7a7b5025fa7483e8348e8582a312393",
+          "stepType": "LookupRecord",
+          "name": "lookupcampaigndetails",
+          "condition": {
+            "mode": "glide_query",
+            "value": "campaign_name={{vaInputs.lookupcampaigndetails.campaign_name}}^start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()^description={{vaInputs.lookupcampaigndetails.description}}"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "ada707be0181408097596f4ded5945f0"
+        },
+        "bf269afb792c45d59d9121d830a5e774": {
+          "id": "bf269afb792c45d59d9121d830a5e774",
+          "stepType": "TextOutput",
+          "name": "returncampaigndetails",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Name : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Campaign Name"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Start date :  "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.start_date}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Start Date"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "End date : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.end_date}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛end date"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Description : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.description}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Description"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "bc5a140955dc46e692e4828fdd9f9a29"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "38e6215ce6424baab5157e5f03e86c30": {
+          "id": "38e6215ce6424baab5157e5f03e86c30",
+          "stepType": "ImplicitEnd"
+        },
+        "5a8b05a1f8f749159516dd2d40cce363": {
+          "id": "5a8b05a1f8f749159516dd2d40cce363",
+          "stepType": "CrudAction",
+          "name": "registerCampaign",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "campaign_name",
+                  "expression": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                            "displayValue": "Input Variables➛Lookupcampaigndetails➛Campaign Name"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "79a54b304ec34b7997c088f82a02f7a0"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "name",
+                  "expression": "{{vaInputs.lookupcampaigndetails.name}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.lookupcampaigndetails.name}}",
+                            "displayValue": "Input Variables➛Lookupcampaigndetails➛name"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "e33a7dd65b8b400cbf3d0f42e189533d"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "email",
+                  "expression": "{{vaInputs.lookupcampaigndetails.email}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.lookupcampaigndetails.email}}",
+                            "displayValue": "Input Variables➛Lookupcampaigndetails➛email"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "da0ce4f055864d4e905462d710a63feb"
+                }
+              ]
+            },
+            "queryString": "campaign_name={{vaInputs.lookupcampaigndetails.campaign_name}}^name={{vaInputs.lookupcampaigndetails.name}}^email={{vaInputs.lookupcampaigndetails.email}}"
+          },
+          "mode": "create",
+          "record": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "88b5ca2e2b8f410ab3fc7e98d5f3b1c4"
+        },
+        "cb639830ffb0412d85f362220bb1a595": {
+          "id": "cb639830ffb0412d85f362220bb1a595",
+          "stepType": "TextOutput",
+          "name": "confirmregistration",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "You're successfully registered for the "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Campaign Name"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "with the email "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.email}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛email"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "1326950068644d4d9003ea7b14a3dee3"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "5effd3b51c9143a0adc247ef2fbe7499": {
+          "id": "5effd3b51c9143a0adc247ef2fbe7499",
+          "stepType": "ImplicitEnd"
+        },
+        "eb6e7a0786984cbab6f7487262d4b74d": {
+          "id": "eb6e7a0786984cbab6f7487262d4b74d",
+          "stepType": "LookupRecord",
+          "name": "active campaigns",
+          "condition": {
+            "mode": "glide_query",
+            "value": "start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "9807e35aee3f40e7819655403dc584ff"
+        },
+        "f1315b8d75874a32a7e5e3c9544f04b6": {
+          "id": "f1315b8d75874a32a7e5e3c9544f04b6",
+          "stepType": "TextPrompt",
+          "name": "getCampaignName",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter the name of the campaign you would like to register for."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "403203aea34f45b197b1756eeaa8f357",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "e412c23849d14b3d827835ef8ba1dfca": {
+          "id": "e412c23849d14b3d827835ef8ba1dfca",
+          "stepType": "TextPrompt",
+          "name": "username",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Got it! Can you please enter your full name?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "2105a9c0660147c0a0e3b72a55e43954",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "4f5581e12ddb4d74958318b3e9e58e13": {
+          "id": "4f5581e12ddb4d74958318b3e9e58e13",
+          "stepType": "TextPrompt",
+          "name": "useremail",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Great! Can you please provide your email address for registration?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "6bdbe0a4575e492fb1cb0fd8fc4338d2",
+          "detailDescription": "",
+          "inputType": {
+            "format": "33513d135b1200101f254d3ba881c7d5",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "133ddaa865d44f38ad2084caddc7b418": {
+          "id": "133ddaa865d44f38ad2084caddc7b418",
+          "stepType": "TableOutput",
+          "name": "returnActiveCampaigns",
+          "header": {
+            "value": "",
+            "mode": "simple"
+          },
+          "displayColumnHeaders": true,
+          "dataSourceType": "table",
+          "script": "",
+          "tableName": "x_snc_zenithcare_x_zenithcare_campaign",
+          "sortByColumns": [],
+          "tableCondition": {
+            "mode": "glide_query",
+            "value": "start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()"
+          },
+          "columns": [
+            {
+              "key": "campaign_name",
+              "value": "Campaign Name",
+              "label": "Campaign Name"
+            },
+            {
+              "key": "description",
+              "value": "Description",
+              "label": "Description"
+            },
+            {
+              "key": "start_date",
+              "value": "Start Date",
+              "label": "Start Date"
+            },
+            {
+              "key": "end_date",
+              "value": "end date",
+              "label": "end date"
+            }
+          ],
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "There are currently no active campaigns. Please check back later!"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "a77aaf39c969439984fedea81fe1222a": {
+          "id": "a77aaf39c969439984fedea81fe1222a",
+          "stepType": "TextPrompt",
+          "name": "getCampaignName",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter the campaign name"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "a59c3de329984b979cbde89241b1e5e6",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        }
+      },
+      "edges": [
+        {
+          "id": "c53edc6ba2ae47268c2ea11d3d1fe85b",
+          "edgeType": "Edge",
+          "source": "eb6e7a0786984cbab6f7487262d4b74d",
+          "target": "133ddaa865d44f38ad2084caddc7b418",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "bcc4b4d9b53c4b5dbad71f4bafef96f0",
+          "edgeType": "Edge",
+          "source": "f7a7b5025fa7483e8348e8582a312393",
+          "target": "bf269afb792c45d59d9121d830a5e774",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "3cefd003c40e4a4ba21f45a471a10175",
+          "edgeType": "Edge",
+          "source": "feb50a0f81f44274baa4aa5cc3e77c61",
+          "target": "fe57df9355724229b5f2a5ccf5f35a11",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "b4ea7cb6466e4dfba3b59610dee91695",
+          "edgeType": "Edge",
+          "source": "4f5581e12ddb4d74958318b3e9e58e13",
+          "target": "5a8b05a1f8f749159516dd2d40cce363",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d300be9fd0d545a890e44f5dde334330",
+          "edgeType": "Edge",
+          "source": "fe57df9355724229b5f2a5ccf5f35a11",
+          "target": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "7dbaea583cef45c8a3f5424f9052c449",
+          "edgeType": "Edge",
+          "source": "039aecc8ef10405dad4785890b84784f",
+          "target": "feb50a0f81f44274baa4aa5cc3e77c61",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "72e6371fa71c46c8a8eef1e409c28074",
+          "edgeType": "Edge",
+          "source": "bf269afb792c45d59d9121d830a5e774",
+          "target": "0a53dbc10a034153a1a8a7fe382491b9",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "92444c4b8f7c4108b777e552901f29c6",
+          "edgeType": "Edge",
+          "source": "5a8b05a1f8f749159516dd2d40cce363",
+          "target": "cb639830ffb0412d85f362220bb1a595",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d7e9fdf37f9240aa9f430ba8c21c403f",
+          "edgeType": "Edge",
+          "source": "cb639830ffb0412d85f362220bb1a595",
+          "target": "38e6215ce6424baab5157e5f03e86c30",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "15e24057064145e6a8d32aae3caedc07",
+          "edgeType": "Branch",
+          "source": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "target": "eb6e7a0786984cbab6f7487262d4b74d",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.askcampaignaction=active",
+            "mode": "query"
+          },
+          "label": "lookupActivecampaigns"
+        },
+        {
+          "id": "8e44e3a4dd764c5da26703356d757f7c",
+          "edgeType": "Branch",
+          "source": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "target": "f1315b8d75874a32a7e5e3c9544f04b6",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "mode": "query",
+            "value": ""
+          },
+          "label": "register campaign"
+        },
+        {
+          "id": "6240ea1de3aa4d9ebb966bc399b89e28",
+          "edgeType": "Edge",
+          "source": "f1315b8d75874a32a7e5e3c9544f04b6",
+          "target": "e412c23849d14b3d827835ef8ba1dfca",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "774fb6e3eb9e47c6a05e59f9dab5214b",
+          "edgeType": "Edge",
+          "source": "e412c23849d14b3d827835ef8ba1dfca",
+          "target": "4f5581e12ddb4d74958318b3e9e58e13",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "747f5291247e4e59b6b21ab65477ef37",
+          "edgeType": "Edge",
+          "source": "133ddaa865d44f38ad2084caddc7b418",
+          "target": "5effd3b51c9143a0adc247ef2fbe7499",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "c6a32e07a7df4787b51a79db27f28219",
+          "edgeType": "Branch",
+          "source": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "target": "a77aaf39c969439984fedea81fe1222a",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "",
+            "mode": "query"
+          },
+          "label": "details"
+        },
+        {
+          "id": "2d2cac8a76454e81882411e68599626f",
+          "edgeType": "Edge",
+          "source": "a77aaf39c969439984fedea81fe1222a",
+          "target": "f7a7b5025fa7483e8348e8582a312393",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "172e1bd8b9b14304ae38ae301c7dd9fc": {
+      "id": "172e1bd8b9b14304ae38ae301c7dd9fc",
+      "name": "askcampaignaction",
+      "label": "AskCampaignAction",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "View campaign details",
+          "value": "details"
+        },
+        {
+          "label": "Register for a campaign",
+          "value": "register"
+        },
+        {
+          "label": "See active campaigns",
+          "value": "active",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "fe57df9355724229b5f2a5ccf5f35a11",
+      "isHidden": false
+    },
+    "ada707be0181408097596f4ded5945f0": {
+      "id": "ada707be0181408097596f4ded5945f0",
+      "name": "lookupcampaigndetails",
+      "label": "Lookupcampaigndetails",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "category": "vaInputs",
+      "nodeId": "f7a7b5025fa7483e8348e8582a312393",
+      "isHidden": false
+    },
+    "88b5ca2e2b8f410ab3fc7e98d5f3b1c4": {
+      "id": "88b5ca2e2b8f410ab3fc7e98d5f3b1c4",
+      "name": "registercampaign",
+      "label": "RegisterCampaign",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "inactive": false,
+      "category": "vaInputs",
+      "nodeId": "5a8b05a1f8f749159516dd2d40cce363",
+      "isHidden": false
+    },
+    "9807e35aee3f40e7819655403dc584ff": {
+      "id": "9807e35aee3f40e7819655403dc584ff",
+      "name": "active_campaigns",
+      "label": "Active Campaigns",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "category": "vaInputs",
+      "nodeId": "eb6e7a0786984cbab6f7487262d4b74d",
+      "isHidden": false
+    },
+    "403203aea34f45b197b1756eeaa8f357": {
+      "id": "403203aea34f45b197b1756eeaa8f357",
+      "name": "getcampaignname",
+      "label": "GetCampaignName",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzA1NjQwMzE0NCBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "f1315b8d75874a32a7e5e3c9544f04b6",
+      "isHidden": false
+    },
+    "2105a9c0660147c0a0e3b72a55e43954": {
+      "id": "2105a9c0660147c0a0e3b72a55e43954",
+      "name": "username",
+      "label": "Username",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzA1NjQ0MDA1MiBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "e412c23849d14b3d827835ef8ba1dfca",
+      "isHidden": false
+    },
+    "6bdbe0a4575e492fb1cb0fd8fc4338d2": {
+      "id": "6bdbe0a4575e492fb1cb0fd8fc4338d2",
+      "name": "useremail",
+      "label": "Useremail",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzA1NjQ4MDkwNCBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "4f5581e12ddb4d74958318b3e9e58e13",
+      "isHidden": false
+    },
+    "a59c3de329984b979cbde89241b1e5e6": {
+      "id": "a59c3de329984b979cbde89241b1e5e6",
+      "name": "getcampaignname_2",
+      "label": "GetCampaignName (2)",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzE2MTU1MDY0NSBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "a77aaf39c969439984fedea81fe1222a",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>campaign_lookup</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>true</modify_confirmation_enabled>
+        <name>campaign_lookup</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 10:15:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>4d5695959f7f22107f448c3f9224ab5b</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_name>campaign_lookup</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_cb_topic_4d5695959f7f22107f448c3f9224ab5b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 12:29:33</sys_updated_on>
+        <title>campaign_lookup</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="DELETE" query="documentkey=4d5695959f7f22107f448c3f9224ab5b"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_cb_topic_4d5695959f7f22107f448c3f9224ab5b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic"><sys_cb_topic action="INSERT_OR_UPDATE"><applicability/><applicability_mode>query</applicability_mode><autopilot_topic>false</autopilot_topic><category/><channels/><connect_queue/><context_profiles/><description>ssist users in accessing campaign information — details, registration, and active campaign list.</description><dialog_acts_enabled>true</dialog_acts_enabled><expose_on_palette>false</expose_on_palette><flexible_conversation_switching>false</flexible_conversation_switching><foundational>false</foundational><graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "039aecc8ef10405dad4785890b84784f": {
+          "id": "039aecc8ef10405dad4785890b84784f",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "0a53dbc10a034153a1a8a7fe382491b9": {
+          "id": "0a53dbc10a034153a1a8a7fe382491b9",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "feb50a0f81f44274baa4aa5cc3e77c61": {
+          "id": "feb50a0f81f44274baa4aa5cc3e77c61",
+          "stepType": "TextOutput",
+          "name": "Greeting",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Hello! I can help you with campaigns. Would you like to:"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "1️⃣ View campaign details"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "2️⃣ Register for a campaign"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "3️⃣ See active campaigns?”"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "be2bc02ed80343b9bf28465eac9f1f3a"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "fe57df9355724229b5f2a5ccf5f35a11": {
+          "name": "askCampaignAction",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please choose one of the following:"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "1. View campaign details"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "2. Register for a campaign"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "3. See active campaigns"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "172e1bd8b9b14304ae38ae301c7dd9fc",
+          "detailDescription": "",
+          "id": "fe57df9355724229b5f2a5ccf5f35a11",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "26e7d8ac6f5647c6bbf668311f745ef7": {
+          "id": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "f7a7b5025fa7483e8348e8582a312393": {
+          "id": "f7a7b5025fa7483e8348e8582a312393",
+          "stepType": "LookupRecord",
+          "name": "lookupcampaigndetails",
+          "condition": {
+            "mode": "glide_query",
+            "value": "campaign_name={{vaInputs.lookupcampaigndetails.campaign_name}}^start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()^description={{vaInputs.lookupcampaigndetails.description}}"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "ada707be0181408097596f4ded5945f0"
+        },
+        "bf269afb792c45d59d9121d830a5e774": {
+          "id": "bf269afb792c45d59d9121d830a5e774",
+          "stepType": "TextOutput",
+          "name": "returncampaigndetails",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Name : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Campaign Name"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Start date :  "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.start_date}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Start Date"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "End date : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.end_date}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛end date"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Description : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.description}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Description"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "bc5a140955dc46e692e4828fdd9f9a29"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "38e6215ce6424baab5157e5f03e86c30": {
+          "id": "38e6215ce6424baab5157e5f03e86c30",
+          "stepType": "ImplicitEnd"
+        },
+        "5a8b05a1f8f749159516dd2d40cce363": {
+          "id": "5a8b05a1f8f749159516dd2d40cce363",
+          "stepType": "CrudAction",
+          "name": "registerCampaign",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "campaign_name",
+                  "expression": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                            "displayValue": "Input Variables➛Lookupcampaigndetails➛Campaign Name"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "79a54b304ec34b7997c088f82a02f7a0"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "name",
+                  "expression": "{{vaInputs.lookupcampaigndetails.name}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.lookupcampaigndetails.name}}",
+                            "displayValue": "Input Variables➛Lookupcampaigndetails➛name"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "e33a7dd65b8b400cbf3d0f42e189533d"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "email",
+                  "expression": "{{vaInputs.lookupcampaigndetails.email}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.lookupcampaigndetails.email}}",
+                            "displayValue": "Input Variables➛Lookupcampaigndetails➛email"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "da0ce4f055864d4e905462d710a63feb"
+                }
+              ]
+            },
+            "queryString": "campaign_name={{vaInputs.lookupcampaigndetails.campaign_name}}^name={{vaInputs.lookupcampaigndetails.name}}^email={{vaInputs.lookupcampaigndetails.email}}"
+          },
+          "mode": "create",
+          "record": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "88b5ca2e2b8f410ab3fc7e98d5f3b1c4"
+        },
+        "cb639830ffb0412d85f362220bb1a595": {
+          "id": "cb639830ffb0412d85f362220bb1a595",
+          "stepType": "TextOutput",
+          "name": "confirmregistration",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "You're successfully registered for the "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.campaign_name}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛Campaign Name"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "with the email "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupcampaigndetails.email}}",
+                        "displayValue": "Input Variables➛Lookupcampaigndetails➛email"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "1326950068644d4d9003ea7b14a3dee3"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "5effd3b51c9143a0adc247ef2fbe7499": {
+          "id": "5effd3b51c9143a0adc247ef2fbe7499",
+          "stepType": "ImplicitEnd"
+        },
+        "eb6e7a0786984cbab6f7487262d4b74d": {
+          "id": "eb6e7a0786984cbab6f7487262d4b74d",
+          "stepType": "LookupRecord",
+          "name": "active campaigns",
+          "condition": {
+            "mode": "glide_query",
+            "value": "start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "9807e35aee3f40e7819655403dc584ff"
+        },
+        "f1315b8d75874a32a7e5e3c9544f04b6": {
+          "id": "f1315b8d75874a32a7e5e3c9544f04b6",
+          "stepType": "TextPrompt",
+          "name": "getCampaignName",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter the name of the campaign you would like to register for."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "403203aea34f45b197b1756eeaa8f357",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "e412c23849d14b3d827835ef8ba1dfca": {
+          "id": "e412c23849d14b3d827835ef8ba1dfca",
+          "stepType": "TextPrompt",
+          "name": "username",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Got it! Can you please enter your full name?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "2105a9c0660147c0a0e3b72a55e43954",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "4f5581e12ddb4d74958318b3e9e58e13": {
+          "id": "4f5581e12ddb4d74958318b3e9e58e13",
+          "stepType": "TextPrompt",
+          "name": "useremail",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Great! Can you please provide your email address for registration?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "6bdbe0a4575e492fb1cb0fd8fc4338d2",
+          "detailDescription": "",
+          "inputType": {
+            "format": "33513d135b1200101f254d3ba881c7d5",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "133ddaa865d44f38ad2084caddc7b418": {
+          "id": "133ddaa865d44f38ad2084caddc7b418",
+          "stepType": "TableOutput",
+          "name": "returnActiveCampaigns",
+          "header": {
+            "value": "",
+            "mode": "simple"
+          },
+          "displayColumnHeaders": true,
+          "dataSourceType": "table",
+          "script": "",
+          "tableName": "x_snc_zenithcare_x_zenithcare_campaign",
+          "sortByColumns": [],
+          "tableCondition": {
+            "mode": "glide_query",
+            "value": "start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()"
+          },
+          "columns": [
+            {
+              "key": "campaign_name",
+              "value": "Campaign Name",
+              "label": "Campaign Name"
+            },
+            {
+              "key": "description",
+              "value": "Description",
+              "label": "Description"
+            },
+            {
+              "key": "start_date",
+              "value": "Start Date",
+              "label": "Start Date"
+            },
+            {
+              "key": "end_date",
+              "value": "end date",
+              "label": "end date"
+            }
+          ],
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "There are currently no active campaigns. Please check back later!"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "a77aaf39c969439984fedea81fe1222a": {
+          "id": "a77aaf39c969439984fedea81fe1222a",
+          "stepType": "TextPrompt",
+          "name": "getCampaignName",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter the campaign name"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "a59c3de329984b979cbde89241b1e5e6",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        }
+      },
+      "edges": [
+        {
+          "id": "c53edc6ba2ae47268c2ea11d3d1fe85b",
+          "edgeType": "Edge",
+          "source": "eb6e7a0786984cbab6f7487262d4b74d",
+          "target": "133ddaa865d44f38ad2084caddc7b418",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "bcc4b4d9b53c4b5dbad71f4bafef96f0",
+          "edgeType": "Edge",
+          "source": "f7a7b5025fa7483e8348e8582a312393",
+          "target": "bf269afb792c45d59d9121d830a5e774",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "3cefd003c40e4a4ba21f45a471a10175",
+          "edgeType": "Edge",
+          "source": "feb50a0f81f44274baa4aa5cc3e77c61",
+          "target": "fe57df9355724229b5f2a5ccf5f35a11",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "b4ea7cb6466e4dfba3b59610dee91695",
+          "edgeType": "Edge",
+          "source": "4f5581e12ddb4d74958318b3e9e58e13",
+          "target": "5a8b05a1f8f749159516dd2d40cce363",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d300be9fd0d545a890e44f5dde334330",
+          "edgeType": "Edge",
+          "source": "fe57df9355724229b5f2a5ccf5f35a11",
+          "target": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "7dbaea583cef45c8a3f5424f9052c449",
+          "edgeType": "Edge",
+          "source": "039aecc8ef10405dad4785890b84784f",
+          "target": "feb50a0f81f44274baa4aa5cc3e77c61",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "72e6371fa71c46c8a8eef1e409c28074",
+          "edgeType": "Edge",
+          "source": "bf269afb792c45d59d9121d830a5e774",
+          "target": "0a53dbc10a034153a1a8a7fe382491b9",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "92444c4b8f7c4108b777e552901f29c6",
+          "edgeType": "Edge",
+          "source": "5a8b05a1f8f749159516dd2d40cce363",
+          "target": "cb639830ffb0412d85f362220bb1a595",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "d7e9fdf37f9240aa9f430ba8c21c403f",
+          "edgeType": "Edge",
+          "source": "cb639830ffb0412d85f362220bb1a595",
+          "target": "38e6215ce6424baab5157e5f03e86c30",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "15e24057064145e6a8d32aae3caedc07",
+          "edgeType": "Branch",
+          "source": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "target": "eb6e7a0786984cbab6f7487262d4b74d",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.askcampaignaction=active",
+            "mode": "query"
+          },
+          "label": "lookupActivecampaigns"
+        },
+        {
+          "id": "8e44e3a4dd764c5da26703356d757f7c",
+          "edgeType": "Branch",
+          "source": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "target": "f1315b8d75874a32a7e5e3c9544f04b6",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "mode": "query",
+            "value": ""
+          },
+          "label": "register campaign"
+        },
+        {
+          "id": "6240ea1de3aa4d9ebb966bc399b89e28",
+          "edgeType": "Edge",
+          "source": "f1315b8d75874a32a7e5e3c9544f04b6",
+          "target": "e412c23849d14b3d827835ef8ba1dfca",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "774fb6e3eb9e47c6a05e59f9dab5214b",
+          "edgeType": "Edge",
+          "source": "e412c23849d14b3d827835ef8ba1dfca",
+          "target": "4f5581e12ddb4d74958318b3e9e58e13",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "747f5291247e4e59b6b21ab65477ef37",
+          "edgeType": "Edge",
+          "source": "133ddaa865d44f38ad2084caddc7b418",
+          "target": "5effd3b51c9143a0adc247ef2fbe7499",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "c6a32e07a7df4787b51a79db27f28219",
+          "edgeType": "Branch",
+          "source": "26e7d8ac6f5647c6bbf668311f745ef7",
+          "target": "a77aaf39c969439984fedea81fe1222a",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "",
+            "mode": "query"
+          },
+          "label": "details"
+        },
+        {
+          "id": "2d2cac8a76454e81882411e68599626f",
+          "edgeType": "Edge",
+          "source": "a77aaf39c969439984fedea81fe1222a",
+          "target": "f7a7b5025fa7483e8348e8582a312393",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "172e1bd8b9b14304ae38ae301c7dd9fc": {
+      "id": "172e1bd8b9b14304ae38ae301c7dd9fc",
+      "name": "askcampaignaction",
+      "label": "AskCampaignAction",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "View campaign details",
+          "value": "details"
+        },
+        {
+          "label": "Register for a campaign",
+          "value": "register"
+        },
+        {
+          "label": "See active campaigns",
+          "value": "active",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "fe57df9355724229b5f2a5ccf5f35a11",
+      "isHidden": false
+    },
+    "ada707be0181408097596f4ded5945f0": {
+      "id": "ada707be0181408097596f4ded5945f0",
+      "name": "lookupcampaigndetails",
+      "label": "Lookupcampaigndetails",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "category": "vaInputs",
+      "nodeId": "f7a7b5025fa7483e8348e8582a312393",
+      "isHidden": false
+    },
+    "88b5ca2e2b8f410ab3fc7e98d5f3b1c4": {
+      "id": "88b5ca2e2b8f410ab3fc7e98d5f3b1c4",
+      "name": "registercampaign",
+      "label": "RegisterCampaign",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "inactive": false,
+      "category": "vaInputs",
+      "nodeId": "5a8b05a1f8f749159516dd2d40cce363",
+      "isHidden": false
+    },
+    "9807e35aee3f40e7819655403dc584ff": {
+      "id": "9807e35aee3f40e7819655403dc584ff",
+      "name": "active_campaigns",
+      "label": "Active Campaigns",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "category": "vaInputs",
+      "nodeId": "eb6e7a0786984cbab6f7487262d4b74d",
+      "isHidden": false
+    },
+    "403203aea34f45b197b1756eeaa8f357": {
+      "id": "403203aea34f45b197b1756eeaa8f357",
+      "name": "getcampaignname",
+      "label": "GetCampaignName",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzA1NjQwMzE0NCBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "f1315b8d75874a32a7e5e3c9544f04b6",
+      "isHidden": false
+    },
+    "2105a9c0660147c0a0e3b72a55e43954": {
+      "id": "2105a9c0660147c0a0e3b72a55e43954",
+      "name": "username",
+      "label": "Username",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzA1NjQ0MDA1MiBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "e412c23849d14b3d827835ef8ba1dfca",
+      "isHidden": false
+    },
+    "6bdbe0a4575e492fb1cb0fd8fc4338d2": {
+      "id": "6bdbe0a4575e492fb1cb0fd8fc4338d2",
+      "name": "useremail",
+      "label": "Useremail",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzA1NjQ4MDkwNCBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "4f5581e12ddb4d74958318b3e9e58e13",
+      "isHidden": false
+    },
+    "a59c3de329984b979cbde89241b1e5e6": {
+      "id": "a59c3de329984b979cbde89241b1e5e6",
+      "name": "getcampaignname_2",
+      "label": "GetCampaignName (2)",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzE2MTU1MDY0NSBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "a77aaf39c969439984fedea81fe1222a",
+      "isHidden": false
+    }
+  }
+}</graph><key_phrases>campaign_lookup</key_phrases><library>false</library><live_agent>false</live_agent><model_type>nlu_keyword</model_type><modify_confirmation_enabled>true</modify_confirmation_enabled><name>campaign_lookup</name><nlu_intent/><nlu_intent_label/><nlu_model/><nlu_model_label/><nlu_provider/><palette_label/><roles/><root_topic_id/><secure_custom_input_control>false</secure_custom_input_control><source_topic_id/><sys_class_name>sys_cb_topic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 10:15:02</sys_created_on><sys_domain>global</sys_domain><sys_id>4d5695959f7f22107f448c3f9224ab5b</sys_id><sys_mod_count>31</sys_mod_count><sys_name>campaign_lookup</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_cb_topic_4d5695959f7f22107f448c3f9224ab5b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-06 12:29:33</sys_updated_on><title>campaign_lookup</title><triggerable_by_notification>false</triggerable_by_notification><type>STANDARD</type></sys_cb_topic><sys_translated_text action="delete_multiple" query="documentkey=4d5695959f7f22107f448c3f9224ab5b"/></record_update>]]></payload>
+        <payload_hash>-1676629460</payload_hash>
+        <record_name>campaign_lookup</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 12:29:33</sys_created_on>
+        <sys_id>d7484c4e9f7722107f448c3f9224abac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991f00daf00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 12:29:33</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>1f484c4e277722101eeb3262c3a722ab</update_guid>
+        <update_guid_history>1f484c4e277722101eeb3262c3a722ab:-1676629460,5aa7cccea67722105bdbcc1e66e23ac2:-1569766335,fb5700ce1a772210cfb343fdc8ecb8d6:-1761800538,77b5000a5a772210157858878e4a7cd4:-1078526459,ccc877b9af37221032c72e3d5673efdb:-119081092,565b23bd83f32210c7324dbd8941c5c5:-920977319,c3aae33d24f32210e3c7cc281dc1c5ee:-977447554,6f0ae33dd5f3221025a581b4def8bbe8:-1447381267,d0e9eff9a9f322101dec6777ccc1161b:-954806882,b7692b79e4f32210851cc2cfc9f7d268:1289054915,b83923f918f32210efd392ae837cfc6c:-132620766,e1c423f18ff32210a7f312e30cbbcba5:53654160,e6f1e77153f32210b22a8124bf5c5265:690803942,77f0c03d133362103aed935eea7a3f7d:1547610588,ed5feb2578ff2210e34aca9379d3f0da:687309330,a92f2f25abff2210f71511a6eb6785ea:374915541,ce5de3e145ff2210f3058cbe77deada7:-1768235417,4fecafa101ff22109ef60f040e67e97a:219551924,fbacaf6125ff2210d00c295d650fabff:-677034520,b63cab6167ff2210ced77107699d3386:2002790647,302406a1ff7722109560364dd5da498c:177877874,0bff35e954372210d7ab3e2f0943061b:369080887,563cb165783722100b028c13135c4b72:-1285827142,a47971615f372210cca53763ca0ebcd1:-710057494,e229f921ae372210e341ca3d8ba38bd4:-55423748,08e779ed2af3221083077c2938ecdb0d:-1460048009,fee63de989f322108a39848212f72803:1574179483,9246396dc7f32210d3048ffb01d4741f:441572819,d311fda5e6f32210ccbe1f230290ddb6:1099495317,8afb69ed7eb32210df39116c8b264174:358543284,6b4cd59d5e7f22107eb66c53b5fb116e:-1352437268,09569595d47f2210266a170227afce5d:1570510543</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-07 05:57:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic">sys_cb_topic</sys_db_object>
+        <sys_id>05c3d923b9cb4fa983de42f1b021c8b9</sys_id>
+        <sys_metadata>4d5695959f7f22107f448c3f9224ab5b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>campaign_lookup</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_4d5695959f7f22107f448c3f9224ab5b</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_4d5695959f7f22107f448c3f9224ab5b">d7484c4e9f7722107f448c3f9224abac</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-07 05:57:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

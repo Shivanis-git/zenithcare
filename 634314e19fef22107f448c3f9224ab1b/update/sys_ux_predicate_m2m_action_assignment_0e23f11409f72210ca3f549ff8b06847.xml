@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_predicate_m2m_action_assignment">
+    <sys_ux_predicate_m2m_action_assignment action="INSERT_OR_UPDATE">
+        <declarative_action_assignment display_value="approve">ca23f1140ef7221046f71977498e2883</declarative_action_assignment>
+        <predicate display_value="My Tasks">4223f114caf7221036f8e43f81c6da52</predicate>
+        <sys_class_name>sys_ux_predicate_m2m_action_assignment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 09:47:12</sys_created_on>
+        <sys_id>0e23f11409f72210ca3f549ff8b06847</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_predicate_m2m_action_assignment_0e23f11409f72210ca3f549ff8b06847</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 09:47:12</sys_updated_on>
+    </sys_ux_predicate_m2m_action_assignment>
+</record_update>

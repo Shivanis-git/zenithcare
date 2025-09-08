@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_snc_zenithcare_x_zenithcare_health_service">x_snc_zenithcare_x_zenithcare_health_service</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>HS</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-24 11:08:45</sys_created_on>
+        <sys_id>3c293cf19fa322107f448c3f9224ab20</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>HS</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_number_3c293cf19fa322107f448c3f9224ab20</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-24 11:08:45</sys_updated_on>
+    </sys_number>
+</record_update>

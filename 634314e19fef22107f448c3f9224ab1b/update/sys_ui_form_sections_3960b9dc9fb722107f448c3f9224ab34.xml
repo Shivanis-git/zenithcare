@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="3960b9dc9fb722107f448c3f9224ab34" sys_domain="global" table="x_snc_zenithcare_appointment" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 09:35:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7560b9dc9fb722107f448c3f9224ab38</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_zenithcare_appointment" name="x_snc_zenithcare_appointment" sys_domain="global" view="a88e7c0ab2e32210cf4db1d044e23e63">3960b9dc9fb722107f448c3f9224ab34</sys_ui_form>
+            <sys_ui_section caption="Appointment Form" display_value="Appointment Form" name="x_snc_zenithcare_appointment" sys_domain="global" view="a88e7c0ab2e32210cf4db1d044e23e63">d8bebc4a9fe322107f448c3f9224abf9</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 09:35:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 09:35:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f160b9dc9fb722107f448c3f9224ab39</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_zenithcare_appointment" name="x_snc_zenithcare_appointment" sys_domain="global" view="a88e7c0ab2e32210cf4db1d044e23e63">3960b9dc9fb722107f448c3f9224ab34</sys_ui_form>
+            <sys_ui_section caption="Additional Information" display_value="Additional Information" name="x_snc_zenithcare_appointment" sys_domain="global" view="a88e7c0ab2e32210cf4db1d044e23e63">f160b9dc9fb722107f448c3f9224ab33</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 09:35:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_zenithcare_appointment</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 09:35:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3960b9dc9fb722107f448c3f9224ab34</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_zenithcare_appointment</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_3960b9dc9fb722107f448c3f9224ab34</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 09:35:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Dashboard Experience 0" name="workspace-dashboard-experience-0">a88e7c0ab2e32210cf4db1d044e23e63</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

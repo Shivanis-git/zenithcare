@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config_element_attribute">
+    <sys_sg_view_config_element_attribute action="DELETE">
+        <creation_method/>
+        <description/>
+        <name display_value="FieldLabel">c90fd1c2b7321010df65f6efce11a9d2</name>
+        <sys_class_name>sys_sg_view_config_element_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:38</sys_created_on>
+        <sys_id>c14675d89ff722107f448c3f9224ab4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>c90fd1c2b7321010df65f6efce11a9d2</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_view_config_element_attribute_c14675d89ff722107f448c3f9224ab4c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:00:38</sys_updated_on>
+        <translated_value/>
+        <value>phone</value>
+        <view_config_element display_value="phone-FieldLabel">414675d89ff722107f448c3f9224ab4a</view_config_element>
+    </sys_sg_view_config_element_attribute>
+    <sys_translated_text action="DELETE" query="documentkey=c14675d89ff722107f448c3f9224ab4c"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_view_config_element_attribute_c14675d89ff722107f448c3f9224ab4c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config_element_attribute"><sys_sg_view_config_element_attribute action="INSERT_OR_UPDATE"><creation_method/><description/><name display_value="FieldLabel">c90fd1c2b7321010df65f6efce11a9d2</name><sys_class_name>sys_sg_view_config_element_attribute</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-01 10:00:38</sys_created_on><sys_id>c14675d89ff722107f448c3f9224ab4c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>c90fd1c2b7321010df65f6efce11a9d2</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_view_config_element_attribute_c14675d89ff722107f448c3f9224ab4c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-01 10:00:38</sys_updated_on><translated_value/><value>phone</value><view_config_element display_value="phone-FieldLabel">414675d89ff722107f448c3f9224ab4a</view_config_element></sys_sg_view_config_element_attribute><sys_translated_text action="delete_multiple" query="documentkey=c14675d89ff722107f448c3f9224ab4c"/></record_update>]]></payload>
+        <payload_hash>-403149742</payload_hash>
+        <record_name>c90fd1c2b7321010df65f6efce11a9d2</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:38</sys_created_on>
+        <sys_id>c14675d89ff722107f448c3f9224ab4e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19904b8b6b20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:00:38</sys_updated_on>
+        <type>Card element attribute</type>
+        <update_guid>c54675d8a7f72210bd947b2b038eef4d</update_guid>
+        <update_guid_history>c54675d8a7f72210bd947b2b038eef4d:-403149742</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-02 14:32:51</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_view_config_element_attribute">sys_sg_view_config_element_attribute</sys_db_object>
+        <sys_id>37c9ec22e59244d49ef844cd9e26d171</sys_id>
+        <sys_metadata>c14675d89ff722107f448c3f9224ab4c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>c90fd1c2b7321010df65f6efce11a9d2</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_view_config_element_attribute_c14675d89ff722107f448c3f9224ab4c</sys_update_name>
+        <sys_update_version display_value="sys_sg_view_config_element_attribute_c14675d89ff722107f448c3f9224ab4c">c14675d89ff722107f448c3f9224ab4e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 14:32:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

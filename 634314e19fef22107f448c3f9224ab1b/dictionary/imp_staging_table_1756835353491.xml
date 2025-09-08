@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3a1be8389fb362107f448c3f9224ab4a" extends="sys_import_set_row" label="NLU Batch Test Stage Table" max_length="40" name="imp_staging_table_1756835353491" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=book_appointment'" label="book_appointment'" max_length="40" name="u_book_appointment_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Is it possible to schedule a visit on Friday?" label="Is it possible to schedule a visit on Friday?" max_length="40" name="u_is_it_possib_sit_on_friday_" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="DELETE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>x_zenithcare_dashboard_metrics Table</name>
+        <retention_policy/>
+        <source>x_snc_zenithcare_x_zenithcare_dashboard_metrics</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 06:11:02</sys_created_on>
+        <sys_id>659ef04a9fe322107f448c3f9224ab76</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_zenithcare_dashboard_metrics Table</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>ais_datasource_659ef04a9fe322107f448c3f9224ab76</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 06:11:02</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>ais_datasource_659ef04a9fe322107f448c3f9224ab76</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource"><ais_datasource action="INSERT_OR_UPDATE"><active>true</active><conflict>false</conflict><filter/><force_late_binding>false</force_late_binding><name>x_zenithcare_dashboard_metrics Table</name><retention_policy/><source>x_snc_zenithcare_x_zenithcare_dashboard_metrics</source><sys_class_name>ais_datasource</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 06:11:02</sys_created_on><sys_id>659ef04a9fe322107f448c3f9224ab76</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_zenithcare_dashboard_metrics Table</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>ais_datasource_659ef04a9fe322107f448c3f9224ab76</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 06:11:02</sys_updated_on><type>internal</type></ais_datasource></record_update>]]></payload>
+        <payload_hash>1177068667</payload_hash>
+        <record_name>x_zenithcare_dashboard_metrics Table</record_name>
+        <reverted_from/>
+        <source>454e8d30dd2222107f44f6dc15354eb3</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-07-02 17:04:21</sys_created_on>
+        <sys_id>e19ef04a9fe322107f448c3f9224ab9e</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>197cc18b6080000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>AI Search Indexed Source</type>
+        <update_guid>a19ef04ae2e32210d876c17c4633669e</update_guid>
+        <update_guid_history>a19ef04ae2e32210d876c17c4633669e:1177068667</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_zenithcare_dashboard_metrics Table">b844eee09fb722107f448c3f9224ab34</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-02 08:00:06</sys_created_on>
+        <sys_db_object display_value="" name="ais_datasource">ais_datasource</sys_db_object>
+        <sys_id>9889407ed59e43cfa66614450dc98e69</sys_id>
+        <sys_metadata>659ef04a9fe322107f448c3f9224ab76</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_zenithcare_dashboard_metrics Table</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>ais_datasource_659ef04a9fe322107f448c3f9224ab76</sys_update_name>
+        <sys_update_version display_value="ais_datasource_659ef04a9fe322107f448c3f9224ab76">e19ef04a9fe322107f448c3f9224ab9e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 08:00:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

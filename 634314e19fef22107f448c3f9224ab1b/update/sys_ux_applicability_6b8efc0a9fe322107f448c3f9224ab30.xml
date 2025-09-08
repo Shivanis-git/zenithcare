@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_snc_zenithcare.Audience for app dashboard-experience</api_name>
+        <description/>
+        <name>Audience for app dashboard-experience</name>
+        <role_names/>
+        <roles>fb4354e19fef22107f448c3f9224ab24,2ce9ecf99f2322107f448c3f9224ab3d,eb79f4359fa322107f448c3f9224ab65,374354e19fef22107f448c3f9224ab28,ff4354e19fef22107f448c3f9224ab12,3b4354e19fef22107f448c3f9224ab16,334354e19fef22107f448c3f9224ab1a,7b4354e19fef22107f448c3f9224ab1d,374354e19fef22107f448c3f9224ab0e,b34354e19fef22107f448c3f9224ab21</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 06:10:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6b8efc0a9fe322107f448c3f9224ab30</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app dashboard-experience</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_applicability_6b8efc0a9fe322107f448c3f9224ab30</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 06:10:54</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

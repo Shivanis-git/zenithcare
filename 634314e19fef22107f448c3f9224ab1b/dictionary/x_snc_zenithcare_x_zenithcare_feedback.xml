@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="86af68359f6322107f448c3f9224ab7d" label="x_zenithcare_feedback" max_length="40" name="x_snc_zenithcare_x_zenithcare_feedback" text_index="true" type="collection">
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Appointment" max_length="32" name="appointment" reference="x_snc_zenithcare_appointment" type="reference"/>
+        <element label="Submitted_on" max_length="255" name="submitted_on" type="glide_date_time"/>
+        <element label="Analytics Notes" max_length="40" name="analytics_notes" type="string_full_utf8"/>
+        <element label="Service" max_length="32" name="service" reference="x_snc_zenithcare_health_service" type="reference"/>
+        <element label="Comments" max_length="40" name="comments" type="string_full_utf8"/>
+        <element label="Submitted_by" max_length="32" name="submitted_by" reference="sys_user" type="reference"/>
+        <element label="Student" max_length="32" name="student" reference="x_snc_zenithcare_x_zenithcare_student_profile" type="reference"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="Reviewed" sequence="1" value="reviewed"/>
+                <element inactive_on_update="false" label="Analyzed" sequence="2" value="analyzed"/>
+            </choice>
+        </element>
+        <element choice="1" label="Rating" max_length="40" name="rating" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="1" sequence="0" value="Very Poor"/>
+                <element inactive_on_update="false" label="5" sequence="4" value="Excellent"/>
+                <element inactive_on_update="false" label="2" sequence="1" value="Poor"/>
+                <element inactive_on_update="false" label="3" sequence="2" value="Average"/>
+                <element inactive_on_update="false" label="4" sequence="3" value="Best"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <index name="index">
+            <element name="appointment"/>
+        </index>
+        <index name="index2">
+            <element name="service"/>
+        </index>
+        <index name="index3">
+            <element name="student"/>
+        </index>
+        <index name="index4">
+            <element name="submitted_by"/>
+        </index>
+        <index name="index5">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

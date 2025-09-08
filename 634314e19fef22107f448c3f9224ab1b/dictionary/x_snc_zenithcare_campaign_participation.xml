@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="27d551959f7f22107f448c3f9224ab46" label="x_zenithcare_campaign_participation" max_length="40" name="x_snc_zenithcare_campaign_participation" type="collection">
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_zenithcare_x_zenithcare_student_profile" type="reference"/>
+        <element label="Participation Notes" max_length="40" name="participation_notes" type="journal_input"/>
+        <element default="False" label="Feedback Provided" max_length="40" name="feedback_provided" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Participation ID" mandatory="true" max_length="40" name="number" read_only="true" type="string"/>
+        <element choice="1" display="true" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No Show" sequence="4" value="no_show"/>
+                <element inactive_on_update="false" label="Confirmed" sequence="1" value="confirmed"/>
+                <element inactive_on_update="false" label="Attended" sequence="2" value="attended"/>
+                <element inactive_on_update="false" label="Registered" sequence="0" value="registered"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+            </choice>
+        </element>
+        <element label="Registered On" mandatory="true" max_length="40" name="registered_on" type="glide_date_time"/>
+        <element label="Campaign Name" max_length="32" name="campaign_name" reference="x_snc_zenithcare_x_zenithcare_campaign" type="reference"/>
+        <index name="index">
+            <element name="campaign_name"/>
+        </index>
+        <index name="index2">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="DELETE">
+        <active>true</active>
+        <certified>false</certified>
+        <description>Analytics dashboard for ZenithCare: monitors appointments, completion rates, geo-alerts by severity, and average feedback ratings.</description>
+        <experience/>
+        <grid>48</grid>
+        <name>ZenithCare Analytics.</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 04:44:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c4ea244a9f6322107f448c3f9224ab73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ZenithCare Analytics.</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>par_dashboard_c4ea244a9f6322107f448c3f9224ab73</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 04:44:55</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>par_dashboard_c4ea244a9f6322107f448c3f9224ab73</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><certified>false</certified><description>Analytics dashboard for ZenithCare: monitors appointments, completion rates, geo-alerts by severity, and average feedback ratings.</description><experience/><grid>48</grid><name>ZenithCare Analytics.</name><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 04:44:55</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c4ea244a9f6322107f448c3f9224ab73</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ZenithCare Analytics.</sys_name><sys_overrides/><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>par_dashboard_c4ea244a9f6322107f448c3f9224ab73</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 04:44:55</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+        <payload_hash>1315652740</payload_hash>
+        <record_name>ZenithCare Analytics.</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 04:44:55</sys_created_on>
+        <sys_id>4cea6c4a9f6322107f448c3f9224ab66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198df8b282e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 04:44:55</sys_updated_on>
+        <type>PAR Dashboard</type>
+        <update_guid>08ea244acb63221019dc2880af2d9c75</update_guid>
+        <update_guid_history>08ea244acb63221019dc2880af2d9c75:1315652740</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="ZenithCare Analytics.">179da84e9f6322107f448c3f9224ab83</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 04:56:54</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard">par_dashboard</sys_db_object>
+        <sys_id>79d7fee78a7c4b36953bb7d91fbb02b1</sys_id>
+        <sys_metadata>c4ea244a9f6322107f448c3f9224ab73</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ZenithCare Analytics.</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>par_dashboard_c4ea244a9f6322107f448c3f9224ab73</sys_update_name>
+        <sys_update_version display_value="par_dashboard_c4ea244a9f6322107f448c3f9224ab73">4cea6c4a9f6322107f448c3f9224ab66</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 04:56:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

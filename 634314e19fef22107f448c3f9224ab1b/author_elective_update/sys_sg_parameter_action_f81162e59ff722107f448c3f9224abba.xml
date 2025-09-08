@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_parameter_action">
+    <sys_sg_parameter_action action="DELETE">
+        <active>true</active>
+        <available_offline>false</available_offline>
+        <icon/>
+        <label>Availability</label>
+        <name>availability</name>
+        <parameter_screen display_value="Health Service Form Screen">8822ed159fbf22107f448c3f9224abcf</parameter_screen>
+        <parameter_section/>
+        <parent_id>219229199fbf22107f448c3f9224abff</parent_id>
+        <parent_table>sys_sg_input</parent_table>
+        <sys_class_name>sys_sg_parameter_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 10:20:04</sys_created_on>
+        <sys_id>f81162e59ff722107f448c3f9224abba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Availability</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_parameter_action_f81162e59ff722107f448c3f9224abba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 10:20:04</sys_updated_on>
+        <type>input_source</type>
+    </sys_sg_parameter_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_parameter_action_f81162e59ff722107f448c3f9224abba</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_parameter_action"><sys_sg_parameter_action action="INSERT_OR_UPDATE"><active>true</active><available_offline>false</available_offline><icon/><label>Availability</label><name>availability</name><parameter_screen display_value="Health Service Form Screen">8822ed159fbf22107f448c3f9224abcf</parameter_screen><parameter_section/><parent_id>219229199fbf22107f448c3f9224abff</parent_id><parent_table>sys_sg_input</parent_table><sys_class_name>sys_sg_parameter_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-05 10:20:04</sys_created_on><sys_id>f81162e59ff722107f448c3f9224abba</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Availability</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_parameter_action_f81162e59ff722107f448c3f9224abba</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-05 10:20:04</sys_updated_on><type>input_source</type></sys_sg_parameter_action></record_update>]]></payload>
+        <payload_hash>840163242</payload_hash>
+        <record_name>Availability</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 10:20:04</sys_created_on>
+        <sys_id>381162e59ff722107f448c3f9224abbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991963f1560000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 10:20:04</sys_updated_on>
+        <type>Input Form Action</type>
+        <update_guid>f81162e594f722100563e38617d1b6be</update_guid>
+        <update_guid_history>f81162e594f722100563e38617d1b6be:840163242</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 10:20:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_parameter_action">sys_sg_parameter_action</sys_db_object>
+        <sys_id>0e51f1b41fe24e40ab66079b3e35dc40</sys_id>
+        <sys_metadata>f81162e59ff722107f448c3f9224abba</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Availability</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_parameter_action_f81162e59ff722107f448c3f9224abba</sys_update_name>
+        <sys_update_version display_value="sys_sg_parameter_action_f81162e59ff722107f448c3f9224abba">381162e59ff722107f448c3f9224abbf</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 10:20:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

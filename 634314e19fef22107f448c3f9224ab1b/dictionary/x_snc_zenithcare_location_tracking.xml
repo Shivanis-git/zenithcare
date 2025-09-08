@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="707538ca9f3322107f448c3f9224ab4f" label="location tracking" max_length="40" name="x_snc_zenithcare_location_tracking" type="collection">
+        <element label="Student" max_length="32" name="student" reference="x_snc_zenithcare_x_zenithcare_student_profile" type="reference"/>
+        <element label="Accuracy (m)" max_length="40" name="accuracy_m" type="integer"/>
+        <element label="Timestamp" max_length="40" name="timestamp" type="glide_date_time"/>
+        <element choice="3" label="Source" max_length="40" name="source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Manual" sequence="1" value="manual"/>
+                <element inactive_on_update="false" label="Mobile App" sequence="0" value="mobile_app"/>
+                <element inactive_on_update="false" label="API" sequence="2" value="api"/>
+            </choice>
+        </element>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Location Log ID" max_length="40" name="number" type="string"/>
+        <element label="Longitude" max_length="38" name="longitude" type="decimal"/>
+        <element label="Latitude" max_length="38" name="latitude" type="decimal"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

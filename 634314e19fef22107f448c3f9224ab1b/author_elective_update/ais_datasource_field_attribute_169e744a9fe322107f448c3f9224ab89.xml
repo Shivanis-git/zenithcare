@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute">
+    <ais_datasource_field_attribute action="DELETE">
+        <attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute>
+        <datasource display_value="x_zenithcare_geoalerts Table">0e9e744a9fe322107f448c3f9224ab3d</datasource>
+        <field>sys_updated_on</field>
+        <source>x_snc_zenithcare_x_zenithcare_geoalerts</source>
+        <sys_class_name>ais_datasource_field_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 06:11:05</sys_created_on>
+        <sys_id>169e744a9fe322107f448c3f9224ab89</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_zenithcare_x_zenithcare_geoalerts.sys_updated_on</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>ais_datasource_field_attribute_169e744a9fe322107f448c3f9224ab89</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 06:11:05</sys_updated_on>
+        <value>sort_by_date</value>
+    </ais_datasource_field_attribute>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>ais_datasource_field_attribute_169e744a9fe322107f448c3f9224ab89</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute"><ais_datasource_field_attribute action="INSERT_OR_UPDATE"><attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute><datasource display_value="x_zenithcare_geoalerts Table">0e9e744a9fe322107f448c3f9224ab3d</datasource><field>sys_updated_on</field><source>x_snc_zenithcare_x_zenithcare_geoalerts</source><sys_class_name>ais_datasource_field_attribute</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 06:11:05</sys_created_on><sys_id>169e744a9fe322107f448c3f9224ab89</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_zenithcare_x_zenithcare_geoalerts.sys_updated_on</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>ais_datasource_field_attribute_169e744a9fe322107f448c3f9224ab89</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 06:11:05</sys_updated_on><value>sort_by_date</value></ais_datasource_field_attribute></record_update>]]></payload>
+        <payload_hash>783505385</payload_hash>
+        <record_name>x_snc_zenithcare_x_zenithcare_geoalerts.sys_updated_on</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 06:11:05</sys_created_on>
+        <sys_id>d69e744a9fe322107f448c3f9224abb4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198dfda09ae0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 06:11:05</sys_updated_on>
+        <type>AI Search Indexed Source Field Attribute</type>
+        <update_guid>969e744ab0e322100c4562f92a81fe8e</update_guid>
+        <update_guid_history>969e744ab0e322100c4562f92a81fe8e:783505385</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_zenithcare_x_zenithcare_geoalerts.sys_updated_on">10aacbb19f7322107f448c3f9224ab6b</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 08:00:07</sys_created_on>
+        <sys_db_object display_value="" name="ais_datasource_field_attribute">ais_datasource_field_attribute</sys_db_object>
+        <sys_id>038a54bd5a754ef08357ba177c850900</sys_id>
+        <sys_metadata>169e744a9fe322107f448c3f9224ab89</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_zenithcare_x_zenithcare_geoalerts.sys_updated_on</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>ais_datasource_field_attribute_169e744a9fe322107f448c3f9224ab89</sys_update_name>
+        <sys_update_version display_value="ais_datasource_field_attribute_169e744a9fe322107f448c3f9224ab89">d69e744a9fe322107f448c3f9224abb4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 08:00:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

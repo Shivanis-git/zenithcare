@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="ml_capability_definition_base">
+    <ml_capability_definition_base action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <capability display_value="NLU">b4ddf73453c73300d1dcddeeff7b1288</capability>
+        <current_solution_version>1</current_solution_version>
+        <dataset_language>en</dataset_language>
+        <fields/>
+        <filter/>
+        <pretrained>false</pretrained>
+        <request_source>api</request_source>
+        <solution_label>ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d</solution_label>
+        <solution_name>ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d</solution_name>
+        <solution_parameters/>
+        <solution_properties>{"authoringModel":{"intents":[{"name":"campaign lookup","samples":[{"utterance":"Details of the campaign Wellness Checkup"},{"utterance":"I would like to participate in Clean City"},{"utterance":"Show me available campaigns"},{"utterance":"I want information about the Wellness Checkup campaign"},{"utterance":"List the running campaigns"},{"utterance":"Tell me more about Health Awareness campaign"},{"utterance":"What is the start date for Blood Donation?"},{"utterance":"How do I join the Wellness Checkup campaign?"},{"utterance":"Can I register for Blood Donation Drive?"},{"utterance":"Can I see ongoing campaigns?"},{"utterance":"Can you show details for Clean City campaign?"},{"utterance":"I want to register for Health Awareness"},{"utterance":"What are the active campaigns?"},{"utterance":"Are there any campaigns going on right now?"},{"utterance":"Tell me which campaigns are live"},{"utterance":"Let me register for an upcoming campaign"},{"utterance":"Sign me up for the Vaccination Drive"},{"utterance":"I want to enroll in a campaign"},{"utterance":"Tell me about the Clean City campaign"},{"utterance":"Give me details of Vaccination Drive"},{"utterance":"What is planned in Blood Donation Drive?"},{"utterance":"Register me for the Blood Donation campaign"},{"utterance":"Do you have any current campaigns?"}],"testSamples":[],"entities":[]},{"name":"NO_INTENT","samples":[],"testSamples":[]}],"schemaVersion":"NY-1","vocabulary":[],"modelPurpose":"virtual_agent","entities":[],"confidenceThreshold":"0.7","lookupSources":[],"name":"ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d","language":"en","version":"yokohama.0","properties":[{"name":"neuralModelPunctuationCleaning","value":"true"}]},"description":"Train NLU Solution","label":"ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d","name":"ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d","nluTrainingMode":"IntentClassifier","schedulingInfo":{"useCase":"Train NLU Solution"},"tags":["Train NLU Solution"],"trainingMode":"sync","trainingPipeline":{"pipelineName":"nlu_training_workflow_v1","pipelineInput":{"config":{"authoring_model":{"name":"ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d","language":"en","confidenceThreshold":"0.7","modelPurpose":"virtual_agent","schemaVersion":"NY-1","version":"yokohama.0","entities":[],"intents":[{"name":"campaign lookup","samples":[{"utterance":"Details of the campaign Wellness Checkup"},{"utterance":"I would like to participate in Clean City"},{"utterance":"Show me available campaigns"},{"utterance":"I want information about the Wellness Checkup campaign"},{"utterance":"List the running campaigns"},{"utterance":"Tell me more about Health Awareness campaign"},{"utterance":"What is the start date for Blood Donation?"},{"utterance":"How do I join the Wellness Checkup campaign?"},{"utterance":"Can I register for Blood Donation Drive?"},{"utterance":"Can I see ongoing campaigns?"},{"utterance":"Can you show details for Clean City campaign?"},{"utterance":"I want to register for Health Awareness"},{"utterance":"What are the active campaigns?"},{"utterance":"Are there any campaigns going on right now?"},{"utterance":"Tell me which campaigns are live"},{"utterance":"Let me register for an upcoming campaign"},{"utterance":"Sign me up for the Vaccination Drive"},{"utterance":"I want to enroll in a campaign"},{"utterance":"Tell me about the Clean City campaign"},{"utterance":"Give me details of Vaccination Drive"},{"utterance":"What is planned in Blood Donation Drive?"},{"utterance":"Register me for the Blood Donation campaign"},{"utterance":"Do you have any current campaigns?"}],"testSamples":[],"entities":[]},{"name":"NO_INTENT","samples":[],"testSamples":[]}],"vocabulary":[],"lookupSources":[],"properties":[{"name":"neuralModelPunctuationCleaning","value":"true"}]}},"solutions":{},"datasets":{}}},"workflowAsyncCapability":false,"workflowConfiguration":{"trainingFrequency":"run_once"},"instance_name":"mav-aug-7844-0019","g_bn":"Yokohama","g_jv":"27.8efbdfd6.0.0","g_bt":"glide-yokohama-12-18-2024__patch4-05-14-2025","app_node_id":"mav-aug-7844-0019.internal.cloudapp.net:labinstance001_443"}</solution_properties>
+        <stopwords>a6282a25533333008c5bddeeff7b12c3</stopwords>
+        <sys_class_name>ml_capability_definition_base</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-07 06:07:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8d6a3f069f3322107f448c3f9224ab0e</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>ml_x_1234_x_snc_zenithcare_global_4d6a3f069f3322107f448c3f9224ab0d</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>ml_capability_definition_base_8d6a3f069f3322107f448c3f9224ab0e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-07 07:06:33</sys_updated_on>
+        <table/>
+        <training_frequency>run_once</training_frequency>
+        <triggered_source>API</triggered_source>
+        <word_vector_corpus/>
+    </ml_capability_definition_base>
+</record_update>

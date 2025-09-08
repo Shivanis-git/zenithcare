@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>Handles user requests to change the date or time of an existing appointment. Users may express this intent using words like reschedule, postpone, move, change, adjust, or shift an appointment.</description>
+        <dialog_acts_enabled>true</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "3aefff5a333a4399aa4bcabaf80cf0b8": {
+          "id": "3aefff5a333a4399aa4bcabaf80cf0b8",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "4ebe7d880a714e61a3506332aa633be1": {
+          "id": "4ebe7d880a714e61a3506332aa633be1",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "c82d2104693e4cd7a0ad24a93ec8c15a": {
+          "id": "c82d2104693e4cd7a0ad24a93ec8c15a",
+          "stepType": "TextOutput",
+          "name": "Greeting",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Hello! I can help you reschedule your appointment."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "0456db672db7486aaf14cb086ec323c0"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "e22fb98ed57d47dc9cd9391f17ea85a8": {
+          "id": "e22fb98ed57d47dc9cd9391f17ea85a8",
+          "stepType": "TextPrompt",
+          "name": "askAppointment",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter your appointment number."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "059fc1935e7c4500a38067c4368e0482",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "3a4b37d46e3c47a7b7313762cc3b8ecb": {
+          "id": "3a4b37d46e3c47a7b7313762cc3b8ecb",
+          "stepType": "LookupRecord",
+          "name": "lookupAppointment",
+          "condition": {
+            "mode": "glide_query",
+            "value": "number=${​askAppointment}"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "4cf8f5925b4a43289051e5e5e949e8eb"
+        },
+        "dfb312f2cfeb499ca7f80b0bfcbd78fa": {
+          "id": "dfb312f2cfeb499ca7f80b0bfcbd78fa",
+          "stepType": "Decision",
+          "name": "CheckAppointmentFound"
+        },
+        "537020aea2c6471ab296eea413d4cc7a": {
+          "id": "537020aea2c6471ab296eea413d4cc7a",
+          "stepType": "DateTimePrompt",
+          "name": "askNewDateTime",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter your new preferred date and time"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "7e7fff760ea540b291a861d21c0bdf1e",
+          "detailDescription": ""
+        },
+        "0d4b89df9bc24cbd8453db9d126f8049": {
+          "id": "0d4b89df9bc24cbd8453db9d126f8049",
+          "stepType": "TextOutput",
+          "name": "appointmentNotFoundMessage",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Sorry, I couldn’t find an appointment with that number. Please double-check and try again."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "11f1e76a39e040cab038d3ecd985f6d5"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "d964f07dd0f7437a858e977948880681": {
+          "id": "d964f07dd0f7437a858e977948880681",
+          "stepType": "TextOutput",
+          "name": "rescheduleConfirmation",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Your appointment has been successfully rescheduled to "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.asknewdatetime}}",
+                        "displayValue": "Input Variables➛AskNewDateTime"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "1e892ee73b974d30a0129894dd7a3393"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "dbd07ded278e45bc88e6462992f3c799",
+          "edgeType": "Edge",
+          "source": "0d4b89df9bc24cbd8453db9d126f8049",
+          "target": "4ebe7d880a714e61a3506332aa633be1",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ab01c133ab1c4c24bd759f679b12a62d",
+          "edgeType": "Edge",
+          "source": "3aefff5a333a4399aa4bcabaf80cf0b8",
+          "target": "c82d2104693e4cd7a0ad24a93ec8c15a",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "5bfc1f0f3bad4f18b44816991caed2a9",
+          "edgeType": "Edge",
+          "source": "c82d2104693e4cd7a0ad24a93ec8c15a",
+          "target": "e22fb98ed57d47dc9cd9391f17ea85a8",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "2c38c0eb5307499482af1ba07431d7a1",
+          "edgeType": "Edge",
+          "source": "e22fb98ed57d47dc9cd9391f17ea85a8",
+          "target": "3a4b37d46e3c47a7b7313762cc3b8ecb",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "43636b85477849dfbf289c213cf46c49",
+          "edgeType": "Edge",
+          "source": "3a4b37d46e3c47a7b7313762cc3b8ecb",
+          "target": "dfb312f2cfeb499ca7f80b0bfcbd78fa",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "c641a170825841ffa355efc53147292b",
+          "edgeType": "Branch",
+          "source": "dfb312f2cfeb499ca7f80b0bfcbd78fa",
+          "target": "537020aea2c6471ab296eea413d4cc7a",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.lookupappointmentISNOTEMPTY",
+            "mode": "query"
+          },
+          "label": "Appointment Found"
+        },
+        {
+          "id": "aae5c4d9746244ccb78e85304ee62cd4",
+          "edgeType": "Branch",
+          "source": "dfb312f2cfeb499ca7f80b0bfcbd78fa",
+          "target": "0d4b89df9bc24cbd8453db9d126f8049",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.lookupappointmentISEMPTY",
+            "mode": "query"
+          },
+          "label": "Appointment Not Found"
+        },
+        {
+          "id": "d61ea47c56a74b0e9877b60117aa0547",
+          "edgeType": "Edge",
+          "source": "537020aea2c6471ab296eea413d4cc7a",
+          "target": "d964f07dd0f7437a858e977948880681",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "1d1f8bcc6bf6492da562c4cd318ae760",
+          "edgeType": "Edge",
+          "source": "d964f07dd0f7437a858e977948880681",
+          "target": "4ebe7d880a714e61a3506332aa633be1",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "059fc1935e7c4500a38067c4368e0482": {
+      "id": "059fc1935e7c4500a38067c4368e0482",
+      "name": "askappointment",
+      "label": "AskAppointment",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1Njk2NjE2ODEyOSBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "e22fb98ed57d47dc9cd9391f17ea85a8",
+      "isHidden": false
+    },
+    "4cf8f5925b4a43289051e5e5e949e8eb": {
+      "id": "4cf8f5925b4a43289051e5e5e949e8eb",
+      "name": "lookupappointment",
+      "label": "LookupAppointment",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_appointment",
+      "category": "vaInputs",
+      "nodeId": "3a4b37d46e3c47a7b7313762cc3b8ecb",
+      "isHidden": false
+    },
+    "7e7fff760ea540b291a861d21c0bdf1e": {
+      "id": "7e7fff760ea540b291a861d21c0bdf1e",
+      "name": "asknewdatetime",
+      "label": "AskNewDateTime",
+      "varType": "date_time",
+      "secure": false,
+      "category": "vaInputs",
+      "mode": "date_time",
+      "nodeId": "537020aea2c6471ab296eea413d4cc7a",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>reschedule_appointment</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>true</modify_confirmation_enabled>
+        <name>reschedule_appointment</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 16:24:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>88616d019fbb62107f448c3f9224abdb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>reschedule_appointment</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_cb_topic_88616d019fbb62107f448c3f9224abdb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 08:26:05</sys_updated_on>
+        <title>reschedule_appointment</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=88616d019fbb62107f448c3f9224abdb"/>
+</record_update>

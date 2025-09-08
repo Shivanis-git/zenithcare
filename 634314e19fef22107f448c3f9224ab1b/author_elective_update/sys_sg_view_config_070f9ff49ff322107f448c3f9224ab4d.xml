@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config">
+    <sys_sg_view_config action="DELETE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <creation_method/>
+        <description>header</description>
+        <name>Header card</name>
+        <scratchpad_script/>
+        <sys_class_name>sys_sg_view_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 06:55:24</sys_created_on>
+        <sys_id>070f9ff49ff322107f448c3f9224ab4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Header card</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_view_config_070f9ff49ff322107f448c3f9224ab4d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 06:55:24</sys_updated_on>
+        <table>x_snc_zenithcare_x_zenithcare_student_profile</table>
+        <template display_value="Knowledge article header template">ae32e2a477511110dc25a5ed5b5a99db</template>
+    </sys_sg_view_config>
+    <sys_translated_text action="DELETE" query="documentkey=070f9ff49ff322107f448c3f9224ab4d"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_view_config_070f9ff49ff322107f448c3f9224ab4d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config"><sys_sg_view_config action="INSERT_OR_UPDATE"><active>true</active><advanced>false</advanced><creation_method/><description>header</description><name>Header card</name><scratchpad_script/><sys_class_name>sys_sg_view_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-03 06:55:24</sys_created_on><sys_id>070f9ff49ff322107f448c3f9224ab4d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Header card</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_view_config_070f9ff49ff322107f448c3f9224ab4d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-03 06:55:24</sys_updated_on><table>x_snc_zenithcare_x_zenithcare_student_profile</table><template display_value="Knowledge article header template">ae32e2a477511110dc25a5ed5b5a99db</template></sys_sg_view_config><sys_translated_text action="delete_multiple" query="documentkey=070f9ff49ff322107f448c3f9224ab4d"/></record_update>]]></payload>
+        <payload_hash>2094374236</payload_hash>
+        <record_name>Header card</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 06:55:24</sys_created_on>
+        <sys_id>030f9ff49ff322107f448c3f9224ab50</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1990e5bd7eb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 06:55:24</sys_updated_on>
+        <type>Card</type>
+        <update_guid>070f9ff4b0f32210e56c1e307c3eb14f</update_guid>
+        <update_guid_history>070f9ff4b0f32210e56c1e307c3eb14f:2094374236</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 06:13:27</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_view_config">sys_sg_view_config</sys_db_object>
+        <sys_id>235c0632c10f40b08bb20ed068478710</sys_id>
+        <sys_metadata>070f9ff49ff322107f448c3f9224ab4d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Header card</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_view_config_070f9ff49ff322107f448c3f9224ab4d</sys_update_name>
+        <sys_update_version display_value="sys_sg_view_config_070f9ff49ff322107f448c3f9224ab4d">030f9ff49ff322107f448c3f9224ab50</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 06:13:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

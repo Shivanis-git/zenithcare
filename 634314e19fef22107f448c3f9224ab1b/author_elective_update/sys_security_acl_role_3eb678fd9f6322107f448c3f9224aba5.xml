@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-24 10:58:13</sys_created_on>
+        <sys_id>3eb678fd9f6322107f448c3f9224aba5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_zenithcare_x_zenithcare_geoalerts.x_snc_zenithcare.x_zenithcare.coordinator</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_security_acl display_value="x_snc_zenithcare_x_zenithcare_geoalerts">3ab678fd9f6322107f448c3f9224aba2</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_3eb678fd9f6322107f448c3f9224aba5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-24 10:58:13</sys_updated_on>
+        <sys_user_role display_value="x_snc_zenithcare.x_zenithcare.coordinator" name="x_snc_zenithcare.x_zenithcare.coordinator">334354e19fef22107f448c3f9224ab1a</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_security_acl_role_3eb678fd9f6322107f448c3f9224aba5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-24 10:58:13</sys_created_on><sys_id>3eb678fd9f6322107f448c3f9224aba5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_zenithcare_x_zenithcare_geoalerts.x_snc_zenithcare.x_zenithcare.coordinator</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_security_acl display_value="x_snc_zenithcare_x_zenithcare_geoalerts">3ab678fd9f6322107f448c3f9224aba2</sys_security_acl><sys_update_name>sys_security_acl_role_3eb678fd9f6322107f448c3f9224aba5</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-24 10:58:13</sys_updated_on><sys_user_role display_value="x_snc_zenithcare.x_zenithcare.coordinator" name="x_snc_zenithcare.x_zenithcare.coordinator">334354e19fef22107f448c3f9224ab1a</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>1852943511</payload_hash>
+        <record_name>x_snc_zenithcare_x_zenithcare_geoalerts.x_snc_zenithcare.x_zenithcare.coordinator</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-24 10:58:14</sys_created_on>
+        <sys_id>feb678fd9f6322107f448c3f9224aba8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198dbba91710000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-24 10:58:14</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>f2b678fdbc63221014f1069d7bd7ada8</update_guid>
+        <update_guid_history>f2b678fdbc63221014f1069d7bd7ada8:1852943511</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_zenithcare_x_zenithcare_geoalerts.x_snc_zenithcare.x_zenithcare.coordinato">64b28b399f3322107f448c3f9224ab0a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 07:25:27</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>1d69cb042b524e33b3a9b530b1aa9221</sys_id>
+        <sys_metadata>3eb678fd9f6322107f448c3f9224aba5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_zenithcare_x_zenithcare_geoalerts.x_snc_zenithcare.x_zenithcare.coordinator</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent display_value="">3ab678fd9f6322107f448c3f9224aba2</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_3eb678fd9f6322107f448c3f9224aba5</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_3eb678fd9f6322107f448c3f9224aba5">feb678fd9f6322107f448c3f9224aba8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 07:25:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_form_screen">
+    <sys_sg_form_screen action="INSERT_OR_UPDATE">
+        <alert/>
+        <available_offline>false</available_offline>
+        <data_item display_value="New data item">09a4662d9ff722107f448c3f9224aba3</data_item>
+        <description/>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>not_required</fetch_type>
+        <filter/>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon display_value="List">f856bdd89ff722107f448c3f9224ab2a</icon>
+        <item_view/>
+        <name>Appointment Form Screen</name>
+        <override_context_with_data_item>false</override_context_with_data_item>
+        <parameter_screen/>
+        <roles_override/>
+        <segments_height>medium</segments_height>
+        <segments_min_width>medium</segments_min_width>
+        <sys_class_name>sys_sg_form_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:53</sys_created_on>
+        <sys_id>f856bdd89ff722107f448c3f9224ab2b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Appointment Form Screen</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_form_screen_f856bdd89ff722107f448c3f9224ab2b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 10:35:39</sys_updated_on>
+        <table>x_snc_zenithcare_appointment</table>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="Appointment Detail Screen View Config">2c567dd89ff722107f448c3f9224abcc</view_config>
+    </sys_sg_form_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=f856bdd89ff722107f448c3f9224ab2b"/>
+</record_update>

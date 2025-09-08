@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic_language">
+    <sys_cb_topic_language action="DELETE">
+        <cb_topic_id display_value="campaign_lookup">4d5695959f7f22107f448c3f9224ab5b</cb_topic_id>
+        <language_code>en</language_code>
+        <nlu_entities>[{"node_id":"fe57df9355724229b5f2a5ccf5f35a11","variable_name":"askcampaignaction","nlu_entity":"","nlu_entity_label":""},{"node_id":"f1315b8d75874a32a7e5e3c9544f04b6","variable_name":"getcampaignname","nlu_entity":"","nlu_entity_label":""},{"node_id":"e412c23849d14b3d827835ef8ba1dfca","variable_name":"username","nlu_entity":"","nlu_entity_label":""},{"node_id":"4f5581e12ddb4d74958318b3e9e58e13","variable_name":"useremail","nlu_entity":"","nlu_entity_label":""},{"node_id":"a77aaf39c969439984fedea81fe1222a","variable_name":"getcampaignname_2","nlu_entity":"","nlu_entity_label":""}]</nlu_entities>
+        <nlu_intent>campaign_lookup</nlu_intent>
+        <nlu_intent_label>campaign_lookup</nlu_intent_label>
+        <nlu_model>ml_x_1234_x_snc_zenithcare_global_6a100d9c9f7322107f448c3f9224ab9c</nlu_model>
+        <nlu_model_label>Appointment_Model</nlu_model_label>
+        <nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider>
+        <sys_class_name>sys_cb_topic_language</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 10:15:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>49565d959f7f22107f448c3f9224ab1f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_cb_topic_language_49565d959f7f22107f448c3f9224ab1f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 12:25:30</sys_updated_on>
+    </sys_cb_topic_language>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_cb_topic_language_49565d959f7f22107f448c3f9224ab1f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic_language"><sys_cb_topic_language action="INSERT_OR_UPDATE"><cb_topic_id display_value="campaign_lookup">4d5695959f7f22107f448c3f9224ab5b</cb_topic_id><language_code>en</language_code><nlu_entities>[{"node_id":"fe57df9355724229b5f2a5ccf5f35a11","variable_name":"askcampaignaction","nlu_entity":"","nlu_entity_label":""},{"node_id":"f1315b8d75874a32a7e5e3c9544f04b6","variable_name":"getcampaignname","nlu_entity":"","nlu_entity_label":""},{"node_id":"e412c23849d14b3d827835ef8ba1dfca","variable_name":"username","nlu_entity":"","nlu_entity_label":""},{"node_id":"4f5581e12ddb4d74958318b3e9e58e13","variable_name":"useremail","nlu_entity":"","nlu_entity_label":""},{"node_id":"a77aaf39c969439984fedea81fe1222a","variable_name":"getcampaignname_2","nlu_entity":"","nlu_entity_label":""}]</nlu_entities><nlu_intent>campaign_lookup</nlu_intent><nlu_intent_label>campaign_lookup</nlu_intent_label><nlu_model>ml_x_1234_x_snc_zenithcare_global_6a100d9c9f7322107f448c3f9224ab9c</nlu_model><nlu_model_label>Appointment_Model</nlu_model_label><nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider><sys_class_name>sys_cb_topic_language</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 10:15:02</sys_created_on><sys_domain>global</sys_domain><sys_id>49565d959f7f22107f448c3f9224ab1f</sys_id><sys_mod_count>3</sys_mod_count><sys_name/><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_cb_topic_language_49565d959f7f22107f448c3f9224ab1f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-06 12:25:30</sys_updated_on></sys_cb_topic_language></record_update>]]></payload>
+        <payload_hash>1613658609</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 12:25:30</sys_created_on>
+        <sys_id>ff5700ce9f7722107f448c3f9224abda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991efd25170000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 12:25:30</sys_updated_on>
+        <type>CB Topic Language</type>
+        <update_guid>b35700ce05772210725e831e84a456da</update_guid>
+        <update_guid_history>b35700ce05772210725e831e84a456da:1613658609,123c71a5cf37221084c0dc9c7219a53a:-1353227768,c0e7f9ed39f32210ab6adb6be9406965:352936864,1a46396df8f32210d9ec85aa91f87222:-1353227768,2b4cd59dd77f2210d6bd61ceb1d51b71:671588468,55565d95917f2210cde0296390228e21:717418340</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-07 05:57:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_cb_topic_language">sys_cb_topic_language</sys_db_object>
+        <sys_id>6f94075c089143548db5c86c744139f1</sys_id>
+        <sys_metadata>49565d959f7f22107f448c3f9224ab1f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_cb_topic_language_49565d959f7f22107f448c3f9224ab1f</sys_update_name>
+        <sys_update_version display_value="sys_cb_topic_language_49565d959f7f22107f448c3f9224ab1f">ff5700ce9f7722107f448c3f9224abda</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-07 05:57:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

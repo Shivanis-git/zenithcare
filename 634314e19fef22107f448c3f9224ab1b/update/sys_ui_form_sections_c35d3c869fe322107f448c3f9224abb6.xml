@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="c35d3c869fe322107f448c3f9224abb6" sys_domain="global" table="x_snc_zenithcare_x_zenithcare_feedback" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:05:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>db5d3c869fe322107f448c3f9224abb9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_zenithcare_x_zenithcare_feedback" name="x_snc_zenithcare_x_zenithcare_feedback" sys_domain="global" view="Default view">c35d3c869fe322107f448c3f9224abb6</sys_ui_form>
+            <sys_ui_section caption="Feedback Details" display_value="Feedback Details" name="x_snc_zenithcare_x_zenithcare_feedback" sys_domain="global" view="Default view">cbafe8359f6322107f448c3f9224ab40</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:05:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:05:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5b5d3c869fe322107f448c3f9224abba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_zenithcare_x_zenithcare_feedback" name="x_snc_zenithcare_x_zenithcare_feedback" sys_domain="global" view="Default view">c35d3c869fe322107f448c3f9224abb6</sys_ui_form>
+            <sys_ui_section caption="Feedback Content" display_value="Feedback Content" name="x_snc_zenithcare_x_zenithcare_feedback" sys_domain="global" view="Default view">875d3c869fe322107f448c3f9224abb4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:05:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_zenithcare_x_zenithcare_feedback</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-25 06:05:40</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c35d3c869fe322107f448c3f9224abb6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_zenithcare_x_zenithcare_feedback</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_c35d3c869fe322107f448c3f9224abb6</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-25 06:05:40</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

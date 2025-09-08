@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="DELETE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <experience/>
+        <grid>48</grid>
+        <name>ZenithCare Insights</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 05:13:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>947130069fa322107f448c3f9224ab8e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>ZenithCare Insights</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>par_dashboard_947130069fa322107f448c3f9224ab8e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 05:43:05</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>par_dashboard_947130069fa322107f448c3f9224ab8e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><certified>false</certified><description/><experience/><grid>48</grid><name>ZenithCare Insights</name><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 05:13:37</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>947130069fa322107f448c3f9224ab8e</sys_id><sys_mod_count>1</sys_mod_count><sys_name>ZenithCare Insights</sys_name><sys_overrides/><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>par_dashboard_947130069fa322107f448c3f9224ab8e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 05:43:05</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+        <payload_hash>1373085434</payload_hash>
+        <record_name>ZenithCare Insights</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 05:43:05</sys_created_on>
+        <sys_id>8c38bc4e9fa322107f448c3f9224ab53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198dfc067380000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 05:43:05</sys_updated_on>
+        <type>PAR Dashboard</type>
+        <update_guid>4438bc4e50a32210fe7eb2f45b9c5053</update_guid>
+        <update_guid_history>4438bc4e50a32210fe7eb2f45b9c5053:1373085434,d871300602a32210c8b3d9c64a324a8f:737127642</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="ZenithCare Insights">8d58bc8e9fa322107f448c3f9224abde</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 05:43:43</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard">par_dashboard</sys_db_object>
+        <sys_id>76a03d17ee284f1cbf8023bf42293184</sys_id>
+        <sys_metadata>947130069fa322107f448c3f9224ab8e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ZenithCare Insights</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>par_dashboard_947130069fa322107f448c3f9224ab8e</sys_update_name>
+        <sys_update_version display_value="par_dashboard_947130069fa322107f448c3f9224ab8e">8c38bc4e9fa322107f448c3f9224ab53</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 05:43:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
