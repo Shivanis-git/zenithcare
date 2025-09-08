@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_template">
+    <sys_sg_view_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Best for Contact, Profile. Recommended to use on Record screen. Includes Image.</description>
+        <name>Copy of Template 03</name>
+        <preview_image>3be5acb964b78510f8777c29125766e7</preview_image>
+        <root_view_attrs_json/>
+        <sys_class_name>sys_sg_view_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-02 15:08:08</sys_created_on>
+        <sys_id>5f36c4389fff22107f448c3f9224ab58</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Copy of Template 03</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_view_template_5f36c4389fff22107f448c3f9224ab58</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 15:09:38</sys_updated_on>
+        <template_json>{"Type":"ViewGroup","Id":"root","Orientation":"Vertical","Alignment":"Center","Distribution":"Auto","Margin":{"Top":16,"Bottom":16},"BackgroundColor":"#ffffff","BackgroundColorVariable":"--now-color_background--primary","CellId":"root","Children":[{"Type":"ViewGroup","Id":"container_02","Orientation":"Horizontal","Alignment":"Center","Distribution":"Auto","Margin":{},"CornerRadius":44,"Height":88,"Width":88,"Background":{"Type":"Color","Color":"#F6F6F8","ColorVariable":"--now-color--secondary-3","Opacity":1,"CellId":"Background_container_02","Id":"Background_container_02"},"CellId":"container_02","Children":[{"Type":"Image","Id":"image_01","Margin":{"Top":3,"Left":3,"Right":3,"Bottom":3},"Width":82,"CornerRadius":41,"BackgroundColor":"#ffffff","BackgroundColorVariable":"--now-color_background--primary","Height":82,"Scaling":"Fit","CellId":"image_01"}]},{"Type":"Text","Id":"text_01","Margin":{"Top":8},"TextColor":"#1C1D42","TextColorVariable":"--now-color--secondary-3","TextAlignment":"Center","MaxLines":1,"CellId":"text_01"},{"Type":"Text","Id":"text_02","Margin":{"Top":8},"TextColor":"#2C323F","TextColorVariable":"--now-color_text--secondary","TextAlignment":"Center","MaxLines":1,"CellId":"text_02"},{"Type":"Text","Margin":{"Top":8},"TextColor":"#2C323F","TextColorVariable":"--now-color_text--secondary","TextAlignment":"Center","MaxLines":1,"CellId":"text_03","Id":"text_03"}]}</template_json>
+    </sys_sg_view_template>
+    <sys_translated_text action="delete_multiple" query="documentkey=5f36c4389fff22107f448c3f9224ab58"/>
+</record_update>

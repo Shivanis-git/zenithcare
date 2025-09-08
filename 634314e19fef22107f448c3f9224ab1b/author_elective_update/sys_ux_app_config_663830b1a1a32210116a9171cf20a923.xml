@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config">
+    <sys_ux_app_config action="DELETE">
+        <active>true</active>
+        <custom_icon/>
+        <default_route_type/>
+        <description>A unified, role-based web interface that provides students, staff, and admins seamless access to health services, appointments, alerts, campaigns, and dashboards in one place.</description>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <encode_query_string>false</encode_query_string>
+        <icon/>
+        <landing_path>landing</landing_path>
+        <name>ZenithCare Portal App Config</name>
+        <prefetch_limits/>
+        <sys_class_name>sys_ux_app_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-24 11:04:52</sys_created_on>
+        <sys_id>663830b1a1a32210116a9171cf20a923</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ZenithCare Portal App Config</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_app_config_663830b1a1a32210116a9171cf20a923</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-24 11:04:52</sys_updated_on>
+    </sys_ux_app_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_ux_app_config_663830b1a1a32210116a9171cf20a923</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config"><sys_ux_app_config action="INSERT_OR_UPDATE"><active>true</active><custom_icon/><default_route_type/><description>A unified, role-based web interface that provides students, staff, and admins seamless access to health services, appointments, alerts, campaigns, and dashboards in one place.</description><disable_auto_reflow>false</disable_auto_reflow><encode_query_string>false</encode_query_string><icon/><landing_path>landing</landing_path><name>ZenithCare Portal App Config</name><prefetch_limits/><sys_class_name>sys_ux_app_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-24 11:04:52</sys_created_on><sys_id>663830b1a1a32210116a9171cf20a923</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ZenithCare Portal App Config</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_ux_app_config_663830b1a1a32210116a9171cf20a923</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-24 11:04:52</sys_updated_on></sys_ux_app_config></record_update>]]></payload>
+        <payload_hash>-319116673</payload_hash>
+        <record_name>ZenithCare Portal App Config</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 09:43:09</sys_created_on>
+        <sys_id>f842f9909ff722107f448c3f9224ab3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19904a8b4560000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 09:43:09</sys_updated_on>
+        <type>UX App Configuration</type>
+        <update_guid>b842f9904bf7221088ff9f8d7bf4eb3f</update_guid>
+        <update_guid_history>b842f9904bf7221088ff9f8d7bf4eb3f:-319116673</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 09:43:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_config">sys_ux_app_config</sys_db_object>
+        <sys_id>3683b3dbbd534205b515510625bdf4f9</sys_id>
+        <sys_metadata>663830b1a1a32210116a9171cf20a923</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ZenithCare Portal App Config</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_ux_app_config_663830b1a1a32210116a9171cf20a923</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_config_663830b1a1a32210116a9171cf20a923">f842f9909ff722107f448c3f9224ab3f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 09:43:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

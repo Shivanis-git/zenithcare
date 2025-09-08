@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Virtual Agent</application>
+        <code/>
+        <commented_message/>
+        <key>va:topic:4d5695959f7f22107f448c3f9224ab5b:node:fe57df9355724229b5f2a5ccf5f35a11:field:message</key>
+        <language>en</language>
+        <message>Please choose one of the following:
+1. View campaign details
+2. Register for a campaign
+3. See active campaigns</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 17:05:15</sys_created_on>
+        <sys_id>823472d19ff762107f448c3f9224ab6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>va:topic:4d5695959f7f22107f448c3f9224ab5b:node:fe57df9355724229b5f2a5ccf5f35a11:field:message</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ui_message_823472d19ff762107f448c3f9224ab6c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 17:05:15</sys_updated_on>
+    </sys_ui_message>
+</record_update>

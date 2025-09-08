@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7029f8f19fa322107f448c3f9224abfc" label="x_zenithcare_health_service" max_length="40" name="x_snc_zenithcare_x_zenithcare_health_service" text_index="true" type="collection">
+        <element choice="1" display="true" label="Service Type" max_length="40" name="service_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Nutrition" sequence="3" value="nutrition"/>
+                <element inactive_on_update="false" label="Campus Safety Check" sequence="7" value="campus_safety_check"/>
+                <element inactive_on_update="false" label="Blood Test" sequence="8" value="blood_test"/>
+                <element inactive_on_update="false" label="Fitness" sequence="4" value="fitness"/>
+                <element inactive_on_update="false" label="Counseling" sequence="1" value="counseling"/>
+                <element inactive_on_update="false" label="First Aid" sequence="5" value="first_aid"/>
+                <element inactive_on_update="false" label="Telemedicine" sequence="0" value="telemedicine"/>
+                <element inactive_on_update="false" label="Eye Checkup" sequence="9" value="eye_checkup"/>
+                <element inactive_on_update="false" label="Vaccination" sequence="2" value="vaccination"/>
+                <element inactive_on_update="false" label="Mental Wellness" sequence="6" value="mental_wellness"/>
+                <element inactive_on_update="false" label="Dental Checkup" sequence="10" value="dental_checkup"/>
+            </choice>
+        </element>
+        <element label="Availability" max_length="40" name="availability" type="boolean"/>
+        <element label="Service Name" max_length="100" name="service_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Service ID" max_length="40" name="number" type="string"/>
+        <element label="Description" max_length="500" name="description" type="string"/>
+        <element label="Provider Group" max_length="32" name="provider_group" reference="sys_user_group" type="reference"/>
+        <index name="index">
+            <element name="provider_group"/>
+        </index>
+    </element>
+</database>

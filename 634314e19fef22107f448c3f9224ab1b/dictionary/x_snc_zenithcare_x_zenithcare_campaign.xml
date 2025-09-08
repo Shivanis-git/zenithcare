@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="29de787d9fa322107f448c3f9224ab4e" label="x_zenithcare_campaign" max_length="40" name="x_snc_zenithcare_x_zenithcare_campaign" text_index="true" type="collection">
+        <element label="Start Date" mandatory="true" max_length="40" name="start_date" type="glide_date_time"/>
+        <element choice="3" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="1" value="active"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="planned" sequence="0" value="planned"/>
+            </choice>
+        </element>
+        <element label="Target Audience" max_length="200" name="target_audience" type="string"/>
+        <element label="Description" max_length="1000" name="description" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="email" max_length="40" name="email" type="string_full_utf8"/>
+        <element label="Owner" mandatory="true" max_length="32" name="owner" reference="sys_user" type="reference"/>
+        <element label="Campaign Name" max_length="40" name="name" type="string"/>
+        <element default="planned" label="Campaign Name" mandatory="true" max_length="100" name="campaign_name" type="string"/>
+        <element label="Budget" max_length="38" name="budget" type="decimal"/>
+        <element label="end date" mandatory="true" max_length="40" name="end_date" type="glide_date_time"/>
+        <element label="Image URL" max_length="40" name="image_url" type="user_image"/>
+        <index name="index">
+            <element name="owner"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

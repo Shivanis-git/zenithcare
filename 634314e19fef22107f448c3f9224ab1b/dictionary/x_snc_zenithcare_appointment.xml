@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="de79e4f99f2322107f448c3f9224ab80" label="x_zenithcare_appointment" max_length="40" name="x_snc_zenithcare_appointment" text_index="true" type="collection">
+        <element label="Date" mandatory="true" max_length="40" name="start" type="glide_date_time"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" mandatory="true" max_length="40" name="number" read_only="true" type="string"/>
+        <element choice="3" default="telemedicine" label="Channel" mandatory="true" max_length="40" name="channel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Home Visit" sequence="4" value="home_visit"/>
+                <element inactive_on_update="false" label="Telemedicine" sequence="1" value="telemedicine"/>
+                <element inactive_on_update="false" label="Phone Call" sequence="2" value="phone_call"/>
+                <element inactive_on_update="false" label="Onsite" sequence="0" value="onsite"/>
+                <element inactive_on_update="false" label="Virtual Agent" sequence="3" value="virtual_agent"/>
+            </choice>
+        </element>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="sys_user" type="reference"/>
+        <element label="End" max_length="40" name="end" type="glide_date_time"/>
+        <element label="Notes" max_length="40" name="notes" type="string"/>
+        <element label="Meeting Link" max_length="1024" name="meeting_link" type="url"/>
+        <element default="30" label="Duration(mins)" max_length="40" name="duration_mins" type="integer"/>
+        <element label="Location" max_length="40" name="location" type="string"/>
+        <element label="Symptoms" max_length="40" name="symptoms" type="journal_input"/>
+        <element label="Provider" mandatory="true" max_length="32" name="provider" reference="sys_user" reference_qual="active=true^roles=x_snc_zenithcare.health_provider" reference_qual_condition="active=true^roles=x_snc_zenithcare.health_provider" type="reference"/>
+        <element choice="3" default="requested" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="confirmed" sequence="1" value="confirmed"/>
+                <element inactive_on_update="false" label="completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="requested" sequence="0" value="requested"/>
+                <element inactive_on_update="false" label="no_show" sequence="4" value="no_show"/>
+            </choice>
+        </element>
+        <element label="Service" mandatory="true" max_length="32" name="service" reference="x_snc_zenithcare_x_zenithcare_health_service" type="reference"/>
+        <index name="index">
+            <element name="provider"/>
+        </index>
+        <index name="index2">
+            <element name="service"/>
+        </index>
+        <index name="index3">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

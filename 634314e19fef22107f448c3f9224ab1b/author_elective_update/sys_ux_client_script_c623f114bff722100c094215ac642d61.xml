@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Landing Page">c223f11419f7221042e46f3e8618067e</macroponent>
+        <name>Request page redirection</name>
+        <preset/>
+        <required_translations>[ ]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ */
+function handler({api, event, helpers, imports}) {
+     const {
+        state,
+        emit,
+        data
+    } = api;
+    let sysId = "";
+    const table = "task";
+    try {
+        sysId = data.look_up_record_2.result.task.value;
+        if (state.producedRecordSysId && sysId) {
+            api.setState("producedRecordSysId","");  
+            emit('NAV_ITEM_SELECTED', {
+                route: "record_request",
+                fields: {
+                    table,
+                    sysId
+                }
+            });
+        }
+    } catch (e) {}
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 09:47:12</sys_created_on>
+        <sys_id>c623f114bff722100c094215ac642d61</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request page redirection</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_client_script_c623f114bff722100c094215ac642d61</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 09:47:12</sys_updated_on>
+        <target/>
+        <type/>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_ux_client_script_c623f114bff722100c094215ac642d61</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Landing Page"&gt;c223f11419f7221042e46f3e8618067e&lt;/macroponent&gt;&lt;name&gt;Request page redirection&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[ ]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ */
+function handler({api, event, helpers, imports}) {
+     const {
+        state,
+        emit,
+        data
+    } = api;
+    let sysId = "";
+    const table = "task";
+    try {
+        sysId = data.look_up_record_2.result.task.value;
+        if (state.producedRecordSysId &amp;&amp; sysId) {
+            api.setState("producedRecordSysId","");  
+            emit('NAV_ITEM_SELECTED', {
+                route: "record_request",
+                fields: {
+                    table,
+                    sysId
+                }
+            });
+        }
+    } catch (e) {}
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-01 09:47:12&lt;/sys_created_on&gt;&lt;sys_id&gt;c623f114bff722100c094215ac642d61&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Request page redirection&lt;/sys_name&gt;&lt;sys_package display_value="ZenithCare" source="x_snc_zenithcare"&gt;634314e19fef22107f448c3f9224ab1b&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="ZenithCare"&gt;634314e19fef22107f448c3f9224ab1b&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_c623f114bff722100c094215ac642d61&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-01 09:47:12&lt;/sys_updated_on&gt;&lt;target/&gt;&lt;type/&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1373174072</payload_hash>
+        <record_name>Request page redirection</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 07:35:13</sys_created_on>
+        <sys_id>065b39259f3722107f448c3f9224ab75</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19918cd05230000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 07:35:13</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>c25b3925663722101c0a8bc6cceb2a75</update_guid>
+        <update_guid_history>c25b3925663722101c0a8bc6cceb2a75:-1373174072</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 07:35:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>026f88dc745d4598835ae95da0b25d24</sys_id>
+        <sys_metadata>c623f114bff722100c094215ac642d61</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request page redirection</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_c623f114bff722100c094215ac642d61</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_c623f114bff722100c094215ac642d61">065b39259f3722107f448c3f9224ab75</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 07:35:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

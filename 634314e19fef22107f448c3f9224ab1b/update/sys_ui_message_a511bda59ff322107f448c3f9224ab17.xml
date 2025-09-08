@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Virtual Agent</application>
+        <code/>
+        <commented_message/>
+        <key>va:topic:4d5695959f7f22107f448c3f9224ab5b:node:bf269afb792c45d59d9121d830a5e774:field:0 {0} {1} {2} {3}</key>
+        <language>en</language>
+        <message>Name : {0}
+Start date :  {1}
+End date : {2}
+Description : {3}</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 06:50:24</sys_created_on>
+        <sys_id>a511bda59ff322107f448c3f9224ab17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>va:topic:4d5695959f7f22107f448c3f9224ab5b:node:bf269afb792c45d59d9121d830a5e774:field:0 {0} {1} {2} {3}</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ui_message_a511bda59ff322107f448c3f9224ab17</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 06:50:24</sys_updated_on>
+    </sys_ui_message>
+</record_update>

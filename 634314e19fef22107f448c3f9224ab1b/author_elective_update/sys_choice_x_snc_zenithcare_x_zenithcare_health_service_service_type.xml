@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="service_type" table="x_snc_zenithcare_x_zenithcare_health_service" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>service_type</element>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>service_type</sys_name>
+            <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+            <sys_update_name>sys_choice_x_snc_zenithcare_x_zenithcare_health_service_service_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Telemedicine</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>telemedicine</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Counseling</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>counseling</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Vaccination</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>vaccination</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Nutrition</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>nutrition</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Fitness</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>fitness</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>First Aid</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>first_aid</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Mental Wellness</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>mental_wellness</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Campus Safety Check</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>campus_safety_check</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Blood Test</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>blood_test</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Eye Checkup</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>eye_checkup</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Dental Checkup</label>
+            <language>en</language>
+            <name>x_snc_zenithcare_x_zenithcare_health_service</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-24 11:22:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-24 11:22:56</sys_updated_on>
+            <value>dental_checkup</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

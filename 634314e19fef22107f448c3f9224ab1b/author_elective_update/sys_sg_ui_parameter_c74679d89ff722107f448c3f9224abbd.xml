@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_ui_parameter">
+    <sys_sg_ui_parameter action="DELETE">
+        <button display_value="Edit Button (Geoalerts)">c74679d89ff722107f448c3f9224abbc</button>
+        <button_parent_table>x_snc_zenithcare_x_zenithcare_geoalerts</button_parent_table>
+        <carried>false</carried>
+        <constant/>
+        <default_value/>
+        <default_value_type>source_field</default_value_type>
+        <field_name>affected_population</field_name>
+        <input_source>user</input_source>
+        <input_style>inline</input_style>
+        <input_type>text</input_type>
+        <mandatory>false</mandatory>
+        <max_entries>1</max_entries>
+        <multi_entry>false</multi_entry>
+        <multi_select>false</multi_select>
+        <name>Affected Population</name>
+        <order/>
+        <parameter_type>button</parameter_type>
+        <placeholder/>
+        <screen/>
+        <search_type>starts_with</search_type>
+        <source_field>affected_population</source_field>
+        <sys_class_name>sys_sg_ui_parameter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:46</sys_created_on>
+        <sys_id>c74679d89ff722107f448c3f9224abbd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Affected Population</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_ui_parameter_c74679d89ff722107f448c3f9224abbd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:00:46</sys_updated_on>
+        <table_name>x_snc_zenithcare_x_zenithcare_geoalerts</table_name>
+        <virtual_field_value>false</virtual_field_value>
+    </sys_sg_ui_parameter>
+    <sys_translated_text action="DELETE" query="documentkey=c74679d89ff722107f448c3f9224abbd"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_ui_parameter_c74679d89ff722107f448c3f9224abbd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_ui_parameter"><sys_sg_ui_parameter action="INSERT_OR_UPDATE"><button display_value="Edit Button (Geoalerts)">c74679d89ff722107f448c3f9224abbc</button><button_parent_table>x_snc_zenithcare_x_zenithcare_geoalerts</button_parent_table><carried>false</carried><constant/><default_value/><default_value_type>source_field</default_value_type><field_name>affected_population</field_name><input_source>user</input_source><input_style>inline</input_style><input_type>text</input_type><mandatory>false</mandatory><max_entries>1</max_entries><multi_entry>false</multi_entry><multi_select>false</multi_select><name>Affected Population</name><order/><parameter_type>button</parameter_type><placeholder/><screen/><search_type>starts_with</search_type><source_field>affected_population</source_field><sys_class_name>sys_sg_ui_parameter</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-01 10:00:46</sys_created_on><sys_id>c74679d89ff722107f448c3f9224abbd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Affected Population</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_ui_parameter_c74679d89ff722107f448c3f9224abbd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-01 10:00:46</sys_updated_on><table_name>x_snc_zenithcare_x_zenithcare_geoalerts</table_name><virtual_field_value>false</virtual_field_value></sys_sg_ui_parameter><sys_translated_text action="delete_multiple" query="documentkey=c74679d89ff722107f448c3f9224abbd"/></record_update>]]></payload>
+        <payload_hash>1101845467</payload_hash>
+        <record_name>Affected Population</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:01:37</sys_created_on>
+        <sys_id>5b76791c9ff722107f448c3f9224abfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19904b99c250000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:01:37</sys_updated_on>
+        <type>UI parameter</type>
+        <update_guid>9f76791c59f722109b5854ff5c6d63fd</update_guid>
+        <update_guid_history>9f76791c59f722109b5854ff5c6d63fd:1101845467</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 07:25:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_ui_parameter">sys_sg_ui_parameter</sys_db_object>
+        <sys_id>03fd277729c34f7c80885a78178452c9</sys_id>
+        <sys_metadata>c74679d89ff722107f448c3f9224abbd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Affected Population</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_ui_parameter_c74679d89ff722107f448c3f9224abbd</sys_update_name>
+        <sys_update_version display_value="sys_sg_ui_parameter_c74679d89ff722107f448c3f9224abbd">5b76791c9ff722107f448c3f9224abfe</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 07:25:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

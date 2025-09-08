@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map">
+    <sys_sg_action_param_map action="DELETE">
+        <button display_value="New Button (Geoalerts)">264639d89ff722107f448c3f9224aba2</button>
+        <item_parameter display_value="Geoalerts message">a24639d89ff722107f448c3f9224ab9f</item_parameter>
+        <sys_class_name>sys_sg_action_param_map</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:45</sys_created_on>
+        <sys_id>e64679d89ff722107f448c3f9224ab3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a24639d89ff722107f448c3f9224ab9f</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_action_param_map_e64679d89ff722107f448c3f9224ab3f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:00:45</sys_updated_on>
+        <ui_parameter display_value="Message">624679d89ff722107f448c3f9224ab3a</ui_parameter>
+    </sys_sg_action_param_map>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_action_param_map_e64679d89ff722107f448c3f9224ab3f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map"><sys_sg_action_param_map action="INSERT_OR_UPDATE"><button display_value="New Button (Geoalerts)">264639d89ff722107f448c3f9224aba2</button><item_parameter display_value="Geoalerts message">a24639d89ff722107f448c3f9224ab9f</item_parameter><sys_class_name>sys_sg_action_param_map</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-01 10:00:45</sys_created_on><sys_id>e64679d89ff722107f448c3f9224ab3f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>a24639d89ff722107f448c3f9224ab9f</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_action_param_map_e64679d89ff722107f448c3f9224ab3f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-01 10:00:45</sys_updated_on><ui_parameter display_value="Message">624679d89ff722107f448c3f9224ab3a</ui_parameter></sys_sg_action_param_map></record_update>]]></payload>
+        <payload_hash>1934493012</payload_hash>
+        <record_name>a24639d89ff722107f448c3f9224ab9f</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:01:40</sys_created_on>
+        <sys_id>5c86b91c9ff722107f448c3f9224abc2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19904b9aa070000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:01:40</sys_updated_on>
+        <type>Action parameters mapping</type>
+        <update_guid>9086b91cb4f7221077f7c03357df2dc2</update_guid>
+        <update_guid_history>9086b91cb4f7221077f7c03357df2dc2:1934493012</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 07:25:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_action_param_map">sys_sg_action_param_map</sys_db_object>
+        <sys_id>137519d859794cf68b187d13ec135804</sys_id>
+        <sys_metadata>e64679d89ff722107f448c3f9224ab3f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a24639d89ff722107f448c3f9224ab9f</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_action_param_map_e64679d89ff722107f448c3f9224ab3f</sys_update_name>
+        <sys_update_version display_value="sys_sg_action_param_map_e64679d89ff722107f448c3f9224ab3f">5c86b91c9ff722107f448c3f9224abc2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 07:25:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

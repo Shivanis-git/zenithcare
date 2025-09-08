@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Additional Information" section_id="f160b9dc9fb722107f448c3f9224ab33" sys_domain="global" table="x_snc_zenithcare_appointment" version="3" view="workspace-dashboard-experience-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>location</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 09:38:20</sys_created_on>
+            <sys_id>de21f9109ff722107f448c3f9224ab6d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Information" display_value="Additional Information" name="x_snc_zenithcare_appointment" sys_domain="global" view="a88e7c0ab2e32210cf4db1d044e23e63">f160b9dc9fb722107f448c3f9224ab33</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 09:38:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>symptoms</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 09:38:20</sys_created_on>
+            <sys_id>d621f9109ff722107f448c3f9224ab6e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Information" display_value="Additional Information" name="x_snc_zenithcare_appointment" sys_domain="global" view="a88e7c0ab2e32210cf4db1d044e23e63">f160b9dc9fb722107f448c3f9224ab33</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 09:38:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Additional Information</caption>
+            <header>false</header>
+            <name>x_snc_zenithcare_appointment</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 09:35:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f160b9dc9fb722107f448c3f9224ab33</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>x_snc_zenithcare_appointment</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+            <sys_update_name>sys_ui_section_f160b9dc9fb722107f448c3f9224ab33</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 09:38:20</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace Dashboard Experience 0" name="workspace-dashboard-experience-0">a88e7c0ab2e32210cf4db1d044e23e63</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

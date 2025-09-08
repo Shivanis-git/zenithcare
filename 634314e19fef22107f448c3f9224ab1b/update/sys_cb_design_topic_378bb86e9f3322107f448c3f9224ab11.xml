@@ -1,0 +1,1173 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="_PRVW__6da0095dbbab4558acce1399d3258dfe">338bb86e9f3322107f448c3f9224ab0e</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"c29a09f39db542768b453a50d329db23","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"c29a09f39db542768b453a50d329db23"}],"goals":[{"name":"primary","trigger_id":"c29a09f39db542768b453a50d329db23","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:6d6a3f069f3322107f448c3f9224ab9a:node:5530177fb83949299661da28f585508e:field:GreetingMsg\", vaContext.getRequesterLang())"},"id":"5530177fb83949299661da28f585508e","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"82e533036bf94c4195fd5b838f0806d7","name":"End","expert_mode":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"You can ask about active campaigns or details of a specific campaign.\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"dd0eb9c041144578b05a5d0aa1790309","name":"welcomeMessage","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"TableOutput","mode":"glide_record","conditionType":"simple","query":"start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()","sortBy":"^ORDERBYstart_date","table":"x_snc_zenithcare_x_zenithcare_campaign","title":{"type":"String","mode":"string","value":""},"columns":[{"name":"campaign_name","label":"Campaign Name"},{"name":"start_date","label":"Start Date"},{"name":"end_date","label":"end date"}],"showColumnHeaders":true,"noResultsMessage":{"type":"String","mode":"string","value":"No active campaigns available at this time."},"id":"6028829ad9bb483486f755ff11541eee","name":"showactivecmpaigns","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false},{"type":"InputPrompt","variable_id":"6cdce0ae83a34d9284b2dcbf51337247","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:6d6a3f069f3322107f448c3f9224ab9a:node:8e043ad04b25423ab1692500f3964314:field:Message\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":true,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"8e043ad04b25423ab1692500f3964314","name":"Askcampaignname","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"formatType":"Text","validationScript":"","description":""},{"type":"CRUDAction","mode":"create","query":"start_date={{vaInputs.record_action.start_date}}^end_date={{vaInputs.record_action.end_date}}","variable_id":"db3f3deee8004f7191a3a5edc124145a","id":"298a2383ed974784b8f46d657da6d9b6","name":"Record Action","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"attachments":[{"type":"String","mode":"string","value":""}]},{"type":"CRUDAction","mode":"read","read_mode":"variable","query":"NQcampaign_name={{vaInputs.askcampaignname}}^NQstart_date&lt;=javascript:gs.beginningOfToday()^NQend_date&gt;=javascript:gs.beginningOfToday()","variable_id":"a2588031f68a4cae9f607f63914e0179","id":"d6ee22304888413a9679b09b02b8d8a0","name":"lookupactive","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"condition":{"type":"Condition","mode":"glide_query","value":"NQcampaign_name={{vaInputs.askcampaignname}}^NQstart_date&lt;=javascript:gs.beginningOfToday()^NQend_date&gt;=javascript:gs.beginningOfToday()"}},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:6d6a3f069f3322107f448c3f9224ab9a:node:9afafb1a066b4ea0964f09ea431422df:field:0 {0} {1} {2} {3}\", vaContext.getRequesterLang(), [vaInputs.askcampaignname,vaInputs.lookupactive.description.getDisplayValue(),vaInputs.lookupactive.start_date.getDisplayValue(),vaInputs.lookupactive.end_date.getDisplayValue()])"}],"request_feedback":true,"isCollapsible":true,"id":"9afafb1a066b4ea0964f09ea431422df","name":"showcampaigndetails","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"InputPrompt","variable_id":"ff4cb41fcf2c409688d836d327d475da","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Would you like to register for this campaign?\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"0b277b4285b442dbb43f70a0f92baa8c","name":"Askregistration","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""},{"type":"TerminateGoal","goal_id":"primary","id":"9eff8f1825c242298e212364f1a24bee","name":"ImplicitEnd__c6255237488744b5be3d288f117a307b","expert_mode":false},{"type":"Decision","name":"Decision","branches":[{"type":"Branch","label":"true","expression":{"type":"Applicability","mode":"query","value":"askregistration=true"},"id":"cca47faf4bbb4c46b66500243ee99cf3","name":"true","expert_mode":false},{"type":"Branch","label":"false","expression":{"type":"Applicability","mode":"query","value":"askregistration=false"},"id":"c7fff7f2744a4dda9f839663981b9b61","name":"false","expert_mode":false}],"id":"8f6b506c05aa4f9b8f2b79b9702ff382","goal_id":"primary","expert_mode":false},{"type":"InputPrompt","variable_id":"de81689e37cd4973a0c6102e304dbc24","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Please enter your full name\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":true,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"830717ee7f224f83b462c9572402c6dc","name":"askname","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"formatType":"Text","validationScript":"","description":""},{"type":"CRUDAction","mode":"create","query":"name={{vaInputs.askname}}^email={{vaInputs.askemail}}^campaign_name={{vaInputs.askcampaignname}}^start_date={{vaInputs.ask_datetime}}","variable_id":"0ca7ec2724364f389a5d7cbd5ac44b78","id":"90849aaa44b54ddcb09d7667ec9c38d6","name":"RegisterUser","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"attachments":[{"type":"String","mode":"string","value":""}]},{"type":"InputPrompt","variable_id":"4daf7f9af2f6401ea2774846cb77e5d2","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Please enter your email address\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":true,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"f650595eefde413da7f9b1d04192a945","name":"askemail","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"formatType":"Text","validationScript":"","description":""},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:6d6a3f069f3322107f448c3f9224ab9a:node:974516d3e74a4db8a65b7d19dea1b11c:field:0 {0} {1} {2}\", vaContext.getRequesterLang(), [vaInputs.askcampaignname,vaInputs.ask_datetime.getDisplayValue(),vaInputs.askemail])"}],"request_feedback":true,"isCollapsible":true,"id":"974516d3e74a4db8a65b7d19dea1b11c","name":"finalmessage","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"TextOutputPrompt","value":[{"type":"String","mode":"string","value":"gs.getMessageLang(\"va:topic:6d6a3f069f3322107f448c3f9224ab9a:node:7767cb2d5e5b41eba88e5bfd9e73c0e2:field:0\", vaContext.getRequesterLang())"}],"request_feedback":true,"isCollapsible":true,"id":"7767cb2d5e5b41eba88e5bfd9e73c0e2","name":"no","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"secure":false},{"type":"ChoiceInputPrompt","expression_mode":"simple","metadataScript":"","cardName":"","cardFields":[],"id":"d9e29df66f0b44a5b2d5eb37d6b1fa6d","name":"static choice","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"variable_id":"25688364bd9847aebd0e7c44fde0fdbc","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Would you like to do anything else?\", vaContext.getRequesterLang())"},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"description":""},{"type":"InputPrompt","variable_id":"41263449945d4a8c9e66915c292e873a","message":{"type":"String","mode":"string","value":"gs.getMessageLang(\"Please select your preferred campaign date (within the campaign duration).\", vaContext.getRequesterLang())"},"nlu_entity_binding":{"type":"NLUEntityBinding","allow_text_input":false,"use_confirmation_prompt":true},"request_feedback":false,"skippable":{"type":"Applicability","mode":"script","value":"false"},"skipreprompt":{"type":"Applicability","mode":"script","value":"false"},"metadataScript":"","cardName":"","cardFields":[],"id":"9108b638bcb646569921724bccf85019","name":"ask datetime","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false,"description":""}],"edges":[{"type":"Edge","source_node_id":"f650595eefde413da7f9b1d04192a945","target_node_id":"9108b638bcb646569921724bccf85019","id":"6588be9028c14454be574908fc03fe26"},{"type":"Edge","source_node_id":"298a2383ed974784b8f46d657da6d9b6","target_node_id":"6028829ad9bb483486f755ff11541eee","id":"eddbb0168c89499992c05d81092ea47b"},{"type":"Edge","source_node_id":"5530177fb83949299661da28f585508e","target_node_id":"dd0eb9c041144578b05a5d0aa1790309","id":"ab8259e4713f4836acf0ce3bfca92de1"},{"type":"Edge","source_node_id":"6028829ad9bb483486f755ff11541eee","target_node_id":"8e043ad04b25423ab1692500f3964314","id":"8db6f99340374524b85d3d967534ef33"},{"type":"Edge","source_node_id":"dd0eb9c041144578b05a5d0aa1790309","target_node_id":"298a2383ed974784b8f46d657da6d9b6","id":"6ae7dabe99fd4518a68cebea0e92e878"},{"type":"Edge","source_node_id":"8e043ad04b25423ab1692500f3964314","target_node_id":"d6ee22304888413a9679b09b02b8d8a0","id":"e8db58a4d43949828ace44dd0ed8a7c4"},{"type":"Edge","source_node_id":"d6ee22304888413a9679b09b02b8d8a0","target_node_id":"9afafb1a066b4ea0964f09ea431422df","id":"e6e1c6db4f0a428db601da64680a5b28"},{"type":"Edge","source_node_id":"9afafb1a066b4ea0964f09ea431422df","target_node_id":"0b277b4285b442dbb43f70a0f92baa8c","id":"b3d65d955c504b60b094654f827477be"},{"type":"Edge","source_node_id":"0b277b4285b442dbb43f70a0f92baa8c","target_node_id":"8f6b506c05aa4f9b8f2b79b9702ff382","id":"471b9c444cd146209b223d923f0bd5f9"},{"type":"Edge","source_node_id":"8f6b506c05aa4f9b8f2b79b9702ff382","target_node_id":"830717ee7f224f83b462c9572402c6dc","branch_id":"cca47faf4bbb4c46b66500243ee99cf3","id":"9274c0f8d4cd4f7d8ed6365adbc92751","name":"cca47faf4bbb4c46b66500243ee99cf3"},{"type":"Edge","source_node_id":"830717ee7f224f83b462c9572402c6dc","target_node_id":"f650595eefde413da7f9b1d04192a945","id":"354450c6d2834ceaa193a9a2aef626f9"},{"type":"Edge","source_node_id":"90849aaa44b54ddcb09d7667ec9c38d6","target_node_id":"974516d3e74a4db8a65b7d19dea1b11c","id":"824b6966d15548b9ad6cac5780afd29e"},{"type":"Edge","source_node_id":"8f6b506c05aa4f9b8f2b79b9702ff382","target_node_id":"7767cb2d5e5b41eba88e5bfd9e73c0e2","branch_id":"c7fff7f2744a4dda9f839663981b9b61","id":"b4e33f45f8f7423ea2e948b08f10b24a","name":"c7fff7f2744a4dda9f839663981b9b61"},{"type":"Edge","source_node_id":"7767cb2d5e5b41eba88e5bfd9e73c0e2","target_node_id":"9eff8f1825c242298e212364f1a24bee","id":"df194f7627414f2dbb76d674a9e163dc"},{"type":"Edge","source_node_id":"974516d3e74a4db8a65b7d19dea1b11c","target_node_id":"d9e29df66f0b44a5b2d5eb37d6b1fa6d","id":"55cb2d1fd00a4c838ca0be3f8e6f69e1"},{"type":"Edge","source_node_id":"d9e29df66f0b44a5b2d5eb37d6b1fa6d","target_node_id":"82e533036bf94c4195fd5b838f0806d7","id":"3cef5e21240f4eebab0719670d816c3a"},{"type":"Edge","source_node_id":"9108b638bcb646569921724bccf85019","target_node_id":"90849aaa44b54ddcb09d7667ec9c38d6","id":"b952dad24f0949788968a3891c756fe1"}],"id":"primary"}],"script_variables":[],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"Reference","table":"x_snc_zenithcare_x_zenithcare_campaign","auto_select":false,"id":"a2588031f68a4cae9f607f63914e0179","name":"lookupactive","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"String","name":"askcampaignname","list":false,"id":"6cdce0ae83a34d9284b2dcbf51337247","formatType":"Text","validationScript":"","secure":false,"sensitive":false,"aiInput":false},{"type":"Reference","table":"x_snc_zenithcare_x_zenithcare_campaign","auto_select":false,"id":"db3f3deee8004f7191a3a5edc124145a","name":"record_action","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"True/False","id":"ff4cb41fcf2c409688d836d327d475da","name":"askregistration","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"String","name":"askname","list":false,"id":"de81689e37cd4973a0c6102e304dbc24","formatType":"Text","validationScript":"","secure":false,"sensitive":false,"aiInput":false},{"type":"Reference","table":"x_snc_zenithcare_x_zenithcare_campaign","auto_select":false,"id":"0ca7ec2724364f389a5d7cbd5ac44b78","name":"registeruser","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false},{"type":"String","name":"askemail","list":false,"id":"4daf7f9af2f6401ea2774846cb77e5d2","formatType":"Text","validationScript":"","secure":false,"sensitive":false,"aiInput":false},{"type":"Choice","choices":[{"name":"View other campaigns","element":"View other campaigns"},{"name":"Register for another campaign","element":"Register for another campaign"},{"name":"End chat","element":"End chat"}],"id":"25688364bd9847aebd0e7c44fde0fdbc","name":"static_choice","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false,"label":"Static Choice"},{"type":"Date/Time","mode":"date_time","id":"41263449945d4a8c9e66915c292e873a","name":"ask_datetime","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"634314e19fef22107f448c3f9224ab1b","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"6d6a3f069f3322107f448c3f9224ab9a","name":"_PRVW__6da0095dbbab4558acce1399d3258dfe","key_phrases":["campaign lookup"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":true,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"Campaign","library":false,"readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>6d6a3f069f3322107f448c3f9224ab9a</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "5530177fb83949299661da28f585508e": {
+          "id": "5530177fb83949299661da28f585508e",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Hi! 👋 I can help you with campaign information."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          }
+        },
+        "82e533036bf94c4195fd5b838f0806d7": {
+          "id": "82e533036bf94c4195fd5b838f0806d7",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "dd0eb9c041144578b05a5d0aa1790309": {
+          "id": "dd0eb9c041144578b05a5d0aa1790309",
+          "stepType": "TextOutput",
+          "name": "welcomeMessage",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "You can ask about active campaigns or details of a specific campaign."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "79dc7a9f47ba4e4fabc1cc45c6ad29a8"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "6028829ad9bb483486f755ff11541eee": {
+          "id": "6028829ad9bb483486f755ff11541eee",
+          "stepType": "TableOutput",
+          "name": "showactivecmpaigns",
+          "header": {
+            "value": "",
+            "mode": "simple"
+          },
+          "displayColumnHeaders": true,
+          "dataSourceType": "table",
+          "script": "",
+          "tableName": "x_snc_zenithcare_x_zenithcare_campaign",
+          "sortByColumns": [
+            {
+              "column": "start_date",
+              "sortDirection": "ASC"
+            }
+          ],
+          "tableCondition": {
+            "mode": "glide_query",
+            "value": "start_date&lt;=javascript:gs.beginningOfToday()^end_date&gt;=javascript:gs.beginningOfToday()"
+          },
+          "columns": [
+            {
+              "key": "campaign_name",
+              "value": "Campaign Name",
+              "label": "Campaign Name"
+            },
+            {
+              "key": "start_date",
+              "value": "Start Date",
+              "label": "Start Date"
+            },
+            {
+              "key": "end_date",
+              "value": "end date",
+              "label": "end date"
+            }
+          ],
+          "noRecordsResponseMsg": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "No active campaigns available at this time."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "8e043ad04b25423ab1692500f3964314": {
+          "id": "8e043ad04b25423ab1692500f3964314",
+          "stepType": "TextPrompt",
+          "name": "Askcampaignname",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter the name of the campaign you'd like to know more"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "6cdce0ae83a34d9284b2dcbf51337247",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "298a2383ed974784b8f46d657da6d9b6": {
+          "id": "298a2383ed974784b8f46d657da6d9b6",
+          "stepType": "CrudAction",
+          "name": "Record Action",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "start_date",
+                  "expression": "{{vaInputs.record_action.start_date}}",
+                  "id": "2c4d3615ac2d495b9bc3541f85c74376"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "end_date",
+                  "expression": "{{vaInputs.record_action.end_date}}",
+                  "id": "13ea6e1506c547809828b9a6a2b918c9"
+                }
+              ]
+            },
+            "queryString": "start_date={{vaInputs.record_action.start_date}}^end_date={{vaInputs.record_action.end_date}}"
+          },
+          "mode": "create",
+          "record": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "db3f3deee8004f7191a3a5edc124145a"
+        },
+        "d6ee22304888413a9679b09b02b8d8a0": {
+          "id": "d6ee22304888413a9679b09b02b8d8a0",
+          "stepType": "LookupRecord",
+          "name": "lookupactive",
+          "condition": {
+            "mode": "glide_query",
+            "value": "NQcampaign_name={{vaInputs.askcampaignname}}^NQstart_date&lt;=javascript:gs.beginningOfToday()^NQend_date&gt;=javascript:gs.beginningOfToday()"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "variableId": "a2588031f68a4cae9f607f63914e0179"
+        },
+        "9afafb1a066b4ea0964f09ea431422df": {
+          "id": "9afafb1a066b4ea0964f09ea431422df",
+          "stepType": "TextOutput",
+          "name": "showcampaigndetails",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Here are the detail for the "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.askcampaignname}}",
+                        "displayValue": "Input Variables➛Askcampaignname"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": " campaign : "
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Description : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupactive.description}}",
+                        "displayValue": "Input Variables➛Lookupactive➛Description"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Date : "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupactive.start_date}}",
+                        "displayValue": "Input Variables➛Lookupactive➛Start Date"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": " to "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.lookupactive.end_date}}",
+                        "displayValue": "Input Variables➛Lookupactive➛end date"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "cecb7a9facdb4a29add66015a13f47c8"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "0b277b4285b442dbb43f70a0f92baa8c": {
+          "id": "0b277b4285b442dbb43f70a0f92baa8c",
+          "stepType": "BooleanPrompt",
+          "name": "Askregistration",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Would you like to register for this campaign?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "ff4cb41fcf2c409688d836d327d475da",
+          "detailDescription": ""
+        },
+        "9eff8f1825c242298e212364f1a24bee": {
+          "id": "9eff8f1825c242298e212364f1a24bee",
+          "stepType": "ImplicitEnd"
+        },
+        "8f6b506c05aa4f9b8f2b79b9702ff382": {
+          "id": "8f6b506c05aa4f9b8f2b79b9702ff382",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "830717ee7f224f83b462c9572402c6dc": {
+          "id": "830717ee7f224f83b462c9572402c6dc",
+          "stepType": "TextPrompt",
+          "name": "askname",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter your full name"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "de81689e37cd4973a0c6102e304dbc24",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "90849aaa44b54ddcb09d7667ec9c38d6": {
+          "id": "90849aaa44b54ddcb09d7667ec9c38d6",
+          "stepType": "CrudAction",
+          "name": "RegisterUser",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "name",
+                  "expression": "{{vaInputs.askname}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.askname}}",
+                            "displayValue": "Input Variables➛Askname"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "84fbd23f284f42d9925dcf21371520c3"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "email",
+                  "expression": "{{vaInputs.askemail}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.askemail}}",
+                            "displayValue": "Input Variables➛Askemail"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "65e3bfc207ca4f25ac18a51eaf391e7f"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "campaign_name",
+                  "expression": "{{vaInputs.askcampaignname}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.askcampaignname}}",
+                            "displayValue": "Input Variables➛Askcampaignname"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "51bdcbafb21c438f95c249a041f3b8b4"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "start_date",
+                  "expression": "{{vaInputs.ask_datetime}}",
+                  "id": "7b82b750a619471b9c30d13054ffcc29"
+                }
+              ]
+            },
+            "queryString": "name={{vaInputs.askname}}^email={{vaInputs.askemail}}^campaign_name={{vaInputs.askcampaignname}}^start_date={{vaInputs.ask_datetime}}"
+          },
+          "mode": "create",
+          "record": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "0ca7ec2724364f389a5d7cbd5ac44b78"
+        },
+        "f650595eefde413da7f9b1d04192a945": {
+          "id": "f650595eefde413da7f9b1d04192a945",
+          "stepType": "TextPrompt",
+          "name": "askemail",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please enter your email address"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "4daf7f9af2f6401ea2774846cb77e5d2",
+          "detailDescription": "",
+          "inputType": {
+            "format": "Text",
+            "script": ""
+          },
+          "requestFeedback": true
+        },
+        "974516d3e74a4db8a65b7d19dea1b11c": {
+          "id": "974516d3e74a4db8a65b7d19dea1b11c",
+          "stepType": "TextOutput",
+          "name": "finalmessage",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "You're successfully registered for \""
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.askcampaignname}}",
+                        "displayValue": "Input Variables➛Askcampaignname"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\" on "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.ask_datetime}}",
+                        "displayValue": "Input Variables➛Ask Datetime"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "!"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "We’ve sent a confirmation to "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.askemail}}",
+                        "displayValue": "Input Variables➛Askemail"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "6f159e5db623472ab399c805e820f68e"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "7767cb2d5e5b41eba88e5bfd9e73c0e2": {
+          "id": "7767cb2d5e5b41eba88e5bfd9e73c0e2",
+          "stepType": "TextOutput",
+          "name": "no",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "No problem! Let me know if you'd like to register later or explore other campaigns."
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "64bfa15867ea4bfa9f9befb71fa8a35f"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "d9e29df66f0b44a5b2d5eb37d6b1fa6d": {
+          "name": "static choice",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Would you like to do anything else?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "25688364bd9847aebd0e7c44fde0fdbc",
+          "detailDescription": "",
+          "id": "d9e29df66f0b44a5b2d5eb37d6b1fa6d",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "9108b638bcb646569921724bccf85019": {
+          "id": "9108b638bcb646569921724bccf85019",
+          "stepType": "DateTimePrompt",
+          "name": "ask datetime",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Please select your preferred campaign date (within the campaign duration)."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "41263449945d4a8c9e66915c292e873a",
+          "detailDescription": ""
+        }
+      },
+      "edges": [
+        {
+          "id": "6588be9028c14454be574908fc03fe26",
+          "edgeType": "Edge",
+          "source": "f650595eefde413da7f9b1d04192a945",
+          "target": "9108b638bcb646569921724bccf85019",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "eddbb0168c89499992c05d81092ea47b",
+          "edgeType": "Edge",
+          "source": "298a2383ed974784b8f46d657da6d9b6",
+          "target": "6028829ad9bb483486f755ff11541eee",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ab8259e4713f4836acf0ce3bfca92de1",
+          "edgeType": "Edge",
+          "source": "5530177fb83949299661da28f585508e",
+          "target": "dd0eb9c041144578b05a5d0aa1790309",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "8db6f99340374524b85d3d967534ef33",
+          "edgeType": "Edge",
+          "source": "6028829ad9bb483486f755ff11541eee",
+          "target": "8e043ad04b25423ab1692500f3964314",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "6ae7dabe99fd4518a68cebea0e92e878",
+          "edgeType": "Edge",
+          "source": "dd0eb9c041144578b05a5d0aa1790309",
+          "target": "298a2383ed974784b8f46d657da6d9b6",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "e8db58a4d43949828ace44dd0ed8a7c4",
+          "edgeType": "Edge",
+          "source": "8e043ad04b25423ab1692500f3964314",
+          "target": "d6ee22304888413a9679b09b02b8d8a0",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "e6e1c6db4f0a428db601da64680a5b28",
+          "edgeType": "Edge",
+          "source": "d6ee22304888413a9679b09b02b8d8a0",
+          "target": "9afafb1a066b4ea0964f09ea431422df",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "b3d65d955c504b60b094654f827477be",
+          "edgeType": "Edge",
+          "source": "9afafb1a066b4ea0964f09ea431422df",
+          "target": "0b277b4285b442dbb43f70a0f92baa8c",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "471b9c444cd146209b223d923f0bd5f9",
+          "edgeType": "Edge",
+          "source": "0b277b4285b442dbb43f70a0f92baa8c",
+          "target": "8f6b506c05aa4f9b8f2b79b9702ff382",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "9274c0f8d4cd4f7d8ed6365adbc92751",
+          "edgeType": "Branch",
+          "source": "8f6b506c05aa4f9b8f2b79b9702ff382",
+          "target": "830717ee7f224f83b462c9572402c6dc",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.askregistration=true",
+            "mode": "query"
+          },
+          "label": "true"
+        },
+        {
+          "id": "354450c6d2834ceaa193a9a2aef626f9",
+          "edgeType": "Edge",
+          "source": "830717ee7f224f83b462c9572402c6dc",
+          "target": "f650595eefde413da7f9b1d04192a945",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "824b6966d15548b9ad6cac5780afd29e",
+          "edgeType": "Edge",
+          "source": "90849aaa44b54ddcb09d7667ec9c38d6",
+          "target": "974516d3e74a4db8a65b7d19dea1b11c",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "b4e33f45f8f7423ea2e948b08f10b24a",
+          "edgeType": "Branch",
+          "source": "8f6b506c05aa4f9b8f2b79b9702ff382",
+          "target": "7767cb2d5e5b41eba88e5bfd9e73c0e2",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.askregistration=false",
+            "mode": "query"
+          },
+          "label": "false"
+        },
+        {
+          "id": "df194f7627414f2dbb76d674a9e163dc",
+          "edgeType": "Edge",
+          "source": "7767cb2d5e5b41eba88e5bfd9e73c0e2",
+          "target": "9eff8f1825c242298e212364f1a24bee",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "55cb2d1fd00a4c838ca0be3f8e6f69e1",
+          "edgeType": "Edge",
+          "source": "974516d3e74a4db8a65b7d19dea1b11c",
+          "target": "d9e29df66f0b44a5b2d5eb37d6b1fa6d",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "3cef5e21240f4eebab0719670d816c3a",
+          "edgeType": "Edge",
+          "source": "d9e29df66f0b44a5b2d5eb37d6b1fa6d",
+          "target": "82e533036bf94c4195fd5b838f0806d7",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "b952dad24f0949788968a3891c756fe1",
+          "edgeType": "Edge",
+          "source": "9108b638bcb646569921724bccf85019",
+          "target": "90849aaa44b54ddcb09d7667ec9c38d6",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "a2588031f68a4cae9f607f63914e0179": {
+      "id": "a2588031f68a4cae9f607f63914e0179",
+      "name": "lookupactive",
+      "label": "Lookupactive",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "category": "vaInputs",
+      "nodeId": "d6ee22304888413a9679b09b02b8d8a0",
+      "isHidden": false
+    },
+    "6cdce0ae83a34d9284b2dcbf51337247": {
+      "id": "6cdce0ae83a34d9284b2dcbf51337247",
+      "name": "askcampaignname",
+      "label": "Askcampaignname",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzIyNzA0Nzg2MSBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "8e043ad04b25423ab1692500f3964314",
+      "isHidden": false
+    },
+    "db3f3deee8004f7191a3a5edc124145a": {
+      "id": "db3f3deee8004f7191a3a5edc124145a",
+      "name": "record_action",
+      "label": "Record Action",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "inactive": false,
+      "category": "vaInputs",
+      "nodeId": "298a2383ed974784b8f46d657da6d9b6",
+      "isHidden": false
+    },
+    "ff4cb41fcf2c409688d836d327d475da": {
+      "id": "ff4cb41fcf2c409688d836d327d475da",
+      "name": "askregistration",
+      "label": "Askregistration",
+      "varType": "boolean",
+      "secure": false,
+      "category": "vaInputs",
+      "nodeId": "0b277b4285b442dbb43f70a0f92baa8c",
+      "isHidden": false
+    },
+    "de81689e37cd4973a0c6102e304dbc24": {
+      "id": "de81689e37cd4973a0c6102e304dbc24",
+      "name": "askname",
+      "label": "Askname",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzIyNzY4NDcyMSBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "830717ee7f224f83b462c9572402c6dc",
+      "isHidden": false
+    },
+    "0ca7ec2724364f389a5d7cbd5ac44b78": {
+      "id": "0ca7ec2724364f389a5d7cbd5ac44b78",
+      "name": "registeruser",
+      "label": "RegisterUser",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_campaign",
+      "inactive": false,
+      "category": "vaInputs",
+      "nodeId": "90849aaa44b54ddcb09d7667ec9c38d6",
+      "isHidden": false
+    },
+    "4daf7f9af2f6401ea2774846cb77e5d2": {
+      "id": "4daf7f9af2f6401ea2774846cb77e5d2",
+      "name": "askemail",
+      "label": "Askemail",
+      "varType": "string",
+      "secure": false,
+      "category": "vaInputs",
+      "encryptionHashFunction": "SHA-256",
+      "encryptionSalt": {
+        "value": "MTc1NzIyODAxMjcwNiBWQSBEZXNpZ25lciBpcyBhd2Vzb21l",
+        "mode": "simple"
+      },
+      "nodeId": "f650595eefde413da7f9b1d04192a945",
+      "isHidden": false
+    },
+    "25688364bd9847aebd0e7c44fde0fdbc": {
+      "id": "25688364bd9847aebd0e7c44fde0fdbc",
+      "name": "static_choice",
+      "label": "Static Choice",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "View other campaigns",
+          "value": "View other campaigns"
+        },
+        {
+          "label": "Register for another campaign",
+          "value": "Register for another campaign"
+        },
+        {
+          "label": "End chat",
+          "value": "End chat",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "d9e29df66f0b44a5b2d5eb37d6b1fa6d",
+      "isHidden": false
+    },
+    "41263449945d4a8c9e66915c292e873a": {
+      "id": "41263449945d4a8c9e66915c292e873a",
+      "name": "ask_datetime",
+      "label": "Ask Datetime",
+      "varType": "date_time",
+      "secure": false,
+      "category": "vaInputs",
+      "mode": "date_time",
+      "nodeId": "9108b638bcb646569921724bccf85019",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <name>_PRVW__6da0095dbbab4558acce1399d3258dfe</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 05:30:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>378bb86e9f3322107f448c3f9224ab11</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_cb_design_topic_378bb86e9f3322107f448c3f9224ab11</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 05:30:28</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>

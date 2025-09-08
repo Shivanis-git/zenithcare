@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_parameter_screen">
+    <sys_sg_parameter_screen action="DELETE">
+        <active>true</active>
+        <advanced>true</advanced>
+        <available_offline>true</available_offline>
+        <cancel_label>Cancel</cancel_label>
+        <description>Form for creating and editing student profiles</description>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>not_required</fetch_type>
+        <filter/>
+        <header_only_on_first_page>false</header_only_on_first_page>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon/>
+        <name>Student Form</name>
+        <next_label>Next</next_label>
+        <pagination_type>all</pagination_type>
+        <presentation_style>screen</presentation_style>
+        <prev_label>Previous</prev_label>
+        <reset_after_submit>true</reset_after_submit>
+        <resume>true</resume>
+        <roles_override/>
+        <show_unsaved_changes_confirmation_message>true</show_unsaved_changes_confirmation_message>
+        <submit_label>Submit</submit_label>
+        <sys_class_name>sys_sg_parameter_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-02 08:42:12</sys_created_on>
+        <sys_id>71ed26a09ff722107f448c3f9224aba7</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Student Form</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_parameter_screen_71ed26a09ff722107f448c3f9224aba7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 14:13:34</sys_updated_on>
+        <track_input_updates_timestamps>false</track_input_updates_timestamps>
+        <type display_value="">string</type>
+        <unsaved_changes_cancel_button_label>Stay</unsaved_changes_cancel_button_label>
+        <unsaved_changes_confirm_button_label>Leave</unsaved_changes_confirm_button_label>
+        <unsaved_changes_confirmation_message_body>Are you sure you want to leave this page? Changes you made will not be saved.</unsaved_changes_confirmation_message_body>
+        <unsaved_changes_confirmation_message_title>You have unsaved changes</unsaved_changes_confirmation_message_title>
+        <view_config/>
+    </sys_sg_parameter_screen>
+    <sys_translated_text action="DELETE" query="documentkey=71ed26a09ff722107f448c3f9224aba7"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_parameter_screen_71ed26a09ff722107f448c3f9224aba7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_parameter_screen"><sys_sg_parameter_screen action="INSERT_OR_UPDATE"><active>true</active><advanced>true</advanced><available_offline>true</available_offline><cancel_label>Cancel</cancel_label><description>Form for creating and editing student profiles</description><dynamic_prefetch_count/><empty_state/><fetch_type>not_required</fetch_type><filter/><header_only_on_first_page>false</header_only_on_first_page><hide_filters>false</hide_filters><hide_screen_name>false</hide_screen_name><icon/><name>Student Form</name><next_label>Next</next_label><pagination_type>all</pagination_type><presentation_style>screen</presentation_style><prev_label>Previous</prev_label><reset_after_submit>true</reset_after_submit><resume>true</resume><roles_override/><show_unsaved_changes_confirmation_message>true</show_unsaved_changes_confirmation_message><submit_label>Submit</submit_label><sys_class_name>sys_sg_parameter_screen</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-02 08:42:12</sys_created_on><sys_id>71ed26a09ff722107f448c3f9224aba7</sys_id><sys_mod_count>4</sys_mod_count><sys_name>Student Form</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_parameter_screen_71ed26a09ff722107f448c3f9224aba7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 14:13:34</sys_updated_on><track_input_updates_timestamps>false</track_input_updates_timestamps><type display_value="">string</type><unsaved_changes_cancel_button_label>Stay</unsaved_changes_cancel_button_label><unsaved_changes_confirm_button_label>Leave</unsaved_changes_confirm_button_label><unsaved_changes_confirmation_message_body>Are you sure you want to leave this page? Changes you made will not be saved.</unsaved_changes_confirmation_message_body><unsaved_changes_confirmation_message_title>You have unsaved changes</unsaved_changes_confirmation_message_title><view_config/></sys_sg_parameter_screen><sys_translated_text action="delete_multiple" query="documentkey=71ed26a09ff722107f448c3f9224aba7"/></record_update>]]></payload>
+        <payload_hash>-1222239742</payload_hash>
+        <record_name>Student Form</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 14:13:34</sys_created_on>
+        <sys_id>dbecca959ff362107f448c3f9224ab24</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19915135d2b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 14:13:34</sys_updated_on>
+        <type>Input form screen</type>
+        <update_guid>93ecca956df362104da64d8ba7f57124</update_guid>
+        <update_guid_history>93ecca956df362104da64d8ba7f57124:-1222239742,fcc7ca1177f3621077bbcfbb2e6b145a:-551695296,47b7ca1114f3621076ca6b896196f729:1047456728,69188c01933f221023b30fbab98d0f03:-502609775,69188c01933f221023b30fbab98d0f03:-502609775,31ed26a0d4f722103d59c25e5e040fab:675270801</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 14:15:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_parameter_screen">sys_sg_parameter_screen</sys_db_object>
+        <sys_id>1920711a2a0847a8b3ecc6aa4cd08990</sys_id>
+        <sys_metadata>71ed26a09ff722107f448c3f9224aba7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Student Form</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_parameter_screen_71ed26a09ff722107f448c3f9224aba7</sys_update_name>
+        <sys_update_version display_value="sys_sg_parameter_screen_71ed26a09ff722107f448c3f9224aba7">dbecca959ff362107f448c3f9224ab24</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 14:15:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

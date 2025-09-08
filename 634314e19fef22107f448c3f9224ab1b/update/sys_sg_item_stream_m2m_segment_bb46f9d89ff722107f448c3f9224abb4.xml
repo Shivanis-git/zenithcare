@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream_m2m_segment">
+    <sys_sg_item_stream_m2m_segment action="INSERT_OR_UPDATE">
+        <item_stream display_value="fb46f9d89ff722107f448c3f9224ab8c Item Stream">b346f9d89ff722107f448c3f9224abb4</item_stream>
+        <segment display_value="Feedback Item Stream Segment">bb46f9d89ff722107f448c3f9224abb3</segment>
+        <sys_class_name>sys_sg_item_stream_m2m_segment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 10:00:49</sys_created_on>
+        <sys_id>bb46f9d89ff722107f448c3f9224abb4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_item_stream_m2m_segment_bb46f9d89ff722107f448c3f9224abb4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 10:00:49</sys_updated_on>
+    </sys_sg_item_stream_m2m_segment>
+</record_update>

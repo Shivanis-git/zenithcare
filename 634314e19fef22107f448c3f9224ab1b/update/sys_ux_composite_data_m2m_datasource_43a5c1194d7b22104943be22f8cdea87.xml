@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Landing - Popular Articles">8ba5c119a17b221062e90e17cc470f8a</dataset>
+        <datasource display_value="Custom Portal Landing - Popular articles Datasource">cba5c119947b22104f83b22cd93cbe89</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 09:02:37</sys_created_on>
+        <sys_id>43a5c1194d7b22104943be22f8cdea87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_43a5c1194d7b22104943be22f8cdea87</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 09:02:37</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

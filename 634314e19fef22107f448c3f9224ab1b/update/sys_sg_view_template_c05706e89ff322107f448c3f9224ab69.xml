@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_template">
+    <sys_sg_view_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Formerly named Map template:  Default template for map screens.  Best for Work Order Tasks. Recommended to use with 'S' card. Includes icon.</description>
+        <name>Copy of Template 19</name>
+        <preview_image>24eddf67c0ff8110f877fff44c61cf55</preview_image>
+        <root_view_attrs_json/>
+        <sys_class_name>sys_sg_view_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-02 05:53:36</sys_created_on>
+        <sys_id>c05706e89ff322107f448c3f9224ab69</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Copy of Template 19</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_view_template_c05706e89ff322107f448c3f9224ab69</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 05:53:36</sys_updated_on>
+        <template_json>{
+  "Type": "ViewGroup",
+  "Margin": {
+    "Top": 12,
+    "Bottom": 12,
+    "Right": 12,
+    "Left": 12
+  },
+  "Orientation": "Vertical",
+  "Alignment": "Stretch",
+  "Distribution": "Auto",
+  "Id": "container_01",
+  "CellId": "container_01",
+  "Children": [
+    {
+      "Type": "ViewGroup",
+      "Orientation": "Horizontal",
+      "Alignment": "Stretch",
+      "Distribution": "Auto",
+      "Id": "container_02",
+      "CellId": "container_02",
+      "Children": [
+        {
+          "Type": "ViewGroup",
+          "Orientation": "Vertical",
+          "Alignment": "Left",
+          "Distribution": "Equal",
+          "Id": "container_03",
+          "CellId": "container_03",
+          "Children": [
+            {
+              "Type": "ViewGroup",
+              "Id": "container_04",
+              "Orientation": "Horizontal",
+              "Alignment": "Center",
+              "Distribution": "Auto",
+              "Margin": {
+                "Top": 2,
+                "Right": 6,
+                "Bottom": 2,
+                "Left": 6
+              },
+              "Background": {
+                "Type": "Color",
+                "Opacity": 1,
+                "Color": "#BDDCF2",
+                "ColorVariable": "--now-color_alert--info-0",
+                "CellId": "Background_container_04",
+                "Id": "Background_container_04",
+                "elementId": "c6272193-c184-16d6-b8b8-ef5d9ebffa1b"
+              },
+              "CellId": "container_04",
+              "CornerRadius": 3,
+              "Children": [
+                {
+                  "Type": "Text",
+                  "TextColor": "#151920",
+                  "TextColorVariable": "--now-color_text--primary",
+                  "Font": {
+                    "Size": 10
+                  },
+                  "Margin": {
+                    "Right": 4
+                  },
+                  "TextAlignment": "Left",
+                  "CellId": "text_decorator_01",
+                  "Id": "text_decorator_01",
+                  "MaxLines": 1
+                },
+                {
+                  "Type": "Text",
+                  "TextColor": "#151920",
+                  "TextColorVariable": "--now-color_text--primary",
+                  "MaxLines": 1,
+                  "Margin": {},
+                  "TextAlignment": "Left",
+                  "CellId": "text_01",
+                  "Id": "text_01"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Type": "ViewGroup",
+          "Orientation": "Vertical",
+          "Alignment": "Right",
+          "Distribution": "Equal",
+          "Id": "container_05",
+          "CellId": "container_05",
+          "Children": [
+            {
+              "Type": "Text",
+              "CellId": "text_02",
+              "TextColor": "#2C323F",
+              "TextColorVariable": "--now-color_text--secondary",
+              "TextAlignment": "Right",
+              "MaxLines": 1,
+              "Id": "text_02",
+              "textStyle": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Text",
+      "Margin": {
+        "Top": 16
+      },
+      "CellId": "text_03",
+      "TextColor": "#151920",
+      "TextColorVariable": "--now-color_text--primary",
+      "TextAlignment": "Left",
+      "MaxLines": 1,
+      "Id": "text_03",
+      "textStyle": "custom"
+    },
+    {
+      "Type": "ViewGroup",
+      "Margin": {
+        "Top": 8
+      },
+      "Orientation": "Vertical",
+      "Alignment": "Left",
+      "Distribution": "Auto",
+      "Id": "container_06",
+      "CellId": "container_06",
+      "Children": [
+        {
+          "Type": "ViewGroup",
+          "Margin": {},
+          "Orientation": "Horizontal",
+          "Alignment": "Center",
+          "Distribution": "Auto",
+          "Id": "container_07",
+          "CellId": "container_07",
+          "Children": [
+            {
+              "Type": "Text",
+              "TextColor": "#2C323F",
+              "TextColorVariable": "--now-color_text--secondary",
+              "Font": {
+                "Size": 18,
+                "Name": "now-mobile-icons-cards"
+              },
+              "Id": "icon_01",
+              "CellId": "icon_01"
+            },
+            {
+              "Type": "Text",
+              "Margin": {
+                "Left": 8
+              },
+              "CellId": "text_04",
+              "TextColor": "#2C323F",
+              "TextColorVariable": "--now-color_text--secondary",
+              "TextAlignment": "Left",
+              "MaxLines": 1,
+              "Id": "text_04",
+              "textStyle": "custom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}</template_json>
+    </sys_sg_view_template>
+    <sys_translated_text action="delete_multiple" query="documentkey=c05706e89ff322107f448c3f9224ab69"/>
+</record_update>

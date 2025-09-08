@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="4cd347b99f3322107f448c3f9224abeb" label="geoalerts" max_length="40" name="x_snc_zenithcare_geoalerts" type="collection">
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ignored" sequence="2" value="ignored"/>
+                <element inactive_on_update="false" label="Resolved" sequence="1" value="resolved"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+            </choice>
+        </element>
+        <element label="Student" max_length="32" name="student" reference="x_snc_zenithcare_x_zenithcare_student_profile" type="reference"/>
+        <element label="Triggered On" max_length="40" name="triggered_on" type="glide_date_time"/>
+        <element label="Resolved On" max_length="40" name="resolved_on" type="glide_date_time"/>
+        <element label="Geofence" max_length="32" name="geofence" reference="x_snc_zenithcare_geofence" type="reference"/>
+        <element label="Message" max_length="40" name="message" type="string"/>
+        <element choice="1" label="Alert Type" max_length="40" name="alert_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Entered" sequence="0" value="entered"/>
+                <element inactive_on_update="false" label="Exited" sequence="1" value="exited"/>
+                <element inactive_on_update="false" label="Warning" sequence="2" value="warning"/>
+                <element inactive_on_update="false" label="Info" sequence="3" value="info"/>
+            </choice>
+        </element>
+        <element label="Location Snapshot" max_length="32" name="location_snapshot" reference="x_snc_zenithcare_location_tracking" type="reference"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="geofence"/>
+        </index>
+        <index name="index2">
+            <element name="location_snapshot"/>
+        </index>
+        <index name="index3">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

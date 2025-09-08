@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_input_attribute">
+    <sys_sg_input_attribute action="INSERT_OR_UPDATE">
+        <input display_value="student">8ae0916a9fb322107f448c3f9224ab72</input>
+        <name>SourceTable</name>
+        <sys_class_name>sys_sg_input_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 07:03:45</sys_created_on>
+        <sys_id>dee0592e9fb322107f448c3f9224ab04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SourceTable</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_input_attribute_dee0592e9fb322107f448c3f9224ab04</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 07:03:45</sys_updated_on>
+        <value>x_snc_zenithcare_x_zenithcare_student_profile</value>
+    </sys_sg_input_attribute>
+</record_update>

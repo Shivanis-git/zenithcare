@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>Helps users schedule medical appointments for general checkups, health campaigns, or with specific doctors.</description>
+        <dialog_acts_enabled>true</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.78",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "369ede1eea35405b8410b7f5570d098a": {
+          "id": "369ede1eea35405b8410b7f5570d098a",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "210f26b798c8470fba0931310af4bf59": {
+          "id": "210f26b798c8470fba0931310af4bf59",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "ad9634d6a0a84871ba08ff6a2e5737eb": {
+          "id": "ad9634d6a0a84871ba08ff6a2e5737eb",
+          "stepType": "CrudAction",
+          "name": "createAppointment",
+          "template": {
+            "query": {
+              "terms": [
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "service_type",
+                  "expression": "{{vaInputs.servicetype}}",
+                  "id": "fa8fd2d371204886901fb08becf0a03d"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "availability",
+                  "expression": "{{vaInputs.appointmentdate}}",
+                  "id": "35fbcabcbcb64c3ba903a30ffbe60544"
+                },
+                {
+                  "prefix": "",
+                  "operator": "=",
+                  "operand": "sys_created_by",
+                  "expression": "{{vaInputs.user}}",
+                  "deserializedExpression": [
+                    {
+                      "type": "paragraph",
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "type": "datapill",
+                          "dataPill": {
+                            "value": "{{vaInputs.user}}",
+                            "displayValue": "Input Variables➛User"
+                          },
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "text": ""
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "0f16018ac6bf426ea1b2f7242fd8088f"
+                }
+              ]
+            },
+            "queryString": "service_type={{vaInputs.servicetype}}^availability={{vaInputs.appointmentdate}}^sys_created_by={{vaInputs.user}}"
+          },
+          "mode": "create",
+          "record": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "attachments": [
+            {
+              "value": "",
+              "mode": "simple"
+            }
+          ],
+          "variableId": "dd71e505fcd64ef5824a77d41b7238c5"
+        },
+        "177b18a365524d11973a22bdd87b2676": {
+          "id": "177b18a365524d11973a22bdd87b2676",
+          "stepType": "TextOutput",
+          "name": "greeting",
+          "secure": true,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Sure! I can help you book an appointment"
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "bd211adbb7ea41d08f55b6ed2bfc41c7"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "b4b58b2cf9f94c80973fcda58686b747": {
+          "id": "b4b58b2cf9f94c80973fcda58686b747",
+          "stepType": "TextOutput",
+          "name": "confirmation",
+          "secure": true,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": "Your "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.servicetype}}",
+                        "displayValue": "Input Variables➛Servicetype"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": " appointment has been booked on "
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.appointmentdate}}",
+                        "displayValue": "Input Variables➛Appointmentdate"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "c1f6ea1b76094832b4c58174548bfe01": {
+          "name": "Servicetype",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "What service would you like to book?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "variableId": "f2e15d182e274ee28c265ca51b6f7b59",
+          "detailDescription": "",
+          "id": "c1f6ea1b76094832b4c58174548bfe01",
+          "stepType": "ChoicePrompt",
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false
+        },
+        "be026edea44543f5b06aac11b44a5a97": {
+          "id": "be026edea44543f5b06aac11b44a5a97",
+          "stepType": "DateTimePrompt",
+          "name": "Appointmentdate",
+          "prompt": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "When would you like to schedule your "
+                  },
+                  {
+                    "type": "datapill",
+                    "dataPill": {
+                      "value": "{{vaInputs.servicetype}}",
+                      "displayValue": "Input Variables➛Servicetype"
+                    },
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "text": " appointment?"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "confirmMessage": {
+            "value": "",
+            "mode": "simple"
+          },
+          "acknowledgeMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "skippable": {
+            "value": "",
+            "mode": "query"
+          },
+          "skipReprompt": {
+            "value": "",
+            "mode": "query"
+          },
+          "defaultValue": {
+            "value": "",
+            "mode": "simple"
+          },
+          "hasCardHeader": false,
+          "cardMetadata": {
+            "mode": "card",
+            "metadataScript": "",
+            "cardTemplate": "",
+            "cardFields": {},
+            "cardDefinition": {}
+          },
+          "withNluUserInput": false,
+          "skipIfFulfilled": false,
+          "variableId": "f506fbddc3014e0db1a27449cc23318b",
+          "detailDescription": ""
+        }
+      },
+      "edges": [
+        {
+          "id": "16e12020a5df4a46a4a4bf96a9dba848",
+          "edgeType": "Edge",
+          "source": "369ede1eea35405b8410b7f5570d098a",
+          "target": "177b18a365524d11973a22bdd87b2676",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f494ce4aaac04ede8600a9045bdd084d",
+          "edgeType": "Edge",
+          "source": "ad9634d6a0a84871ba08ff6a2e5737eb",
+          "target": "b4b58b2cf9f94c80973fcda58686b747",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "820f77cd13b741d5801e83058b5c4f18",
+          "edgeType": "Edge",
+          "source": "b4b58b2cf9f94c80973fcda58686b747",
+          "target": "210f26b798c8470fba0931310af4bf59",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "14b55525e4604e1e891ba40e30a7df03",
+          "edgeType": "Edge",
+          "source": "177b18a365524d11973a22bdd87b2676",
+          "target": "c1f6ea1b76094832b4c58174548bfe01",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "1bbaa55e3b364ee487c527680bf4ceef",
+          "edgeType": "Edge",
+          "source": "c1f6ea1b76094832b4c58174548bfe01",
+          "target": "be026edea44543f5b06aac11b44a5a97",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "7b429048953f48a59a7eed4747c2c87e",
+          "edgeType": "Edge",
+          "source": "be026edea44543f5b06aac11b44a5a97",
+          "target": "ad9634d6a0a84871ba08ff6a2e5737eb",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "dd71e505fcd64ef5824a77d41b7238c5": {
+      "id": "dd71e505fcd64ef5824a77d41b7238c5",
+      "name": "createappointment",
+      "label": "CreateAppointment",
+      "varType": "reference",
+      "table": "x_snc_zenithcare_x_zenithcare_health_service",
+      "inactive": false,
+      "category": "vaInputs",
+      "nodeId": "ad9634d6a0a84871ba08ff6a2e5737eb",
+      "isHidden": false
+    },
+    "f2e15d182e274ee28c265ca51b6f7b59": {
+      "id": "f2e15d182e274ee28c265ca51b6f7b59",
+      "name": "servicetype",
+      "label": "Servicetype",
+      "varType": "choice",
+      "choices": [
+        {
+          "label": "Health Checkup",
+          "value": "Health Checkup"
+        },
+        {
+          "label": "Blood Test",
+          "value": "Blood Test"
+        },
+        {
+          "label": "Doctor Consultation",
+          "value": "Doctor Consultation",
+          "checked": true,
+          "meta": {}
+        },
+        {
+          "label": "Fitness",
+          "value": "Fitness",
+          "checked": true,
+          "meta": {}
+        },
+        {
+          "label": "Yoga and wellness workshop",
+          "value": "Yoga and wellness workshop",
+          "checked": true,
+          "meta": {}
+        },
+        {
+          "label": "Tele medicine consultation",
+          "value": "Tele medicine consultation",
+          "checked": true,
+          "meta": {}
+        }
+      ],
+      "category": "vaInputs",
+      "nodeId": "c1f6ea1b76094832b4c58174548bfe01",
+      "isHidden": false
+    },
+    "f506fbddc3014e0db1a27449cc23318b": {
+      "id": "f506fbddc3014e0db1a27449cc23318b",
+      "name": "appointmentdate",
+      "label": "Appointmentdate",
+      "varType": "date_time",
+      "secure": false,
+      "category": "vaInputs",
+      "mode": "date",
+      "nodeId": "be026edea44543f5b06aac11b44a5a97",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases>book_appointment</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>nlu_keyword</model_type>
+        <modify_confirmation_enabled>true</modify_confirmation_enabled>
+        <name>book_appointment</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-02 18:29:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ad34fc709ff362107f448c3f9224ab13</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>book_appointment</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_cb_topic_ad34fc709ff362107f448c3f9224ab13</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 13:13:00</sys_updated_on>
+        <title>Book_appointment</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=ad34fc709ff362107f448c3f9224ab13"/>
+</record_update>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_parameter_screen">
+    <sys_sg_parameter_screen action="DELETE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <available_offline>true</available_offline>
+        <cancel_label>Cancel</cancel_label>
+        <description>Health Service Form Screen</description>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>not_required</fetch_type>
+        <filter/>
+        <header_only_on_first_page>true</header_only_on_first_page>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon/>
+        <name>Health Service Form Screen</name>
+        <next_label>Next</next_label>
+        <pagination_type>all</pagination_type>
+        <presentation_style>modal</presentation_style>
+        <prev_label>Previous</prev_label>
+        <reset_after_submit>true</reset_after_submit>
+        <resume>false</resume>
+        <roles_override/>
+        <show_unsaved_changes_confirmation_message>false</show_unsaved_changes_confirmation_message>
+        <submit_label>Submit</submit_label>
+        <sys_class_name>sys_sg_parameter_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 11:06:34</sys_created_on>
+        <sys_id>8822ed159fbf22107f448c3f9224abcf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Health Service Form Screen</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_sg_parameter_screen_8822ed159fbf22107f448c3f9224abcf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 11:40:54</sys_updated_on>
+        <track_input_updates_timestamps>false</track_input_updates_timestamps>
+        <type display_value="">string</type>
+        <unsaved_changes_cancel_button_label>Stay</unsaved_changes_cancel_button_label>
+        <unsaved_changes_confirm_button_label>Leave</unsaved_changes_confirm_button_label>
+        <unsaved_changes_confirmation_message_body>Are you sure you want to leave this page? Changes you made will not be saved.</unsaved_changes_confirmation_message_body>
+        <unsaved_changes_confirmation_message_title>You have unsaved changes</unsaved_changes_confirmation_message_title>
+        <view_config display_value="Catalog item search card view">539bb82b7720111059018f1a5b5a99bf</view_config>
+    </sys_sg_parameter_screen>
+    <sys_translated_text action="DELETE" query="documentkey=8822ed159fbf22107f448c3f9224abcf"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_sg_parameter_screen_8822ed159fbf22107f448c3f9224abcf</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_parameter_screen"><sys_sg_parameter_screen action="INSERT_OR_UPDATE"><active>true</active><advanced>false</advanced><available_offline>true</available_offline><cancel_label>Cancel</cancel_label><description>Health Service Form Screen</description><dynamic_prefetch_count/><empty_state/><fetch_type>not_required</fetch_type><filter/><header_only_on_first_page>true</header_only_on_first_page><hide_filters>false</hide_filters><hide_screen_name>false</hide_screen_name><icon/><name>Health Service Form Screen</name><next_label>Next</next_label><pagination_type>all</pagination_type><presentation_style>modal</presentation_style><prev_label>Previous</prev_label><reset_after_submit>true</reset_after_submit><resume>false</resume><roles_override/><show_unsaved_changes_confirmation_message>false</show_unsaved_changes_confirmation_message><submit_label>Submit</submit_label><sys_class_name>sys_sg_parameter_screen</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 11:06:34</sys_created_on><sys_id>8822ed159fbf22107f448c3f9224abcf</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Health Service Form Screen</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_sg_parameter_screen_8822ed159fbf22107f448c3f9224abcf</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 11:40:54</sys_updated_on><track_input_updates_timestamps>false</track_input_updates_timestamps><type display_value="">string</type><unsaved_changes_cancel_button_label>Stay</unsaved_changes_cancel_button_label><unsaved_changes_confirm_button_label>Leave</unsaved_changes_confirm_button_label><unsaved_changes_confirmation_message_body>Are you sure you want to leave this page? Changes you made will not be saved.</unsaved_changes_confirmation_message_body><unsaved_changes_confirmation_message_title>You have unsaved changes</unsaved_changes_confirmation_message_title><view_config display_value="Catalog item search card view">539bb82b7720111059018f1a5b5a99bf</view_config></sys_sg_parameter_screen><sys_translated_text action="delete_multiple" query="documentkey=8822ed159fbf22107f448c3f9224abcf"/></record_update>]]></payload>
+        <payload_hash>-851541034</payload_hash>
+        <record_name>Health Service Form Screen</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 11:40:54</sys_created_on>
+        <sys_id>faf929d99f3362107f448c3f9224ab2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199148797850000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 11:40:54</sys_updated_on>
+        <type>Input form screen</type>
+        <update_guid>b2f929d9e7336210ac9ded14a169b82f</update_guid>
+        <update_guid_history>b2f929d9e7336210ac9ded14a169b82f:-851541034,e3e9add9d633621082b2f392503a4e7b:1097630018,8022e1d9c3bf2210fd85ea50dac47b5e:1655045209</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 10:30:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_parameter_screen">sys_sg_parameter_screen</sys_db_object>
+        <sys_id>0cde526714714efc8236a2fda0271f44</sys_id>
+        <sys_metadata>8822ed159fbf22107f448c3f9224abcf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Health Service Form Screen</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_sg_parameter_screen_8822ed159fbf22107f448c3f9224abcf</sys_update_name>
+        <sys_update_version display_value="sys_sg_parameter_screen_8822ed159fbf22107f448c3f9224abcf">faf929d99f3362107f448c3f9224ab2f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 10:30:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

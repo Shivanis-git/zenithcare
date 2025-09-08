@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e2fdd8389f7362107f448c3f9224ab98" extends="sys_import_set_row" label="NLU Batch Test Stage Table" max_length="40" name="imp_staging_table_1756831911688" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=intent" label="intent" max_length="40" name="u_intent" type="string"/>
+    </element>
+</database>

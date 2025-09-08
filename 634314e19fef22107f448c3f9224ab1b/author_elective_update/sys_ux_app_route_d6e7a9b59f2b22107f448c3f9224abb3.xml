@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="ZenithCare Portal App Config">663830b1a1a32210116a9171cf20a923</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table,sysId</fields>
+        <icon/>
+        <name>my_profile</name>
+        <optional_parameters>query,views,activityLogs,extraParams,fields,screen,selectedTabIndex,userPrefs</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>my_profile</route_type>
+        <screen_type display_value="my_profile">5ee7ed359f2b22107f448c3f9224ab6e</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-24 14:33:06</sys_created_on>
+        <sys_id>d6e7a9b59f2b22107f448c3f9224abb3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>my_profile</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_app_route_d6e7a9b59f2b22107f448c3f9224abb3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 04:53:20</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=d6e7a9b59f2b22107f448c3f9224abb3"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_ux_app_route_d6e7a9b59f2b22107f448c3f9224abb3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="ZenithCare Portal App Config">663830b1a1a32210116a9171cf20a923</app_config><description/><extension_point/><fields>table,sysId</fields><icon/><name>my_profile</name><optional_parameters>query,views,activityLogs,extraParams,fields,screen,selectedTabIndex,userPrefs</optional_parameters><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><parent_macroponent_composition_element_id/><route_type>my_profile</route_type><screen_type display_value="my_profile">5ee7ed359f2b22107f448c3f9224ab6e</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-24 14:33:06</sys_created_on><sys_id>d6e7a9b59f2b22107f448c3f9224abb3</sys_id><sys_mod_count>1</sys_mod_count><sys_name>my_profile</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_ux_app_route_d6e7a9b59f2b22107f448c3f9224abb3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 04:53:20</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=d6e7a9b59f2b22107f448c3f9224abb3"/></record_update>]]></payload>
+        <payload_hash>-577662950</payload_hash>
+        <record_name>my_profile</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 04:53:20</sys_created_on>
+        <sys_id>53ccac0e9f6322107f448c3f9224ab3c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198df92db860000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 04:53:20</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>d7ccac0e1263221025fd5a9506d0483b</update_guid>
+        <update_guid_history>d7ccac0e1263221025fd5a9506d0483b:-577662950,d6e7a9b59d2b2210407ef412ecf2d6b5:-1568236162</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 05:05:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>0851299b10a848ec84f897027864ea10</sys_id>
+        <sys_metadata>d6e7a9b59f2b22107f448c3f9224abb3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>my_profile</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_d6e7a9b59f2b22107f448c3f9224abb3</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_d6e7a9b59f2b22107f448c3f9224abb3">53ccac0e9f6322107f448c3f9224ab3c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 05:05:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

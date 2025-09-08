@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="ZenithCare App Config">0a23f114f4f72210662fc00d9ce88e35</app_config>
+        <description/>
+        <extension_point/>
+        <fields>sysId,table,sysid</fields>
+        <icon/>
+        <name>Appointment</name>
+        <optional_parameters>query,views,activityLogs,extraParams,fields,screen,selectedTabIndex,userPrefs,view</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>appointment</route_type>
+        <screen_type display_value="Appointment">8d539d4d9f3b62107f448c3f9224ab61</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 15:23:26</sys_created_on>
+        <sys_id>01539d4d9f3b62107f448c3f9224ab65</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Appointment</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_update_name>sys_ux_app_route_01539d4d9f3b62107f448c3f9224ab65</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 15:49:56</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=01539d4d9f3b62107f448c3f9224ab65"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</application>
+        <file_path/>
+        <instance_id>36a94151979f66905382ff671153af0d</instance_id>
+        <instance_name>mav-aug-7844-0019</instance_name>
+        <name>sys_ux_app_route_01539d4d9f3b62107f448c3f9224ab65</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="ZenithCare App Config">0a23f114f4f72210662fc00d9ce88e35</app_config><description/><extension_point/><fields>sysId,table,sysid</fields><icon/><name>Appointment</name><optional_parameters>query,views,activityLogs,extraParams,fields,screen,selectedTabIndex,userPrefs,view</optional_parameters><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><parent_macroponent_composition_element_id/><route_type>appointment</route_type><screen_type display_value="Appointment">8d539d4d9f3b62107f448c3f9224ab61</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-03 15:23:26</sys_created_on><sys_id>01539d4d9f3b62107f448c3f9224ab65</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Appointment</sys_name><sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package><sys_policy/><sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope><sys_update_name>sys_ux_app_route_01539d4d9f3b62107f448c3f9224ab65</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-03 15:49:56</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=01539d4d9f3b62107f448c3f9224ab65"/></record_update>]]></payload>
+        <payload_hash>818034656</payload_hash>
+        <record_name>Appointment</record_name>
+        <reverted_from/>
+        <source>a74354e19fef22107f448c3f9224ab09</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 15:49:56</sys_created_on>
+        <sys_id>116951c59f7b62107f448c3f9224ab93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19910453b1d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 15:49:56</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>d56951c58c7b6210d40146175c984a92</update_guid>
+        <update_guid_history>d56951c58c7b6210d40146175c984a92:818034656,855399cdb33b62102a055b266226f56f:-548852048</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 04:52:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>26dc1a0f144b4010a87ca2c9d4c488c4</sys_id>
+        <sys_metadata>01539d4d9f3b62107f448c3f9224ab65</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Appointment</sys_name>
+        <sys_package display_value="ZenithCare" source="x_snc_zenithcare">634314e19fef22107f448c3f9224ab1b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ZenithCare">634314e19fef22107f448c3f9224ab1b</sys_scope>
+        <sys_scope_delete display_value="">5a1760e48b27421390b23a3741a01c29</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_01539d4d9f3b62107f448c3f9224ab65</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_01539d4d9f3b62107f448c3f9224ab65">116951c59f7b62107f448c3f9224ab93</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 04:52:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

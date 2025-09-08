@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bb4de7e19fff22107f448c3f9224ab33" label="geofence" max_length="40" name="x_snc_zenithcare_geofence" type="collection">
+        <element label="location" max_length="32" name="location" reference="x_snc_zenithcare_x_zenithcare_location" type="reference"/>
+        <element label="active" max_length="40" name="active" type="boolean"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="center_lng" max_length="38" name="center_lng" type="decimal"/>
+        <element label="radius_km" max_length="38" name="radius_km" type="decimal"/>
+        <element label="center_lat" max_length="38" name="center_lat" type="decimal"/>
+        <index name="index">
+            <element name="location"/>
+        </index>
+    </element>
+</database>
